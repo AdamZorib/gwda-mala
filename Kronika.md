@@ -281,7 +281,7 @@ Wieś przy tej samej linii kolejowej, z filią kościoła z Drzonowa. [46](htt
 
 W 1928 roku duży obszar leśny włączono do gminy Klein Küdde. [42](http://www.territorial.de/pommern/neustett/kuedde.htm)
 
-**Kroniki okolicy** [Biernatka](https://adamzorib.github.io/biernatka/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Łoża](https://adamzorib.github.io/loza/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Sokole](https://adamzorib.github.io/sokole/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Sierpowo](https://adamzorib.github.io/sierpowo/) · [Kijno](https://adamzorib.github.io/kijno/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/)
+**Kroniki okolicy** [Gwda Wielka](https://adamzorib.github.io/gwda-wielka/) · [Drzonowo](https://adamzorib.github.io/drzonowo/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Brzezie](https://adamzorib.github.io/brzezie/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/) · [Sokole](https://adamzorib.github.io/sokole/) · [Kijno](https://adamzorib.github.io/kijno/) · [Breńsk](https://adamzorib.github.io/brensk/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Sierpowo](https://adamzorib.github.io/sierpowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Gwdzie Małej z mapy
 
