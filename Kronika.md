@@ -250,6 +250,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1885 | 616 | 74 domy i 114 gospodarstw domowych. [19](https://www.digitale-sammlungen.de/de/view/bsb11480936?page=123) |
 | 1895 | 590 | 69 domów i budynek dworca. [20](https://www.digitale-sammlungen.de/de/view/bsb11865513?page=126) |
 | 1925 | 562 | 93 domy. [46](https://web.archive.org/web/20200122020508/http://gemeinde.klein-kuedde.kreis-neustettin.de/) |
+| 1933 | 549 | Spis powszechny. Cała gmina. [62](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/neustettin.html) |
+| 1939 | 590 | Spis powszechny. Cała gmina. [62](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/neustettin.html) |
 | 1948 | 258 | Według strony dawnych mieszkańców. [43](https://neustettin.aicoo.de/kuedde/) |
 | 2021 | 226 | Spis powszechny, za Wikipedią. [55](https://pl.wikipedia.org/wiki/Gwda_Mała) |
 
@@ -287,7 +289,7 @@ W niemieckich wykazach szukaj zestawu *Klein Küdde, Kreis Neustettin*, czasem 
 
 Jeśli przodkowie wyjechali do Ameryki, zajrzyj do tamtejszych gazet niemieckich, na przykład „Sonntagpost” z Chicago. Drukowały wiadomości z poszczególnych wsi pomorskich. [38](https://archive.org/details/sim_abendpost-sonntagpost_1902-06-15_24)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [62](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [63](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -554,7 +556,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 61. [„Głos Koszaliński”, nr 224, 12 VIII 1973](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73053) · PL  
    Meldunek o żniwach: baza maszynowa z Gwdy Wielkiej pomaga rolnikom w Gwdzie Małej. — Tekst rozpoznany maszynowo · XII 2026
 
-62. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+62. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/neustettin.html) · DE  
+   Mieszkańcy gminy Klein Küdde: 1933: 549, 1939: 590. — Sprawdzono ze źródłem · XII 2026
+
+63. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
