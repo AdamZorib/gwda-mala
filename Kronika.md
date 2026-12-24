@@ -224,9 +224,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **I 1957** — Jedno z pierwszych kółek rolniczych w powiecie. [32](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71423)
 
-**VIII 1968** — Eugeniusz Markanicz zostaje studentem. [27](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68686)
+**26 VI 1968** — Gazeta drukuje rozmowę z maturzystą Eugeniuszem Markaniczem. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68869)
 
-**26 VI 1968** — Gazeta drukuje rozmowę z maturzystą. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68869)
+**VIII 1968** — Eugeniusz Markanicz zostaje studentem. [27](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68686)
 
 **1971** — Zakład Przerobu Kredy Pastewnej szuka laboranta. [29](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71404)
 
@@ -272,7 +272,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Brüchert** — grenadier z wojny 1870–1871
 
-**Fuhlbrügge** — nauczyciel w 1841 roku, karczmarz w 1892 roku
+**Fuhlbrügge** — nazwisko nauczyciela z 1841 roku i karczmarza z 1892 roku
 
 **Theodor Gohlke** — gospodarz, pogorzelec z 1902 roku
 
