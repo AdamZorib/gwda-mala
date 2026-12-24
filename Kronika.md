@@ -253,6 +253,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1933 | 549 | Spis powszechny. Cała gmina. [62](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/neustettin.html) |
 | 1939 | 590 | Spis powszechny. Cała gmina. [62](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/neustettin.html) |
 | 1948 | 258 | Według strony dawnych mieszkańców. [43](https://neustettin.aicoo.de/kuedde/) |
+| 2002 | 205 | Spis powszechny. [63](https://www.polskawliczbach.pl/wies_Gwda_Mala) |
 | 2021 | 226 | Spis powszechny, za Wikipedią. [55](https://pl.wikipedia.org/wiki/Gwda_Mała) |
 
 ### Imiona i nazwiska
@@ -289,7 +290,7 @@ W niemieckich wykazach szukaj zestawu *Klein Küdde, Kreis Neustettin*, czasem 
 
 Jeśli przodkowie wyjechali do Ameryki, zajrzyj do tamtejszych gazet niemieckich, na przykład „Sonntagpost” z Chicago. Drukowały wiadomości z poszczególnych wsi pomorskich. [38](https://archive.org/details/sim_abendpost-sonntagpost_1902-06-15_24)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [63](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [64](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -559,7 +560,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 62. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/neustettin.html) · DE  
    Mieszkańcy gminy Klein Küdde: 1933: 549, 1939: 590. — Sprawdzono ze źródłem · XII 2026
 
-63. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+63. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Gwda_Mala) · PL  
+   Mieszkańcy w spisach powszechnych: 205 w 2002 roku i 225 w 2021 roku. — Sprawdzono ze źródłem · XII 2026
+
+64. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
