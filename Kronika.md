@@ -217,6 +217,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | Rok | Osoby | Co policzono |
 |---|---|---|
 | 1827 | 302 | Bez podania liczby domów. [10](https://www.digitale-sammlungen.de/de/view/bsb10014033?page=310) |
+| 1867 | 589 | Spis powszechny. [52](https://www.digitale-sammlungen.de/de/view/bsb11182548?page=108) |
+| 1871 | 567 | 60 domów. 564 ewangelików, 3 katolików. [52](https://www.digitale-sammlungen.de/de/view/bsb11182548?page=108) |
 | 1885 | 616 | 74 domy i 114 gospodarstw domowych. [19](https://www.digitale-sammlungen.de/de/view/bsb11480936?page=123) |
 | 1895 | 590 | 69 domów i budynek dworca. [20](https://www.digitale-sammlungen.de/de/view/bsb11865513?page=126) |
 | 1925 | 562 | 93 domy. [43](https://web.archive.org/web/20200122020508/http://gemeinde.klein-kuedde.kreis-neustettin.de/) |
@@ -251,7 +253,7 @@ W niemieckich wykazach szukaj zestawu *Klein Küdde, Kreis Neustettin*, czasem 
 
 Jeśli przodkowie wyjechali do Ameryki, zajrzyj do tamtejszych gazet niemieckich, na przykład „Sonntagpost” z Chicago. Drukowały wiadomości z poszczególnych wsi pomorskich. [35](https://archive.org/details/sim_abendpost-sonntagpost_1902-06-15_24)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [52](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [53](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -488,7 +490,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 51. [Gwda Mała, Wikipedia (wersja polska)](https://pl.wikipedia.org/wiki/Gwda_Mała) · PL  
    226 mieszkańców w 2021 roku, za spisem powszechnym. — Sprawdzono ze źródłem · XII 2026
 
-52. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+52. [Die Gemeinden und Gutsbezirke der Provinz Pommern, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182548?page=108) · DE  
+   S. 98–99, nr 61 „Küdde (Klein)”: 567 osób, 60 domów, 393 urodzone na miejscu; w 1867 roku 589 osób. — Odczyt ze skanu · XII 2026
+
+53. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
