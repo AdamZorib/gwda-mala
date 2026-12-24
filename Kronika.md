@@ -10,7 +10,7 @@ Gwda Mała leży na wschodnim brzegu Gwdy. Po drugiej stronie mostu jest [Gwda W
 
 Pierwszy dokładny opis wsi zawdzięczamy komisji, która przyjechała sprawdzić kościół. W Gwdzie Małej było dwunastu gospodarzy, młynarz i szesnastu zagrodników. [1](https://www.digitale-sammlungen.de/de/view/bsb11382993?page=31) Można czasem przeczytać, że wieś założono w 1570 roku. To nieporozumienie. Wtedy już działała, i to z młynem.
 
-Tutejsi chłopi oddali kościołowi pięć mórg ziemi, „od kuźni aż do chmielnika”. Uprawiali ją wspólnie. Kto się spóźnił, płacił sąsiadom ćwierć beczki piwa. [1](https://www.digitale-sammlungen.de/de/view/bsb11382993?page=31) Reszcie wsi mogło więc nawet zależeć na spóźnialskich.
+Tutejsi chłopi oddali kościołowi pięć mórg ziemi, „od kuźni aż do chmielnika”. Uprawiali ją wspólnie. Kto się spóźnił, płacił sąsiadom ćwierć beczki piwa. [1](https://www.digitale-sammlungen.de/de/view/bsb11382993?page=31)
 
 ### Ostatnia wieś przed granicą
 
