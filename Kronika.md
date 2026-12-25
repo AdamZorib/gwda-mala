@@ -68,6 +68,18 @@ Pruska książka z 1843 roku opowiada, jak major von Borck oddał Francuzom je
 
 Major bał się nie bójki, tylko tyfusu. Rano, kiedy Francuzi odeszli, kazał dokładnie wyczyścić i wywietrzyć domy, w których spali. Nie pomogło. Po kilku dniach w batalionie i w obu wsiach wybuchła choroba. Jeszcze 17 lutego następne wojsko musiało ominąć Gwdy. [57](https://www.digitale-sammlungen.de/de/view/bsb10013897?page=75) Ilu ludzi umarło, źródło nie podaje.
 
+### Zbieg z łańcuchem
+
+Carl Marode był parobkiem z Gwdy Małej. Latem 1851 roku oskarżono go o kradzież i wieziono do sądu w [Człuchowie](https://adamzorib.github.io/czluchow/). W [Lędyczku](https://adamzorib.github.io/ledyczek/) uciekł. [65](https://www.digitale-sammlungen.de/de/view/bsb10795760?page=925) Rok później siedział w areszcie w Szczecinku. 29 listopada 1852 roku wieczorem uciekł znowu. [66](https://www.digitale-sammlungen.de/de/view/bsb10795761?page=1393)
+
+![„Ma łańcuch na ręce i nodze”](assets/list1852.webp)
+
+List gończy sądu w Szczecinku za Carlem Marode, 30 listopada 1852 roku. [66](https://www.digitale-sammlungen.de/de/view/bsb10795761?page=1393)
+
+Następnego dnia sąd rozesłał jego opis. Miał 24 lata, jasne, krótko obcięte włosy i szaroniebieskie oczy. Brakowało mu palca wskazującego lewej ręki. Miał na sobie szary surdut, czarną kamizelkę, niebieskie pończochy i chustkę w czerwone i białe paski. Na końcu dopisano: „Ma łańcuch na ręce i nodze”. [66](https://www.digitale-sammlungen.de/de/view/bsb10795761?page=1393)
+
+Nie wiemy, jak go złapano. 8 kwietnia 1853 roku sąd przysięgłych w Szczecinku skazał go na dziesięć lat ciężkiego więzienia. August Marode, też z Gwdy Małej, dostał pięć lat. Obaj podawali fałszywe nazwisko. [67](https://www.digitale-sammlungen.de/de/view/bsb10795762?page=794) Czy byli braćmi, nie wiemy.
+
 ### Ucieczka marynarza
 
 W 1853 roku mieszkał we wsi Carl Gottlieb Groth. Miał 67 lat, pochodził z Carzin i był kiedyś marynarzem. Utrzymywał go fundusz dla ubogich. 30 kwietnia wieczorem uciekł opiekunom. Zakład w Szczecinku ogłosił w urzędowej gazecie, że go szuka. Dopisał, że Groth pewnie włóczy się po okolicy i że jest „teraz bez stałego miejsca”. [13](https://www.digitale-sammlungen.de/de/view/bsb10795762?page=503)
@@ -78,9 +90,17 @@ W 1853 roku mieszkał we wsi Carl Gottlieb Groth. Miał 67 lat, pochodził z 
 
 ## 1871–1918 · Wieś, o której pisano w Chicago
 
+### Zegarek majstra
+
+Stolarz Johann Brüchert urodził się w Gwdzie Małej 25 marca 1832 roku. [69](https://www.digitale-sammlungen.de/de/view/bsb10486504?page=173) W 1856 roku policja w Kołobrzegu ukarała stolarza o tym nazwisku, też stąd, za awanturę i porzucenie pracy. To najpewniej on. Kazano mu wracać do domu. Nie dotarł. [68](https://www.digitale-sammlungen.de/de/view/bsb10687610?page=88)
+
+30 marca 1868 roku Brüchert wyszedł po cichu od majstra w Altforst na Łużycach. Zostawił swój paszport. Razem z nim zniknął srebrny zegarek ze złotym brzegiem, na łańcuszku splecionym z włosów. [69](https://www.digitale-sammlungen.de/de/view/bsb10486504?page=173) Niecałe trzy tygodnie później zatrzymano go w Wittenberdze. [70](https://www.digitale-sammlungen.de/de/view/bsb10000679?page=965) Jak skończyła się sprawa, nie wiemy.
+
 ### Cztery kule
 
 W wojnie z Francją walczył grenadier Brüchert z Gwdy Małej. Zapamiętała go książka o bohaterach tej wojny. Dostał trzy kule i został na swoim miejscu. Zszedł z pola dopiero po czwartej. [16](https://www.digitale-sammlungen.de/de/view/bsb11332944?page=768)
+
+Historia jego pułku podaje imię: Ferdinand. Został ranny 1 lutego 1871 roku pod Pontarlier, blisko granicy ze Szwajcarią. W tym samym pułku rannych było jeszcze dwóch mężczyzn z Gwdy Małej. Ludwig Naffin 18 sierpnia 1870 roku pod Gravelotte, a Hermann Klug 2 grudnia pod Villiers. [71](https://www.digitale-sammlungen.de/de/view/bsb11532936?page=248)
 
 ### Dworzec Küdde
 
@@ -90,9 +110,15 @@ W wojnie z Francją walczył grenadier Brüchert z Gwdy Małej. Zapamiętała
 
 Kl. Küdde po prawej stronie rzeki. Przy linii kolejowej skrót Bhf., czyli dworzec. [40](https://commons.wikimedia.org/wiki/File:(Composite_of)_Sheet_159._Neustettin._Karte_des_Deutschen_Reiches._(IA_dr_composite-of-sheet-159-neustettin-karte-des-deutschen-reiches-5820159c).jpg)
 
+Budynek, który dziś stoi przy torach, jest młodszy niż sama stacja. Spis zabytków gminy podaje, że zbudowano go około 1910 roku. [80](https://bip.gminaszczecinek.pl/fileadmin/bip_files/ugszczecinek/z1u847n24.pdf)
+
 ### 616 osób
 
 W 1885 roku Gwda Mała miała 74 domy i 616 mieszkańców, dwa razy więcej niż sześćdziesiąt lat wcześniej. [19](https://www.digitale-sammlungen.de/de/view/bsb11480936?page=123) [10](https://www.digitale-sammlungen.de/de/view/bsb10014033?page=310) W 1871 roku katolików było tu tylko troje. [56](https://www.digitale-sammlungen.de/de/view/bsb11182548?page=108) Część ewangelików trzymała się dawnego, surowszego wyznania. Mieli tu własne miejsce nabożeństw. [21](https://www.digitale-sammlungen.de/de/view/bsb11621441?page=50)
+
+### Student
+
+Curt Kundenreich urodził się w Gwdzie Małej 5 grudnia 1865 roku. Dziewięć lat później chodził już do szkoły przy gimnazjum w Szczecinku. [72](https://www.digitale-sammlungen.de/de/view/bsb11305308?page=28) [73](https://www.digitale-sammlungen.de/de/view/bsb11617771?page=31) W 1885 roku studiował teologię w Greifswaldzie i mieszkał przy Wilhelmstraße 9. [73](https://www.digitale-sammlungen.de/de/view/bsb11617771?page=31) To pierwszy student ze wsi, o którym wiemy.
 
 ### Zła sława na dwie wsie
 
@@ -102,17 +128,35 @@ W Szczecinku mówiono o ludziach z obu Gwd jednakowo: „ut de Tschüdd”. T
 
 Nazwisko Fuhlbrügge wraca tu wciąż na nowo. W 1841 roku nosił je nauczyciel. [11](https://www.digitale-sammlungen.de/de/view/bsb10795751?page=212) W grudniu 1892 roku żona karczmarza Fuhlbrüggego upadła i złamała obie nogi. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_295_246055) Gazeta uznała to za wiadomość. My dzięki temu wiemy, kto wtedy prowadził karczmę.
 
+### Najchętniej w Szczecinie
+
+15 lutego 1893 roku w szczecińskiej gazecie ukazało się małe ogłoszenie. Dziewczyna ze wsi, 22 lata, z dobrej rodziny, chciała się dalej uczyć szycia bielizny. „Najchętniej w Szczecinie”. Pytać trzeba było w Gwdzie Małej, u pani A. Röhnke. [74](https://archive.org/details/jbc.bj.uj.edu.pl.0077_NDIGCZAS042923_110230259/page/n3) Nazwisko odbiło się w druku słabo. Pewnie była z rodziny naczelnika gminy, który nazywał się Röhnke. [75](https://www.digitale-sammlungen.de/de/view/bsb12022882?page=246) Imienia dziewczyny ogłoszenie nie podaje.
+
+![Szwaczka szuka pracy](assets/szwaczka1893.webp)
+
+Ogłoszenie dziewczyny ze wsi w szczecińskiej gazecie, 15 lutego 1893 roku. [74](https://archive.org/details/jbc.bj.uj.edu.pl.0077_NDIGCZAS042923_110230259/page/n3)
+
 ### Wiadomości ze starego kraju
 
 Wielu ludzi z Pomorza wyjechało do Ameryki. Tamtejsze niemieckie gazety drukowały dla nich krótkie wieści z domu, wieś po wsi. Dlatego o Gwdzie Małej można przeczytać w Chicago i w Scranton w Pensylwanii. [38](https://archive.org/details/sim_abendpost-sonntagpost_1902-06-15_24) [39](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1915-12-02_1)
 
 W czerwcu 1902 roku „Sonntagpost” z Chicago podał, że spłonęła stodoła i obie stajnie Theodora Gohlkego. [38](https://archive.org/details/sim_abendpost-sonntagpost_1902-06-15_24) W listopadzie, że Julius Wrase z Gwdy Małej dostał trzy lata ciężkiego więzienia, bo namawiał kogoś do podpalenia. [37](https://archive.org/details/sim_abendpost-sonntagpost_1902-11-16_46) Czy chodziło o ten sam pożar, gazeta nie mówi. W grudniu 1915 roku czytelnicy w Scranton dowiedzieli się o pożarze domu Bahra. Ogień objął też domy sąsiadów. Zatrzymano mężczyznę, który od pewnego czasu przebywał we wsi. [39](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1915-12-02_1)
 
+### W śnieżycy
+
+14 kwietnia 1901 roku „Sonntagpost”, niemiecka gazeta z Chicago, napisała o żonie rybaka Alberta Wenzla. Szła ze Szczecinka do Gwdy Małej i w śnieżycy zgubiła drogę. Zmęczona upadła na skraju lasu. Tam ją znaleziono. Zamarzła. [76](https://archive.org/details/sim_abendpost-sonntagpost_1901-04-14_15/page/n13) Jej imienia gazeta nie podała.
+
+![Kilka wierszy z domu](assets/sniezyca1901.webp)
+
+O żonie rybaka Wenzla napisała gazeta z Chicago, 14 kwietnia 1901 roku. [76](https://archive.org/details/sim_abendpost-sonntagpost_1901-04-14_15/page/n13)
+
 ## 1918–1945 · Własna szkoła, wspólny los
 
 ### Szkoła
 
 Od 1912 roku Gwda Mała miała własny budynek szkoły. [43](https://neustettin.aicoo.de/kuedde/) W 1925 roku mieszkały tu 562 osoby w 93 domach. [46](https://web.archive.org/web/20200122020508/http://gemeinde.klein-kuedde.kreis-neustettin.de/) Trzy lata później do gminy dołączono wielki las, który dotąd był osobną jednostką. [44](http://www.territorial.de/pommern/neustett/kuedde.htm)
+
+Spis zabytków gminy podaje, że szkoła, która stoi do dziś, jest z 1923 roku. Czy to nowy budynek, czy ten z 1912 roku z inną datą, nie wiemy. Dziś jest domem mieszkalnym. [80](https://bip.gminaszczecinek.pl/fileadmin/bip_files/ugszczecinek/z1u847n24.pdf)
 
 ### Wieś z mapy
 
@@ -121,6 +165,10 @@ Mapa z 1936 roku pokazuje długą ulicę, która za mostem rozdziela się na d
 ### Luty 1945 roku
 
 25 lutego 1945 roku burmistrz ogłosił ucieczkę. Mieszkańcy obu wsi wyjechali wspólnie, osiemdziesięcioma wozami. Kilka dni później wieś była w rękach Armii Czerwonej. [43](https://neustettin.aicoo.de/kuedde/) [23](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3327) Większość uciekinierów wróciła w marcu i zastała w swoich domach Rosjan. Do września pośredniczył między nimi a radzieckim komendantem ostatni sołtys, Albert Brüchert. [43](https://neustettin.aicoo.de/kuedde/) Nosił to samo nazwisko, co grenadier od czterech kul.
+
+Dzień po ucieczce mieszkańców wieś znalazła się w rozkazie. 26 lutego dowódca frontu kazał radzieckiej kawalerii ruszyć z okolic Lędyczka i Okonka. Do rana miała dojść do Gwdy Małej i Szczecinka. [77](https://archive.org/details/prelude-to-berlin)
+
+Nie o wszystkich wiadomo, co się z nimi stało. Rolnika Heinricha Pahla, urodzonego w 1902 roku, wzięto do Volkssturmu, czyli pospolitego ruszenia. Na niemieckiej liście zaginionych ostatnia wiadomość o nim brzmi: Gwda Mała, kwiecień 1945. [78](https://archive.org/details/vs-pom_20260905)
 
 ## Od 1945 · Kreda, mączka i winorośl
 
@@ -133,6 +181,10 @@ W 1948 roku w Gwdzie Małej mieszkało 258 osób, mniej niż połowa dawnej 
 W styczniu 1957 roku gazeta wymieniła Gwdę Małą wśród czterech miejscowości, w których powstały pierwsze kółka rolnicze w powiecie. [32](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71423) Zapowiadano też nowoczesną fabrykę płyt pilśniowych. [33](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71669) Śladu po niej nie znaleźliśmy. Były za to mniejsze zakłady. Jeden mielił odpady skór na mączkę bogatą w azot. W 1967 roku sprawdzano, czy da się nią karmić zwierzęta. [26](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66374) Drugi przerabiał kredę na paszę. W 1971 roku szukał laboranta i obiecywał mu pokój. Rok później ogłosił remont za 200 tysięcy złotych. [29](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71404) [30](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71986) Tutejsze zakłady pomagały też szkole w Gwdzie Wielkiej. [34](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3418)
 
 Gospodarze pracowali w tym czasie na własnych polach. W 1967 roku wyróżniono ich zespół w konkursie na uprawę łąk. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66702) W sierpniu 1973 roku przy końcu żniw pomógł im kombajn z bazy maszynowej za rzeką. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73053)
+
+### Nauczycielka
+
+W listopadzie 1965 roku gazeta przedstawiła Aurelię Ossowską z Gwdy Małej. Kierowała związkiem nauczycieli w powiecie szczecineckim. Mieszkała poza miastem, ale „nie liczy się nigdy z godzinami urzędowania”, napisała gazeta. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66043)
 
 ### Najmłodszy z dziewięciorga
 
@@ -151,6 +203,10 @@ Jesienią 1971 roku wymieniano tory i pociągi się spóźniały. Kolej znalaz
 ![Stary ciągnik](assets/ciagnik.webp)
 
 Zielony traktor na podwórku w Gwdzie Małej. Fot. MOs810, Wikimedia Commons, CC BY-SA 4.0. [52](https://commons.wikimedia.org/wiki/File:MOs810,_WG_2015_54_Okonecczyzna_(Gwda_Mala_tractor).JPG)
+
+### Dwa cmentarze w polu
+
+Dawni mieszkańcy zostawili po sobie dwa ewangelickie cmentarze z XIX wieku. Jeden jest na północ od wsi, przy polnej drodze. Drugi leży na północny wschód, w szczerym polu. [80](https://bip.gminaszczecinek.pl/fileadmin/bip_files/ugszczecinek/z1u847n24.pdf) W 2014 roku sfotografowano je do gminnego spisu zabytków. Na jednym zdjęciu widać tylko zarośla, na drugim kawałek nagrobka pod drzewem. [81](https://bip.gminaszczecinek.pl/fileadmin/bip_files/ugszczecinek/GEZ-BIP-2020_02.pdf)
 
 ### Winnica
 
@@ -194,9 +250,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1844** — Johann Paher chce postawić młyn. [12](https://www.digitale-sammlungen.de/de/view/bsb10795754?page=429)
 
+**29 XI 1852** — Carl Marode ucieka z aresztu z łańcuchem na ręce i nodze. [66](https://www.digitale-sammlungen.de/de/view/bsb10795761?page=1393)
+
 **30 IV 1853** — Ucieka stary marynarz Groth. [13](https://www.digitale-sammlungen.de/de/view/bsb10795762?page=503)
 
 **1 I 1866** — Otwarcie szosy. [14](https://www.digitale-sammlungen.de/de/view/bsb10001671?page=503)
+
+**30 III 1868** — Znika stolarz Brüchert, a majster nie może znaleźć zegarka. [69](https://www.digitale-sammlungen.de/de/view/bsb10486504?page=173)
+
+**1 II 1871** — Ferdinand Brüchert ranny pod Pontarlier. [71](https://www.digitale-sammlungen.de/de/view/bsb11532936?page=248)
 
 **1876** — Lemke zostaje rozjemcą. [36](https://www.digitale-sammlungen.de/de/view/bsb11326840?page=203)
 
@@ -206,7 +268,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **13 XII 1892** — Wypadek karczmarzowej. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_295_246055)
 
+**15 II 1893** — Szwaczka szuka pracy, najchętniej w Szczecinie. [74](https://archive.org/details/jbc.bj.uj.edu.pl.0077_NDIGCZAS042923_110230259/page/n3)
+
 **2 XII 1895** — Spis: 590 mieszkańców. [20](https://www.digitale-sammlungen.de/de/view/bsb11865513?page=126)
+
+**14 IV 1901** — Gazeta z Chicago pisze o żonie rybaka, która zamarzła w śnieżycy. [76](https://archive.org/details/sim_abendpost-sonntagpost_1901-04-14_15/page/n13)
 
 **1902** — Pożar u Gohlkego i wyrok na Wrasego. [38](https://archive.org/details/sim_abendpost-sonntagpost_1902-06-15_24) [37](https://archive.org/details/sim_abendpost-sonntagpost_1902-11-16_46)
 
@@ -223,6 +289,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **jesień 1954** — Wieś trafia do gromady Gwda Wielka. [25](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754)
 
 **I 1957** — Jedno z pierwszych kółek rolniczych w powiecie. [32](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71423)
+
+**XI 1965** — Gazeta przedstawia nauczycielkę Aurelię Ossowską. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66043)
 
 **26 VI 1968** — Gazeta drukuje rozmowę z maturzystą Eugeniuszem Markaniczem. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68869)
 
@@ -268,9 +336,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Carl Gottlieb Groth** — były marynarz
 
+**Carl i August Marode** — skazani w 1853 roku
+
 **Johann Wilhelm Spors** — żołnierz zaginiony w 1866 roku
 
 **Brüchert** — grenadier z wojny 1870–1871
+
+**Johann Brüchert** — stolarz urodzony w 1832 roku
+
+**Curt Kundenreich** — student teologii, 1885 rok
 
 **Fuhlbrügge** — nazwisko nauczyciela z 1841 roku i karczmarza z 1892 roku
 
@@ -280,7 +354,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Bahr** — pogorzelec z 1915 roku
 
+**Albert Wenzel** — rybak, mąż kobiety, która zamarzła w śnieżycy
+
 **Albert Brüchert** — ostatni niemiecki sołtys
+
+**Heinrich Pahl** — rolnik zaginiony w 1945 roku
 
 **Mikołaj i Eugeniusz Markaniczowie** — ojciec i syn, 1968 rok
 
@@ -565,6 +643,57 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 64. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+65. [Oeffentlicher Anzeiger do Amtsblatt der Königlichen Regierung zu Cöslin, 1851, s. 569–570](https://www.digitale-sammlungen.de/de/view/bsb10795760?page=925) · DE  
+   List gończy nr 1842 sądu w Człuchowie z 27 VIII 1851: Carl Marode z Klein Küdde, oskarżony o kradzież, uciekł w czasie transportu w Landeck (Lędyczek). — Odczyt ze skanu · XII 2026
+
+66. [Oeffentlicher Anzeiger do nr 50 Amtsblatt der Königl. Regierung zu Cöslin, 15 XII 1852, s. 891](https://www.digitale-sammlungen.de/de/view/bsb10795761?page=1393) · DE  
+   List gończy nr 2821 sądu w Neustettin z 30 XI 1852: parobek Carl Marode z Klein Küdde uciekł z aresztu; rysopis, ubranie, łańcuch na ręce i nodze. — Odczyt ze skanu · XII 2026
+
+67. [Oeffentlicher Anzeiger do Amtsblatt der Königl. Regierung zu Cöslin, 1853, s. 238](https://www.digitale-sammlungen.de/de/view/bsb10795762?page=794) · DE  
+   Wykaz wyroków, sąd przysięgłych w Neustettin 8 IV 1853: Carl Marode 10 lat, August Marode 5 lat ciężkiego więzienia; obaj podawali fałszywe nazwisko. — Odczyt ze skanu · XII 2026
+
+68. [Preußisches Zentral-Polizei-Blatt, 1857, s. 16](https://www.digitale-sammlungen.de/de/view/bsb10687610?page=88) · DE  
+   Nr 51, policja w Colberg, 9 I 1857: czeladnik stolarski Johann Brüchert z Klein-Küdde, ukarany, odesłany 5 XII 1856 do domu, nie dotarł. — Odczyt ze skanu · XII 2026
+
+69. [Beilage zum Königlich Preußischen Staats-Anzeiger nr 88, 14 IV 1868, s. 1545](https://www.digitale-sammlungen.de/de/view/bsb10486504?page=173) · DE  
+   List gończy prokuratora z Sorau (Żary) z 7 IV 1868: stolarz Johann Brüchert, ur. 25 III 1832 w Kl. Küdde; srebrny zegarek z łańcuszkiem z włosów. — Odczyt ze skanu · XII 2026
+
+70. [Amtsblatt der Regierung zu Frankfurt a. d. Oder, 1868, Oeffentlicher Anzeiger, s. 353, nr 2491](https://www.digitale-sammlungen.de/de/view/bsb10000679?page=965) · DE  
+   18 IV 1868: list gończy za Johannem Brüchertem odwołany, bo zatrzymano go w Wittenberdze. — Odczyt ze skanu · XII 2026
+
+71. [Geschichte des Colbergschen Grenadier-Regiments Graf Gneisenau, 1889, lista strat 1870/71, s. 219, 226 i 232](https://www.digitale-sammlungen.de/de/view/bsb11532936?page=248) · DE  
+   Ranni z Klein-Küdde: Ludwig Naffin (Gravelotte, 18 VIII 1870), Hermann Klug (Villiers, 2 XII 1870), Ferdinand Brüchert, 1. kompania (Pontarlier–La Cluse, 1 II 1871). S. 219, 226 i 232. — Odczyt ze skanu · XII 2026
+
+72. [Programm des Königlichen Fürstlich-Hedwigschen Gymnasiums zu Neustettin, 1875, s. 28](https://www.digitale-sammlungen.de/de/view/bsb11305308?page=28) · DE  
+   Klasa przygotowawcza A: Curt Kundenreich, ur. 5 XII 1865, ojciec rentier w Neustettin. — Odczyt ze skanu · XII 2026
+
+73. [Amtliches Verzeichniss des Personals und der Studirenden der Königlichen Universität zu Greifswald, 1885, s. 31](https://www.digitale-sammlungen.de/de/view/bsb11617771?page=31) · DE  
+   Curt Kundenreich, miejsce urodzenia Kl. Küdde, teologia, zapisany jesienią 1884, Wilhelmstraße 9. — Odczyt ze skanu · XII 2026
+
+74. [Stettiner Zeitung nr 77, 15 II 1893, wydanie poranne, s. 4](https://archive.org/details/jbc.bj.uj.edu.pl.0077_NDIGCZAS042923_110230259/page/n3) · DE  
+   Ogłoszenie: 22-letnia dziewczyna ze wsi szuka posady szwaczki bielizny; pytać u pani A. Röhnke (nazwisko słabo odbite), Klein-Küdde bei Neustettin. — Odczyt ze skanu · XII 2026
+
+75. [Königlich Preussische Ordensliste, uzupełnienie, 1899, s. 240](https://www.digitale-sammlungen.de/de/view/bsb12022882?page=246) · DE  
+   I 1899: odznaczony Röhnke, naczelnik gminy w Klein Küdde. — Odczyt ze skanu · XII 2026
+
+76. [„Sonntagpost”, Chicago, 14 IV 1901, s. 14, dział „Europäische Rundschau”](https://archive.org/details/sim_abendpost-sonntagpost_1901-04-14_15/page/n13) · DE  
+   Pomorze, Neustettin: żona rybaka Alberta Wenzla zabłądziła w śnieżycy na drodze do Klein-Küdde i zamarzła na skraju lasu. — Odczyt ze skanu · XII 2026
+
+77. [Prelude to Berlin: The Red Army’s Offensive Operations in Poland and Eastern Germany, 1945 (studium radzieckiego Sztabu Generalnego, przekład angielski)](https://archive.org/details/prelude-to-berlin) · EN  
+   Rozkaz z 26 II 1945: 3. Gwardyjski Korpus Kawalerii ma do rana 27 II zająć linię Klein Kudde–Neustettin. — Tekst rozpoznany maszynowo · XII 2026
+
+78. [Niemiecka lista zaginionych, Volkssturm powiatu Neustettin, s. VB 613–615](https://archive.org/details/vs-pom_20260905) · DE  
+   Pahl Heinrich, Landwirt, ur. 5 IV 1902, Klein Küdde, Volkssturm, ostatnia wiadomość: Klein Küdde, IV 1945. — Tekst rozpoznany maszynowo · XII 2026
+
+79. [„Głos Słupski” nr 277, 18–19 XI 1965](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66043) · PL  
+   Sylwetki związkowców nauczycielskich: Aurelia Ossowska, mieszka w Gwdzie Małej, kieruje oddziałem powiatowym ZNP w Szczecinku. — Tekst rozpoznany maszynowo · XII 2026
+
+80. [Gminny program opieki nad zabytkami gminy Szczecinek na lata 2024–2027](https://bip.gminaszczecinek.pl/fileadmin/bip_files/ugszczecinek/z1u847n24.pdf) · PL  
+   Wykaz zabytków gminy z datami powstania i adresami. — Sprawdzono ze źródłem · XII 2026
+
+81. [Gminna ewidencja zabytków gminy Szczecinek, karty adresowe](https://bip.gminaszczecinek.pl/fileadmin/bip_files/ugszczecinek/GEZ-BIP-2020_02.pdf) · PL  
+   Po jednej karcie na zabytek: zdjęcie, położenie, data powstania. Większość kart z 2014 roku. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
