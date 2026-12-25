@@ -70,7 +70,7 @@ Major bał się nie bójki, tylko tyfusu. Rano, kiedy Francuzi odeszli, kazał d
 
 ### Zbieg z łańcuchem
 
-Carl Marode był parobkiem z Gwdy Małej. Latem 1851 roku oskarżono go o kradzież i wieziono do sądu w [Człuchowie](https://adamzorib.github.io/czluchow/). W [Lędyczku](https://adamzorib.github.io/ledyczek/) uciekł. [65](https://www.digitale-sammlungen.de/de/view/bsb10795760?page=925) Rok później siedział w areszcie w Szczecinku. 29 listopada 1852 roku wieczorem uciekł znowu. [66](https://www.digitale-sammlungen.de/de/view/bsb10795761?page=1393)
+Carl Marode był parobkiem z Gwdy Małej. Latem 1851 roku oskarżono go o kradzież i wieziono do sądu w Człuchowie. W [Lędyczku](https://adamzorib.github.io/ledyczek/) uciekł. [65](https://www.digitale-sammlungen.de/de/view/bsb10795760?page=925) Rok później siedział w areszcie w Szczecinku. 29 listopada 1852 roku wieczorem uciekł znowu. [66](https://www.digitale-sammlungen.de/de/view/bsb10795761?page=1393)
 
 ![„Ma łańcuch na ręce i nodze”](assets/list1852.webp)
 
@@ -138,11 +138,11 @@ Nazwisko Fuhlbrügge wraca tu wciąż na nowo. W 1841 roku nosił je nauczycie
 
 Ogłoszenie dziewczyny ze wsi w szczecińskiej gazecie, 15 lutego 1893 roku. [74](https://archive.org/details/jbc.bj.uj.edu.pl.0077_NDIGCZAS042923_110230259/page/n3)
 
-### Wiadomości ze starego kraju
+### Złodziej u ciotki
 
-Wielu ludzi z Pomorza wyjechało do Ameryki. Tamtejsze niemieckie gazety drukowały dla nich krótkie wieści z domu, wieś po wsi. Dlatego o Gwdzie Małej można przeczytać w Chicago i w Scranton w Pensylwanii. [38](https://archive.org/details/sim_abendpost-sonntagpost_1902-06-15_24) [39](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1915-12-02_1)
+W maju 1897 roku ktoś ukradł w Gwdzie Małej brązowego konia. Do [Człuchowa](https://adamzorib.github.io/czluchow/) wysłano telegram. Właśnie wtedy nieznajomy przyszedł tam do handlarza i chciał mu sprzedać konia. Handlarza nie było w domu. Jego żona wzięła zwierzę na przechowanie i zamknęła stajnię. Następnego dnia było pewne: to ten koń. [83](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_126_264496/page/n2)
 
-W czerwcu 1902 roku „Sonntagpost” z Chicago podał, że spłonęła stodoła i obie stajnie Theodora Gohlkego. [38](https://archive.org/details/sim_abendpost-sonntagpost_1902-06-15_24) W listopadzie, że Julius Wrase z Gwdy Małej dostał trzy lata ciężkiego więzienia, bo namawiał kogoś do podpalenia. [37](https://archive.org/details/sim_abendpost-sonntagpost_1902-11-16_46) Czy chodziło o ten sam pożar, gazeta nie mówi. W grudniu 1915 roku czytelnicy w Scranton dowiedzieli się o pożarze domu Bahra. Ogień objął też domy sąsiadów. Zatrzymano mężczyznę, który od pewnego czasu przebywał we wsi. [39](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1915-12-02_1)
+Złodziej coś przeczuł i zniknął. Potem ukradł jeszcze krowę w Lipce i od razu ją sprzedał. 29 maja przyszedł w Człuchowie do swojej ciotki i tam go aresztowano. Był to robotnik Kurzhals, rodem z [Nieżywięcia](https://adamzorib.github.io/niezywiec/). Miał przy sobie około 60 marek. Nawet jego ubranie było kradzione. [83](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_126_264496/page/n2)
 
 ### W śnieżycy
 
@@ -151,6 +151,12 @@ W czerwcu 1902 roku „Sonntagpost” z Chicago podał, że spłonęła stodo
 ![Kilka wierszy z domu](assets/sniezyca1901.webp)
 
 O żonie rybaka Wenzla napisała gazeta z Chicago, 14 kwietnia 1901 roku. [76](https://archive.org/details/sim_abendpost-sonntagpost_1901-04-14_15/page/n13)
+
+### Wiadomości ze starego kraju
+
+Wielu ludzi z Pomorza wyjechało do Ameryki. Tamtejsze niemieckie gazety drukowały dla nich krótkie wieści z domu, wieś po wsi. Dlatego o Gwdzie Małej można przeczytać w Chicago i w Scranton w Pensylwanii. [38](https://archive.org/details/sim_abendpost-sonntagpost_1902-06-15_24) [39](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1915-12-02_1)
+
+W czerwcu 1902 roku „Sonntagpost” z Chicago podał, że spłonęła stodoła i obie stajnie Theodora Gohlkego. [38](https://archive.org/details/sim_abendpost-sonntagpost_1902-06-15_24) W listopadzie, że Julius Wrase z Gwdy Małej dostał trzy lata ciężkiego więzienia, bo namawiał kogoś do podpalenia. [37](https://archive.org/details/sim_abendpost-sonntagpost_1902-11-16_46) Czy chodziło o ten sam pożar, gazeta nie mówi. W grudniu 1915 roku czytelnicy w Scranton dowiedzieli się o pożarze domu Bahra. Ogień objął też domy sąsiadów. Zatrzymano mężczyznę, który od pewnego czasu przebywał we wsi. [39](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1915-12-02_1)
 
 ## 1918–1945 · Własna szkoła, wspólny los
 
@@ -273,6 +279,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **15 II 1893** — Szwaczka szuka pracy, najchętniej w Szczecinie. [74](https://archive.org/details/jbc.bj.uj.edu.pl.0077_NDIGCZAS042923_110230259/page/n3)
 
 **2 XII 1895** — Spis: 590 mieszkańców. [20](https://www.digitale-sammlungen.de/de/view/bsb11865513?page=126)
+
+**29 V 1897** — Złodziej konia wpada u swojej ciotki. [83](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_126_264496/page/n2)
 
 **14 IV 1901** — Gazeta z Chicago pisze o żonie rybaka, która zamarzła w śnieżycy. [76](https://archive.org/details/sim_abendpost-sonntagpost_1901-04-14_15/page/n13)
 
@@ -697,6 +705,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 82. [Thorner Zeitung, 27 XI 1906](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592494/page/n1) · DE  
    Wiadomość z Człuchowa z 25 listopada: na stacji Schönau (Drzonowo) pociąg towarowy wjechał w pociąg z robotnikami. Pociąg osobowy do Szczecinka stał pół godziny na stacji Küdde. — Odczyt ze skanu · XII 2026
+
+83. [„Der Gesellige”, Grudziądz, nr 126, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_126_264496/page/n2) · DE  
+   Wiadomość z Człuchowa z 30 maja: koń skradziony w Gwdzie Małej — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
