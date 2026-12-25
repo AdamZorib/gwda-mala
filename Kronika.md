@@ -116,7 +116,7 @@ Od 1912 roku Gwda Mała miała własny budynek szkoły. [43](https://neustettin
 
 ### Wieś z mapy
 
-Mapa z 1936 roku pokazuje długą ulicę, która za mostem rozdziela się na dwie. Jedna prowadzi do Białego Boru, druga do Czarnego. Przy tej drugiej, na końcu wsi, stoi dworzec. [48](https://maps.mapywig.org/) Na północ od domów mapa zaznacza łąki, a po drugiej stronie rzeki, między wodą a torami, pola o nazwie Fürstinland, ziemia księżnej.
+Mapa z 1936 roku pokazuje długą ulicę, która za mostem rozdziela się na dwie. Jedna prowadzi do [Białego Boru](https://adamzorib.github.io/bialy-bor/), druga do Czarnego. Przy tej drugiej, na końcu wsi, stoi dworzec. [48](https://maps.mapywig.org/) Na północ od domów mapa zaznacza łąki, a po drugiej stronie rzeki, między wodą a torami, pola o nazwie Fürstinland, ziemia księżnej.
 
 ### Luty 1945 roku
 
