@@ -190,9 +190,9 @@ W listopadzie 1965 roku gazeta przedstawiła Aurelię Ossowską z Gwdy Małej
 
 ### Najmłodszy z dziewięciorga
 
-W czerwcu 1968 roku dziennikarz przyszedł do liceum w Szczecinku w czasie matur. Rozmawiał między innymi z Eugeniuszem Markaniczem z Gwdy Małej. Chłopak wybrał szkołę rolniczą w Szczecinie i miał gotowy plan. „Kiedy skończę, to wrócę. Poprowadzę wzorowe gospodarstwo. W mojej wsi nikt takiego nie widział”. Ojciec miał osiem hektarów i liczył na następcę. Rodzeństwo obiecało, że będzie brata „ubierać, obuwać, zaopatrywać w podręczniki”. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68869)
+W czerwcu 1968 roku dziennikarz przyszedł do liceum w Szczecinku w czasie matur. Rozmawiał między innymi z Eugeniuszem z Gwdy Małej. Chłopak wybrał szkołę rolniczą w Szczecinie i miał gotowy plan. „Kiedy skończę, to wrócę. Poprowadzę wzorowe gospodarstwo. W mojej wsi nikt takiego nie widział”. Ojciec miał osiem hektarów i liczył na następcę. Rodzeństwo obiecało, że będzie brata „ubierać, obuwać, zaopatrywać w podręczniki”. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68869)
 
-Pod koniec lata inny tekst opisywał ojca, Mikołaja Markanicza. Eugeniusz właśnie dostał się na studia. Do domu przysłał kartkę: „Na ponad 600 kandydatów, tylko 180 miejsc”. Wcześniej wstawał o świcie, żeby zdążyć na autobus do liceum w Szczecinku. Jako jedyny z dziewięciorga rodzeństwa chciał zostać inżynierem. W domu uczył się „dniem i nocą”, ale i tak wyrzucał gnój i ścielił bydłu słomę. [27](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68686)
+Pod koniec lata inny tekst opisywał jego ojca. Eugeniusz właśnie dostał się na studia. Do domu przysłał kartkę: „Na ponad 600 kandydatów, tylko 180 miejsc”. Wcześniej wstawał o świcie, żeby zdążyć na autobus do liceum w Szczecinku. Jako jedyny z dziewięciorga rodzeństwa chciał zostać inżynierem. W domu uczył się „dniem i nocą”, ale i tak wyrzucał gnój i ścielił bydłu słomę. [27](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68686)
 
 „Niech będzie jak chce, ja już stary, ósmy krzyżyk i zdrowie nie najlepsze”, powiedział ojciec. Reporter zauważył, że mówił o synu z wielkim uznaniem. Zięć i starszy syn obiecali, że będą studentowi pomagać. Samego Eugeniusza reporter nie zastał. Był na praktyce w majątku, przy żniwach. [27](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68686) Czy wrócił i poprowadził wzorowe gospodarstwo, nie wiemy.
 
@@ -294,9 +294,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XI 1965** — Gazeta przedstawia nauczycielkę Aurelię Ossowską. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66043)
 
-**26 VI 1968** — Gazeta drukuje rozmowę z maturzystą Eugeniuszem Markaniczem. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68869)
+**26 VI 1968** — Gazeta drukuje rozmowę z maturzystą Eugeniuszem z Gwdy Małej. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68869)
 
-**VIII 1968** — Eugeniusz Markanicz zostaje studentem. [27](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68686)
+**VIII 1968** — Eugeniusz zostaje studentem. [27](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68686)
 
 **1971** — Zakład Przerobu Kredy Pastewnej szuka laboranta. [29](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71404)
 
@@ -361,8 +361,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Albert Brüchert** — ostatni niemiecki sołtys
 
 **Heinrich Pahl** — rolnik zaginiony w 1945 roku
-
-**Mikołaj i Eugeniusz Markaniczowie** — ojciec i syn, 1968 rok
 
 ### Gdzie szukać śladów rodziny?
 
@@ -626,7 +624,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 59–60: generał Haxo i major v. Borck w Groß i Klein Küdde, 19 i 20 I 1813, tyfus w obu wsiach. S. 146: 17 II 1813 obu wsi nie można zająć na kwatery z powodu choroby. — Odczyt ze skanu · XII 2026
 
 58. [„Głos Słupski”, nr 153, 26 VI 1968](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68869) · PL  
-   Reportaż o maturzystach z Liceum Ogólnokształcącego w Szczecinku, wśród nich Eugeniusz Markanicz. — Tekst rozpoznany maszynowo · XII 2026
+   Reportaż o maturzystach z Liceum Ogólnokształcącego w Szczecinku, wśród nich Eugeniusz z Gwdy Małej. — Tekst rozpoznany maszynowo · XII 2026
 
 59. [„Głos Słupski”, nr 353, XII 1971](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71470) · PL  
    Zmiana rozkładu porannego pociągu Szczecinek – Słupsk od 20 XII 1971. — Tekst rozpoznany maszynowo · XII 2026
