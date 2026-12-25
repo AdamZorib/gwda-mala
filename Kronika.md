@@ -106,6 +106,8 @@ Historia jego pułku podaje imię: Ferdinand. Został ranny 1 lutego 1871 roku 
 
 1 października 1878 roku ruszyła kolej ze Szczecinka w stronę Słupska. [18](https://www.digitale-sammlungen.de/de/view/bsb11363799?page=372) Stacja nazywała się Küdde i służyła obu wsiom, ale stanęła na ziemi Gwdy Małej. [20](https://www.digitale-sammlungen.de/de/view/bsb11865513?page=126) Tym razem to większa wieś musiała chodzić do mniejszej.
 
+W czwartek 22 listopada 1906 roku stał tu przez pół godziny pociąg osobowy do Szczecinka. Tor musiał być wolny dla pociągu ratunkowego. Na stacji w [Drzonowie](https://adamzorib.github.io/drzonowo/#zderzenie1906) pociąg towarowy wjechał wtedy w pociąg z robotnikami. [82](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592494/page/n1)
+
 ![Wieś z dworcem](assets/mapa1888.webp)
 
 Kl. Küdde po prawej stronie rzeki. Przy linii kolejowej skrót Bhf., czyli dworzec. [40](https://commons.wikimedia.org/wiki/File:(Composite_of)_Sheet_159._Neustettin._Karte_des_Deutschen_Reiches._(IA_dr_composite-of-sheet-159-neustettin-karte-des-deutschen-reiches-5820159c).jpg)
@@ -694,6 +696,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 81. [Gminna ewidencja zabytków gminy Szczecinek, karty adresowe](https://bip.gminaszczecinek.pl/fileadmin/bip_files/ugszczecinek/GEZ-BIP-2020_02.pdf) · PL  
    Po jednej karcie na zabytek: zdjęcie, położenie, data powstania. Większość kart z 2014 roku. — Sprawdzono ze źródłem · XII 2026
+
+82. [Thorner Zeitung, 27 XI 1906](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592494/page/n1) · DE  
+   Wiadomość z Człuchowa z 25 listopada: na stacji Schönau (Drzonowo) pociąg towarowy wjechał w pociąg z robotnikami. Pociąg osobowy do Szczecinka stał pół godziny na stacji Küdde. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
