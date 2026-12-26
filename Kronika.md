@@ -254,7 +254,7 @@ W 1948 roku w Gwdzie Małej mieszkało 258 osób, mniej niż połowa dawnej 
 
 ### Kółko i fabryka, której nie było
 
-W styczniu 1957 roku gazeta wymieniła Gwdę Małą wśród czterech miejscowości, w których powstały pierwsze kółka rolnicze w powiecie. [32](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71423) Zapowiadano też nowoczesną fabrykę płyt pilśniowych. [33](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71669) Śladu po niej nie znaleźliśmy. Były za to mniejsze zakłady. Jeden mielił odpady skór na mączkę bogatą w azot. W 1967 roku sprawdzano, czy da się nią karmić zwierzęta. [26](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66374) Drugi przerabiał kredę na paszę. W 1971 roku szukał laboranta i obiecywał mu pokój. Rok później ogłosił remont za 200 tysięcy złotych. [29](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71404) [30](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71986) Tutejsze zakłady pomagały też szkole w Gwdzie Wielkiej. [34](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3418)
+W styczniu 1957 roku gazeta wymieniła Gwdę Małą wśród czterech miejscowości, w których powstały pierwsze kółka rolnicze w powiecie. [32](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71423) W tym samym miesiącu pisała o planie dużej fabryki płyt pilśniowych w Gwdzie Wielkiej. Budowa miała się zacząć w 1959 roku i kosztować 85 milionów złotych. Pracę miało dostać ponad 350 osób. [110](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71433) W kwietniu podała, że zatwierdzono plan rozwoju przemysłu i że fabryka powstanie w Gwdzie Małej. [33](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71669) Śladu po niej nie znaleźliśmy. Były za to mniejsze zakłady. Jeden mielił odpady skór na mączkę bogatą w azot. W 1967 roku sprawdzano, czy da się nią karmić zwierzęta. [26](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66374) Drugi przerabiał kredę na paszę. W 1971 roku szukał laboranta i obiecywał mu pokój. Rok później ogłosił remont za 200 tysięcy złotych. [29](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71404) [30](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71986) Tutejsze zakłady pomagały też szkole w Gwdzie Wielkiej. [34](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3418)
 
 Gospodarze pracowali w tym czasie na własnych polach. W 1967 roku wyróżniono ich zespół w konkursie na uprawę łąk. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66702) W sierpniu 1973 roku przy końcu żniw pomógł im kombajn z bazy maszynowej za rzeką. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73053)
 
@@ -283,6 +283,12 @@ Pociągi zatrzymują się tu nadal. Jadą do Szczecinka, Miastka i Słupska. Da
 ![Stary ciągnik](assets/ciagnik.webp)
 
 Zielony traktor na podwórku w Gwdzie Małej. Fot. MOs810, Wikimedia Commons, CC BY-SA 4.0. [52](https://commons.wikimedia.org/wiki/File:MOs810,_WG_2015_54_Okonecczyzna_(Gwda_Mala_tractor).JPG)
+
+### Szkoła za rzeką
+
+W 1999 roku w Gwdzie Wielkiej powstało [gimnazjum](https://adamzorib.github.io/gwda-wielka/#gimnazjum1999). Raport z 2014 roku wymienia 25 miejscowości, które należały do obwodu tej szkoły. Jedną z nich była Gwda Mała. [111](https://bip.kuratorium.szczecin.pl/attachments/download/1432)
+
+W 2002 roku spis naliczył we wsi 205 mieszkańców i 73 gospodarstwa domowe. W 31 z nich mieszkały po dwie osoby. [63](https://www.polskawliczbach.pl/wies_Gwda_Mala)
 
 ### Dwa cmentarze w polu
 
@@ -415,6 +421,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VIII 1972** — Zapowiedziany remont linii energetycznej. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71957)
 
 **VIII 1973** — Kombajn zza rzeki pomaga przy żniwach. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73053)
+
+**2002** — Spis: 205 mieszkańców i 73 gospodarstwa domowe. [63](https://www.polskawliczbach.pl/wies_Gwda_Mala)
 
 **2014** — Powstaje winnica. [45](https://winnicepomorzazachodniego.pl/winnica/winnica-gwda-mala/)
 
@@ -753,7 +761,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Mieszkańcy gminy Klein Küdde: 1933: 549, 1939: 590. — Sprawdzono ze źródłem · XII 2026
 
 63. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Gwda_Mala) · PL  
-   Mieszkańcy w spisach powszechnych: 205 w 2002 roku i 225 w 2021 roku. — Sprawdzono ze źródłem · XII 2026
+   Mieszkańcy w spisach powszechnych: 205 w 2002 roku i 225 w 2021 roku. W 2002 roku 73 gospodarstwa domowe, w tym 31 dwuosobowych. — Sprawdzono ze źródłem · XII 2026
 
 64. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
@@ -892,6 +900,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 109. [Deutsche Tageszeitung, 5 VI 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JLX7SATREY7SRAXZ4EQ5QZQ46GNH2O3U?issuepage=12) · DE  
    S. 12: ogłoszenie podpisane Mosher. — Odczyt ze skanu · XII 2026
+
+110. [Głos Koszaliński / Głos Słupski, nr 22 z 22 I 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71433) · PL  
+   S. 8, rubryka wspomnień, wiadomość z 22 I 1957: rozważana fabryka płyt pilśniowych w Gwdzie Wielkiej, budowa od 1959 roku, ponad 350 osób, 85 mln zł. — Tekst rozpoznany maszynowo · XII 2026
+
+111. [Kuratorium Oświaty w Szczecinie, raport z ewaluacji: Publiczne Gimnazjum w Gwdzie Wielkiej, IX 2014](https://bip.kuratorium.szczecin.pl/attachments/download/1432) · PL  
+   S. 3: gimnazjum od 1999 roku; lista 25 miejscowości obwodu, wśród nich Gwda Mała. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
