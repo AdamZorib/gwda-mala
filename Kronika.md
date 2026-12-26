@@ -202,7 +202,11 @@ Skąd wziął się ranny jeleń, gazety piszą różnie. Według jednej postrzel
 
 W 1911 roku niemiecki parlament wydrukował spis pism od obywateli. Numer 992 to pismo Moßnera z Gwdy Małej. Chodziło mu o zmianę zasad, według których uczestnicy wojen dostawali zapomogi. Pismo przekazał poseł Hahn. Komisja uznała, że nie nadaje się ono do omówienia na posiedzeniu. [90](https://www.digitale-sammlungen.de/de/view/bsb00003346?page=134) Powiatu spis nie podaje, ale drugiej wsi o nazwie Klein Küdde nie znamy.
 
-Moßner od dawna chciał sprzedać gospodarstwo. W 1894 roku żądał za nie 50 000 marek. Miało wtedy 645 mórg, piętnaście sztuk bydła, sześć koni i siedem świń. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z3EBCL72VDUNF64UGNITOCLQH525ZZ6C?issuepage=4) Majątek kupił dopiero w 1913 roku Giesel ze Szczecina. Było to już tylko około 382 mórg. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YZISTV5BH5AEMIGQ2RNIILVJHMQT5R6D?issuepage=7) Pewnie chodzi przez cały czas o tego samego Moßnera.
+Moßner od dawna chciał sprzedać gospodarstwo. W 1894 roku żądał za nie 50 000 marek. Miało wtedy 645 mórg, piętnaście sztuk bydła, sześć koni i siedem świń. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z3EBCL72VDUNF64UGNITOCLQH525ZZ6C?issuepage=4) Potem ogłaszał sprzedaż jeszcze co najmniej trzy razy. W 1895 roku zachwalał bliskość wielkiego poligonu w Czarnem, „gdzie wszystko można drogo sprzedać”. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DNYKEI4F2GRH6REORMSQD3YLHKQTIBHO?issuepage=4) W 1897 roku pisał, że chce się zająć czymś innym. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OVLS63KGMZT2RYMCBXZUJFDG2IG6K47W?issuepage=4) Cena prawie się nie zmieniała. W 1902 roku było to 51 000 marek. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JLX7SATREY7SRAXZ4EQ5QZQ46GNH2O3U?issuepage=12) Majątek kupił dopiero w 1913 roku Giesel ze Szczecina. Było to już tylko około 382 mórg. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YZISTV5BH5AEMIGQ2RNIILVJHMQT5R6D?issuepage=7) Pewnie chodzi przez cały czas o tego samego Moßnera.
+
+![Blisko poligonu](assets/u_mossner1895.webp)
+
+Moßner ogłasza sprzedaż gospodarstwa w Gwdzie Małej, 3 października 1895 roku. Zamiast „Schießplatz”, czyli poligon, wydrukowano „Schiffplatz”, plac dla statków. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DNYKEI4F2GRH6REORMSQD3YLHKQTIBHO?issuepage=4)
 
 ### Listy strat
 
@@ -357,6 +361,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **13 XII 1892** — Wypadek karczmarzowej. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_295_246055)
 
 **15 II 1893** — Szwaczka szuka pracy, najchętniej w Szczecinie. [74](https://archive.org/details/jbc.bj.uj.edu.pl.0077_NDIGCZAS042923_110230259/page/n3)
+
+**3 X 1895** — Moßner znów chce sprzedać gospodarstwo. Chwali bliskość poligonu. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DNYKEI4F2GRH6REORMSQD3YLHKQTIBHO?issuepage=4)
 
 **2 XII 1895** — Spis: 590 mieszkańców. [20](https://www.digitale-sammlungen.de/de/view/bsb11865513?page=126)
 
@@ -877,6 +883,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 106. [Vorwärts, 9 VII 1932](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z32RMKJLXBJSBMFU3L4UHRAQQWU6ANMO?issuepage=6) · DE  
    S. 6: „Zlecenie dla nas”: redakcja szuka dwóch wioślarzy — Odczyt ze skanu · XII 2026
+
+107. [Deutsche Tageszeitung, 3 X 1895](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DNYKEI4F2GRH6REORMSQD3YLHKQTIBHO?issuepage=4) · DE  
+   S. 4: ogłoszenie podpisane Mossner. — Odczyt ze skanu · XII 2026
+
+108. [Deutsche Tageszeitung, 20 X 1897](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OVLS63KGMZT2RYMCBXZUJFDG2IG6K47W?issuepage=4) · DE  
+   S. 4: ogłoszenie podpisane Mossner. — Odczyt ze skanu · XII 2026
+
+109. [Deutsche Tageszeitung, 5 VI 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JLX7SATREY7SRAXZ4EQ5QZQ46GNH2O3U?issuepage=12) · DE  
+   S. 12: ogłoszenie podpisane Mosher. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
