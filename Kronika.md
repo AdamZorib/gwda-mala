@@ -94,7 +94,7 @@ W 1855 roku August Koglin z Gwdy Małej chciał postawić na swojej ziemi pie
 
 ### Dwieście talarów na kolej
 
-Zanim we wsi stanął dworzec, planowano kolej z Węgorzyna do Chojnic. Pieniądze na nią zbierano, sprzedając akcje. Na liście chętnych jest gospodarz R. Kundenreich z Gwdy Małej. Zapisał się na 200 talarów. Listę poświadczono w Berlinie 14 kwietnia 1870 roku. [85](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=52)
+Zanim we wsi stanął dworzec, planowano kolej z Węgorzyna do Chojnic. Zbierano podpisy ludzi, którzy obiecywali kupić jej akcje. Na liście chętnych jest gospodarz R. Kundenreich z Gwdy Małej. Zapisał się na 200 talarów. Listę poświadczono w Berlinie 14 kwietnia 1870 roku. [85](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=52)
 
 W 1873 roku specjalna komisja badała, jak w Prusach przyznawano pozwolenia na budowę kolei. Zajęła się też tą linią. Jej raport z całą listą trafił do Izby Deputowanych, czyli do jednej z dwóch izb pruskiego parlamentu. [85](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=52) Czy Kundenreich wpłacił pieniądze i co się z nimi stało, nie wiemy.
 
