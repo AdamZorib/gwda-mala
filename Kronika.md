@@ -887,7 +887,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 4: pożar u Bahra i u sąsiadów — Odczyt ze skanu · XII 2026
 
 105. [Deutsche Tageszeitung, 26 I 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7DGDSYGMZRQAWUVXPH6ZEWY6KPNJPLAL?issuepage=6) · DE  
-   S. 6: nocny napad na gospodarza — Tekst rozpoznany maszynowo · XII 2026
+   S. 6: nocny napad na gospodarza — Odczyt ze skanu · XII 2026
 
 106. [Vorwärts, 9 VII 1932](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z32RMKJLXBJSBMFU3L4UHRAQQWU6ANMO?issuepage=6) · DE  
    S. 6: „Zlecenie dla nas”: redakcja szuka dwóch wioślarzy — Odczyt ze skanu · XII 2026
