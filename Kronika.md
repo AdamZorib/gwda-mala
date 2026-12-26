@@ -256,7 +256,7 @@ Nie o wszystkich wiadomo, co się z nimi stało. Rolnika Heinricha Pahla, urod
 
 ### Nowi mieszkańcy
 
-W 1948 roku w Gwdzie Małej mieszkało 258 osób, mniej niż połowa dawnej liczby. [43](https://neustettin.aicoo.de/kuedde/) Wśród nowych gospodarzy byli Ukraińcy, przesiedleni w 1947 roku. [24](https://polona.pl/preview/d7b03980-c3f0-4b55-855e-8209dd6a295f) Urzędnicy uznali, że wszystko, co stąd pochodzi, będzie się nazywać „małogwdziańskie”. [41](https://archive.org/details/jbc.bj.uj.edu.pl.0009_NDIGCZAS038538_106406090)
+W 1948 roku w Gwdzie Małej mieszkało 258 osób, mniej niż połowa dawnej liczby. [43](https://neustettin.aicoo.de/kuedde/) Wśród nowych gospodarzy byli Ukraińcy, przesiedleni przymusowo w 1947 roku. [24](https://polona.pl/preview/d7b03980-c3f0-4b55-855e-8209dd6a295f) Urzędnicy uznali, że wszystko, co stąd pochodzi, będzie się nazywać „małogwdziańskie”. [41](https://archive.org/details/jbc.bj.uj.edu.pl.0009_NDIGCZAS038538_106406090)
 
 ### Kółko i fabryka, której nie było
 
