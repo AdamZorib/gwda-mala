@@ -36,7 +36,7 @@ Klein Küdde: koń, wół, dziesięć owiec, pięć świń i osiem gęsi. [5](h
 
 ### Rekruci
 
-W 1734 roku obie wsie przydzielono jednemu szwadronowi dragonów. To z nich miał brać żołnierzy. W Gwdzie Małej naliczono 29 domów razem z młynem. [47](https://archive.org/details/rcin.org.pl.WA308_1387_P369-Bd38_BALTISCHE-STUDIEN_I_14169) W kwietniu 1760 roku przez okolicę przeszli kozacy i splądrowali „pomorską wieś Kudde”. [6](https://www.digitale-sammlungen.de/de/view/bsb10404890?page=201) Którą z dwóch, źródło nie mówi.
+W 1734 roku obie wsie przydzielono jednemu szwadronowi dragonów. To z nich miał brać żołnierzy. W Gwdzie Małej naliczono 29 domów razem z młynem. [47](https://archive.org/details/rcin.org.pl.WA308_1387_P369-Bd38_BALTISCHE-STUDIEN_I_14169) W kwietniu 1759 roku przez okolicę przeszli kozacy i splądrowali „pomorską wieś Kudde”. [6](https://www.digitale-sammlungen.de/de/view/bsb10404890?page=201) Którą z dwóch, źródło nie mówi.
 
 ## 1772–1871 · Marynarz daleko od morza
 
@@ -527,8 +527,8 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 5. [Jubelschrift (Pomorskie Towarzystwo Ekonomiczne), 1856](https://www.digitale-sammlungen.de/de/view/bsb10308803?page=111) · DE  
    s. 93–99: spis zwierząt domowych zabitych na Pomorzu przez wilki i niedźwiedzie w latach 1739–1745; s. 99 Groß Küdde i Klein Küdde — Odczyt ze skanu · XII 2026
 
-6. [Beyträge zur neuern Staats- und Krieges-Geschichte, Stück 8, 1760](https://www.digitale-sammlungen.de/de/view/bsb10404890?page=201) · DE  
-   s. 190–192: kozacy w „Dorf Kudde” 6 IV 1760, bitwa pod Neustettin, splądrowanie wsi — Odczyt ze skanu · XII 2026
+6. [Beyträge zur neuern Staats- und Krieges-Geschichte, t. 8, Gdańsk 1760](https://www.digitale-sammlungen.de/de/view/bsb10404890?page=201) · DE  
+   s. 190–192: kozacy w „Dorf Kudde” 6 IV 1759 (roku strona nie podaje), bitwa pod Neustettin, splądrowanie wsi — Odczyt ze skanu · XII 2026
 
 7. [Baltische Studien, 1892](https://www.digitale-sammlungen.de/de/view/bsb11575572?page=246) · DE  
    s. 246 skanu: księgi kościelne Küdde od 1685 i 1695 r. — Tekst rozpoznany maszynowo · XII 2026
