@@ -228,6 +228,8 @@ W styczniu 1957 roku gazeta wymieniła Gwdę Małą wśród czterech miejscowo
 
 Gospodarze pracowali w tym czasie na własnych polach. W 1967 roku wyróżniono ich zespół w konkursie na uprawę łąk. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66702) W sierpniu 1973 roku przy końcu żniw pomógł im kombajn z bazy maszynowej za rzeką. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73053)
 
+W sierpniu 1972 roku elektrycy mieli remontować linię, która biegła przez Gwdę Małą. Zakład uprzedził, że może zabraknąć prądu, a na polach mogą być szkody. Obiecał za nie zapłacić. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71957) W następne lato przyszło nowe ostrzeżenie. Zakład ostrzegał, żeby nie paść krów przy malowanych słupach, bo środek do konserwacji był trujący. [93](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72792)
+
 ### Nauczycielka
 
 W listopadzie 1965 roku gazeta przedstawiła Aurelię Ossowską z Gwdy Małej. Kierowała związkiem nauczycieli w powiecie szczecineckim. Mieszkała poza miastem, ale „nie liczy się nigdy z godzinami urzędowania”, napisała gazeta. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66043)
@@ -246,6 +248,8 @@ W sierpniu 1969 roku parowozy na linii do [Drzonowa](https://adamzorib.github.
 
 Jesienią 1971 roku wymieniano tory i pociągi się spóźniały. Kolej znalazła prosty sposób. Od 20 grudnia poranny pociąg do Słupska odjeżdżał dwadzieścia minut wcześniej. Kto jechał z Gwdy Małej do pracy albo do szkoły, musiał być na peronie o 4.27. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71202) [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71470)
 
+Pociągi zatrzymują się tu nadal. Jadą do Szczecinka, Miastka i Słupska. Dawna stacja jest już tylko przystankiem. [95](https://pl.wikipedia.org/wiki/Gwda_Ma%C5%82a_(przystanek_kolejowy)) W 2017 roku wsiadało i wysiadało na nim najwyżej dziewięć osób na dobę. [94](https://utk.gov.pl/pl/aktualnosci/14537,Najwieksze-i-najmniejsze-stacje-w-Polsce.html)
+
 ![Stary ciągnik](assets/ciagnik.webp)
 
 Zielony traktor na podwórku w Gwdzie Małej. Fot. MOs810, Wikimedia Commons, CC BY-SA 4.0. [52](https://commons.wikimedia.org/wiki/File:MOs810,_WG_2015_54_Okonecczyzna_(Gwda_Mala_tractor).JPG)
@@ -257,6 +261,10 @@ Dawni mieszkańcy zostawili po sobie dwa ewangelickie cmentarze z XIX wieku. Je
 ### Winnica
 
 W 2014 roku nad Dołgą założono winnicę. Ma 0,35 hektara. Rosną w niej odmiany Regent i Solaris. [45](https://winnicepomorzazachodniego.pl/winnica/winnica-gwda-mala/) To mniej dziwne, niż się wydaje. Na mapie z 1936 roku wzgórze za Dołgą, na skraju Gwdy Wielkiej, nazywa się Winnica. [48](https://maps.mapywig.org/)
+
+### Woda z miasta
+
+Wieś leży nad Gwdą i Dołgą, ale woda w kranach płynie ze Szczecinka. W 2024 roku Gwda Mała była jedną z ośmiu wsi gminy podłączonych do miejskiego wodociągu. [96](https://www.gov.pl/attachment/df1a68f7-6d27-47c6-986c-741670fbd1dd) Od kiedy, nie ustaliliśmy.
 
 ### Nil
 
@@ -362,9 +370,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **20 XII 1971** — Poranny pociąg odjeżdża o 4.27. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71470)
 
+**VIII 1972** — Zapowiedziany remont linii energetycznej. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71957)
+
 **VIII 1973** — Kombajn zza rzeki pomaga przy żniwach. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73053)
 
 **2014** — Powstaje winnica. [45](https://winnicepomorzazachodniego.pl/winnica/winnica-gwda-mala/)
+
+**2017** — Na przystanku najwyżej dziewięć osób na dobę. [94](https://utk.gov.pl/pl/aktualnosci/14537,Najwieksze-i-najmniejsze-stacje-w-Polsce.html)
 
 ## Liczby, nazwy, osoby
 
@@ -784,6 +796,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 91. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks niemieckich list strat: 103 wpisy z miejscem Klein Küdde, Kreis Neustettin, 86 różnych nazwisk z imieniem, 23 ze słowem „tot”. Także z przekręconą nazwą, na przykład Kl. Kidde. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+
+92. [„Głos”, nr 218, 5 VIII 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71957) · PL  
+   Ogłoszenie Zakładu Energetycznego w Słupsku: remont linii w sierpniu, przerwy w prądzie, zapłata za szkody na polach. Na liście wsi Gwda Mała. — Tekst rozpoznany maszynowo · XII 2026
+
+93. [„Głos”, nr 187, 6 VII 1973](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72792) · PL  
+   Ogłoszenie Zakładu Energetycznego w Słupsku: nie wypasać bydła przy malowanych słupach, bo środki są toksyczne. Na liście wsi Gwda Mała. — Tekst rozpoznany maszynowo · XII 2026
+
+94. [Urząd Transportu Kolejowego, Dobowa wymiana pasażerska na stacjach kolejowych w Polsce w 2017 r.](https://utk.gov.pl/pl/aktualnosci/14537,Najwieksze-i-najmniejsze-stacje-w-Polsce.html) · PL  
+   Arkusz dołączony do strony: Gwda Mała, od 0 do 9 osób na dobę. — Sprawdzono ze źródłem · XII 2026
+
+95. [Gwda Mała (przystanek kolejowy), Wikipedia (wersja polska)](https://pl.wikipedia.org/wiki/Gwda_Ma%C5%82a_(przystanek_kolejowy)) · PL  
+   Przystanek, dawniej stacja. Połączenia do Szczecinka, Miastka i Słupska. — Sprawdzono ze źródłem · XII 2026
+
+96. [Sanepid w Szczecinku, Ocena obszarowa jakości wody do spożycia za 2024 rok](https://www.gov.pl/attachment/df1a68f7-6d27-47c6-986c-741670fbd1dd) · PL  
+   Osiem wsi gminy, wśród nich Gwda Mała, ma wodę z miejskiego wodociągu Bugno w Szczecinku. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
