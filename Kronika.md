@@ -84,9 +84,19 @@ Nie wiemy, jak go złapano. 8 kwietnia 1853 roku sąd przysięgłych w Szczeci
 
 W 1853 roku mieszkał we wsi Carl Gottlieb Groth. Miał 67 lat, pochodził z Carzin i był kiedyś marynarzem. Utrzymywał go fundusz dla ubogich. 30 kwietnia wieczorem uciekł opiekunom. Zakład w Szczecinku ogłosił w urzędowej gazecie, że go szuka. Dopisał, że Groth pewnie włóczy się po okolicy i że jest „teraz bez stałego miejsca”. [13](https://www.digitale-sammlungen.de/de/view/bsb10795762?page=503)
 
+### Piec do wapna
+
+W 1855 roku August Koglin z Gwdy Małej chciał postawić na swojej ziemi piec do wypalania wapna. Był wapiennikiem. Złożył w urzędzie rysunki i opis. Urząd w Szczecinku ogłosił to 10 lipca. Kto miał coś przeciw, mógł się zgłosić w ciągu czterech tygodni. [84](https://www.digitale-sammlungen.de/de/view/bsb10795764?page=766) Czy piec powstał, nie wiemy.
+
 ### Szosa
 
 1 stycznia 1866 roku otwarto nową szosę ze Szczecinka przez Gwdę Małą w stronę Czarnego, aż do granicy rejencji, czyli okręgu większego od powiatu. Za przejazd płaciło się przy rogatce w Szczecinku. [14](https://www.digitale-sammlungen.de/de/view/bsb10001671?page=503) Kilka miesięcy później wybuchła wojna z Austrią. Na liście strat jest muszkieter Johann Wilhelm Spors z Gwdy Małej. Zaginął. [15](https://www.digitale-sammlungen.de/de/view/bsb10486496?page=125)
+
+### Dwieście talarów na kolej
+
+Zanim we wsi stanął dworzec, planowano kolej z Węgorzyna do Chojnic. Pieniądze na nią zbierano, sprzedając akcje. Na liście chętnych jest gospodarz R. Kundenreich z Gwdy Małej. Zapisał się na 200 talarów. Listę poświadczono w Berlinie 14 kwietnia 1870 roku. [85](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=52)
+
+W 1873 roku specjalna komisja badała, jak w Prusach przyznawano pozwolenia na budowę kolei. Zajęła się też tą linią. Jej raport z całą listą trafił do Izby Deputowanych, czyli do jednej z dwóch izb pruskiego parlamentu. [85](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=52) Czy Kundenreich wpłacił pieniądze i co się z nimi stało, nie wiemy.
 
 ## 1871–1918 · Wieś, o której pisano w Chicago
 
@@ -108,11 +118,19 @@ Historia jego pułku podaje imię: Ferdinand. Został ranny 1 lutego 1871 roku 
 
 W czwartek 22 listopada 1906 roku stał tu przez pół godziny pociąg osobowy do Szczecinka. Tor musiał być wolny dla pociągu ratunkowego. Na stacji w [Drzonowie](https://adamzorib.github.io/drzonowo/#zderzenie1906) pociąg towarowy wjechał wtedy w pociąg z robotnikami. [82](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592494/page/n1)
 
+Pierwsza wiadomość mówiła o dwóch zabitych robotnikach. [82](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592494/page/n1) Dwa dni później ta sama gazeta opisała wypadek na tej stacji jeszcze raz, ale inaczej. To najpewniej ten sam wypadek. Według tej wiadomości zginął jeden człowiek, robotnik Fritz Pantel z Gwdy Małej. Dwaj inni, mniej więcej siedemnastoletni, byli ciężko ranni w głowę. Pociąg z robotnikami cofano. Zwrotnica była źle ustawiona, więc wjechał na boczny tor. Uderzył tam w dwa wagony z beczkami spirytusu i podkładami. [89](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592499/page/n0) Ilu ludzi naprawdę zginęło, nie wiemy.
+
 ![Wieś z dworcem](assets/mapa1888.webp)
 
 Kl. Küdde po prawej stronie rzeki. Przy linii kolejowej skrót Bhf., czyli dworzec. [40](https://commons.wikimedia.org/wiki/File:(Composite_of)_Sheet_159._Neustettin._Karte_des_Deutschen_Reiches._(IA_dr_composite-of-sheet-159-neustettin-karte-des-deutschen-reiches-5820159c).jpg)
 
 Budynek, który dziś stoi przy torach, jest młodszy niż sama stacja. Spis zabytków gminy podaje, że zbudowano go około 1910 roku. [80](https://bip.gminaszczecinek.pl/fileadmin/bip_files/ugszczecinek/z1u847n24.pdf)
+
+### Odznaka dla nauczyciela
+
+W 1881 roku szukano do wsi nauczyciela. Posada miała być wolna od 1 maja. Dochód wynosił 750 marek, a mieszkanie i opał były za darmo. [86](https://www.digitale-sammlungen.de/de/view/bsb11481047?page=120)
+
+W listopadzie odznakę od króla dostał Nicolaus, emerytowany nauczyciel i kościelny z Gwdy Małej. Przy jego nazwisku druk dodaje „m. 50”. [87](https://www.digitale-sammlungen.de/de/view/bsb11500171?page=431) To najpewniej odznaka z liczbą 50, za pięćdziesiąt lat pracy. Czy wolna posada była po nim, nie wiemy.
 
 ### 616 osób
 
@@ -125,6 +143,14 @@ Curt Kundenreich urodził się w Gwdzie Małej 5 grudnia 1865 roku. Dziewięć
 ### Zła sława na dwie wsie
 
 W Szczecinku mówiono o ludziach z obu Gwd jednakowo: „ut de Tschüdd”. Tak brzmiało Küdde w miejscowej gwarze. W 1886 roku badacz okolicy zapisał, że każdą bójkę na jarmarku przypisywano właśnie im. [35](https://www.digitale-sammlungen.de/de/view/bsb11575566?page=25) Czy bardziej zawinili ci z Wielkiej, czy ci z Małej, nikt nie rozdzielał. W 1876 roku wybrano za to rozjemców, którzy mieli godzić zwaśnionych sąsiadów. W Gwdzie Małej był nim gospodarz Lemke, a zastępował go Bleck. [36](https://www.digitale-sammlungen.de/de/view/bsb11326840?page=203) Więcej o tym w [Kronice Gwdy Wielkiej](https://adamzorib.github.io/gwda-wielka/#slawa).
+
+### Kurze oczy
+
+W 1886 roku czasopismo dla dzieci „Kinder-Gartenlaube” ogłosiło konkurs z zagadką. Rozwiązanie brzmiało „Hühneraugen”. Dosłownie to kurze oczy, ale Niemcy nazywają tak odciski na stopach. Przyszło 3785 dobrych odpowiedzi. Czasopismo wydrukowało listę miejscowości. Są na niej Kraków, Chojnice i Aleksandria w Egipcie. Jest też „Kl. Küdde”, czyli Gwda Mała. Powiatu lista nie podaje, ale drugiej wsi o tej nazwie nie znamy. [88](https://www.digitale-sammlungen.de/de/view/bsb11680958?page=122) Kto wysłał odpowiedź, nie wiemy.
+
+![„Krakau” i „Kl. Küdde”](assets/u_zagadka1886.webp)
+
+Kawałek listy miejscowości z dobrymi odpowiedziami. Kraków jest w pierwszym wierszu, Gwda Mała w trzecim. [88](https://www.digitale-sammlungen.de/de/view/bsb11680958?page=122)
 
 ### Upadek karczmarzowej
 
@@ -157,6 +183,10 @@ O żonie rybaka Wenzla napisała gazeta z Chicago, 14 kwietnia 1901 roku. [76
 Wielu ludzi z Pomorza wyjechało do Ameryki. Tamtejsze niemieckie gazety drukowały dla nich krótkie wieści z domu, wieś po wsi. Dlatego o Gwdzie Małej można przeczytać w Chicago i w Scranton w Pensylwanii. [38](https://archive.org/details/sim_abendpost-sonntagpost_1902-06-15_24) [39](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1915-12-02_1)
 
 W czerwcu 1902 roku „Sonntagpost” z Chicago podał, że spłonęła stodoła i obie stajnie Theodora Gohlkego. [38](https://archive.org/details/sim_abendpost-sonntagpost_1902-06-15_24) W listopadzie, że Julius Wrase z Gwdy Małej dostał trzy lata ciężkiego więzienia, bo namawiał kogoś do podpalenia. [37](https://archive.org/details/sim_abendpost-sonntagpost_1902-11-16_46) Czy chodziło o ten sam pożar, gazeta nie mówi. W grudniu 1915 roku czytelnicy w Scranton dowiedzieli się o pożarze domu Bahra. Ogień objął też domy sąsiadów. Zatrzymano mężczyznę, który od pewnego czasu przebywał we wsi. [39](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1915-12-02_1)
+
+### Pismo do parlamentu
+
+W 1911 roku niemiecki parlament wydrukował spis pism od obywateli. Numer 992 to pismo Moßnera z Gwdy Małej. Chodziło mu o zmianę zasad, według których uczestnicy wojen dostawali zapomogi. Pismo przekazał poseł Hahn. Komisja uznała, że nie nadaje się ono do omówienia na posiedzeniu. [90](https://www.digitale-sammlungen.de/de/view/bsb00003346?page=134) Powiatu spis nie podaje, ale drugiej wsi o nazwie Klein Küdde nie znamy.
 
 ## 1918–1945 · Własna szkoła, wspólny los
 
@@ -262,9 +292,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **30 IV 1853** — Ucieka stary marynarz Groth. [13](https://www.digitale-sammlungen.de/de/view/bsb10795762?page=503)
 
+**10 VII 1855** — August Koglin chce postawić piec do wapna. [84](https://www.digitale-sammlungen.de/de/view/bsb10795764?page=766)
+
 **1 I 1866** — Otwarcie szosy. [14](https://www.digitale-sammlungen.de/de/view/bsb10001671?page=503)
 
 **30 III 1868** — Znika stolarz Brüchert, a majster nie może znaleźć zegarka. [69](https://www.digitale-sammlungen.de/de/view/bsb10486504?page=173)
+
+**14 IV 1870** — Lista zapisów na akcje kolei. Jest na niej Kundenreich ze wsi. [85](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=52)
 
 **1 II 1871** — Ferdinand Brüchert ranny pod Pontarlier. [71](https://www.digitale-sammlungen.de/de/view/bsb11532936?page=248)
 
@@ -272,7 +306,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 X 1878** — Pierwszy pociąg. [18](https://www.digitale-sammlungen.de/de/view/bsb11363799?page=372)
 
+**11 XI 1881** — Odznaka dla emerytowanego nauczyciela Nicolausa. [87](https://www.digitale-sammlungen.de/de/view/bsb11500171?page=431)
+
 **1 XII 1885** — Spis: 616 mieszkańców. [19](https://www.digitale-sammlungen.de/de/view/bsb11480936?page=123)
+
+**1886** — Ktoś z Gwdy Małej rozwiązuje zagadkę z czasopisma dla dzieci. [88](https://www.digitale-sammlungen.de/de/view/bsb11680958?page=122)
 
 **13 XII 1892** — Wypadek karczmarzowej. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_295_246055)
 
@@ -285,6 +323,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **14 IV 1901** — Gazeta z Chicago pisze o żonie rybaka, która zamarzła w śnieżycy. [76](https://archive.org/details/sim_abendpost-sonntagpost_1901-04-14_15/page/n13)
 
 **1902** — Pożar u Gohlkego i wyrok na Wrasego. [38](https://archive.org/details/sim_abendpost-sonntagpost_1902-06-15_24) [37](https://archive.org/details/sim_abendpost-sonntagpost_1902-11-16_46)
+
+**22 XI 1906** — Wypadek na stacji w Drzonowie. Ginie w nim Fritz Pantel z Gwdy Małej. [82](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592494/page/n1) [89](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592499/page/n0)
+
+**1911** — Komisja parlamentu uznaje, że pismo Moßnera o zapomogach nie nadaje się na posiedzenie. [90](https://www.digitale-sammlungen.de/de/view/bsb00003346?page=134)
 
 **1912** — Własny budynek szkoły. [43](https://neustettin.aicoo.de/kuedde/)
 
@@ -708,6 +750,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 83. [„Der Gesellige”, Grudziądz, nr 126, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_126_264496/page/n2) · DE  
    Wiadomość z Człuchowa z 30 maja: koń skradziony w Gwdzie Małej — Odczyt ze skanu · XII 2026
+
+84. [Dziennik urzędowy rejencji w Koszalinie, dodatek „Oeffentlicher Anzeiger”, 1855](https://www.digitale-sammlungen.de/de/view/bsb10795764?page=766) · DE  
+   Ogłoszenie nr 1332, Szczecinek, 10 lipca 1855: August Koglin chce postawić piec do wypalania wapna — Odczyt ze skanu · XII 2026
+
+85. [Pruska Izba Deputowanych, druk nr 11, sesja 1873–1874, Berlin](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=52) · DE  
+   S. 42, nr 140: „R. Kundenreich, Besitzer, Kl. Küdde, 200” na liście zapisów na akcje kolei Wangerin–Conitz. Lista poświadczona 14 kwietnia 1870 — Odczyt ze skanu · XII 2026
+
+86. [Dziennik urzędowy rejencji w Koszalinie, 1881](https://www.digitale-sammlungen.de/de/view/bsb11481047?page=120) · DE  
+   „Offene Stellen”: posada nauczyciela w Klein Küdde wolna od 1 maja — Odczyt ze skanu · XII 2026
+
+87. [Königlich Preußische Ordensliste 1895, część 2, Berlin](https://www.digitale-sammlungen.de/de/view/bsb11500171?page=431) · DE  
+   S. 421, rok 1881, 11 listopada: Nicolaus, emerytowany nauczyciel i kościelny w Klein Küdde — Odczyt ze skanu · XII 2026
+
+88. [„Kinder-Gartenlaube”, Norymberga, 1886](https://www.digitale-sammlungen.de/de/view/bsb11680958?page=122) · DE  
+   Lista miejscowości, z których przyszły dobre rozwiązania zagadki; wśród nich „Kl. Küdde” — Odczyt ze skanu · XII 2026
+
+89. [„Thorner Zeitung”, Toruń, nr 279, 29 XI 1906, drugi arkusz](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592499/page/n0) · DE  
+   Wiadomość ze Szczecinka z 26 listopada: wypadek na stacji Schönau, ginie Fritz Pantel z Klein Küdde — Odczyt ze skanu · XII 2026
+
+90. [Reichstag, druk nr 934, 1911](https://www.digitale-sammlungen.de/de/view/bsb00003346?page=134) · DE  
+   S. 4334, petycja nr 992: Moßner z Klein Küdde w sprawie zapomóg dla uczestników wojen — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
