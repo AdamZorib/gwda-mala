@@ -156,6 +156,8 @@ Kawałek listy miejscowości z dobrymi odpowiedziami. Kraków jest w pierwszym
 
 Nazwisko Fuhlbrügge wraca tu wciąż na nowo. W 1841 roku nosił je nauczyciel. [11](https://www.digitale-sammlungen.de/de/view/bsb10795751?page=212) W grudniu 1892 roku żona karczmarza Fuhlbrüggego upadła i złamała obie nogi. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_295_246055) Gazeta uznała to za wiadomość. My dzięki temu wiemy, kto wtedy prowadził karczmę.
 
+Prawie pół wieku później karczmarzem był tu Otto Brümmer. W listopadzie 1938 roku sąd w Szczecinku wpisał go do rejestru handlowego. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HZNZXI5AYJX3DIYKAFV4Y33FDPO6QJ4Z?issuepage=13) Czy była to ta sama karczma, nie wiemy.
+
 ### Najchętniej w Szczecinie
 
 15 lutego 1893 roku w szczecińskiej gazecie ukazało się małe ogłoszenie. Dziewczyna ze wsi, 22 lata, z dobrej rodziny, chciała się dalej uczyć szycia bielizny. „Najchętniej w Szczecinie”. Pytać trzeba było w Gwdzie Małej, u pani A. Röhnke. [74](https://archive.org/details/jbc.bj.uj.edu.pl.0077_NDIGCZAS042923_110230259/page/n3) Nazwisko odbiło się w druku słabo. Pewnie była z rodziny naczelnika gminy, który nazywał się Röhnke. [75](https://www.digitale-sammlungen.de/de/view/bsb12022882?page=246) Imienia dziewczyny ogłoszenie nie podaje.
@@ -198,6 +200,10 @@ W październiku 1908 roku na jeziorze Dołgie utonęli dwaj gospodarze. Gonili
 
 Skąd wziął się ranny jeleń, gazety piszą różnie. Według jednej postrzelił go dzierżawca polowania Blankenburg z Gwdy Małej, a tamci chcieli zwierzę złapać. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7AMGGXBP4DSZJYYAZ66KBYXNLKUVFWYE?issuepage=6) Według drugiej sami polowali w nocy, bez prawa, i jednego jelenia już zabili. Jeden był z Gwdy Małej, drugi z zagród za wsią. Żaden nie umiał pływać. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J6VRASWHEZOFL6QZ6KKNCSBABYFYLUOW?issuepage=9) Która wersja jest prawdziwa, nie wiemy. Ciała znaleziono po dwóch tygodniach. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A2AYDWAGBTH7WHR4G6426VBC3ZDTI3BT?issuepage=15)
 
+### Czwartek, siódma wieczorem
+
+W czwartek 4 marca 1909 roku o siódmej wieczorem miało się zacząć zebranie Związku Rolników, w lokalu Krügera w [Gwdzie Wielkiej](https://adamzorib.github.io/gwda-wielka/). Zaproszono też ludzi z Gwdy Małej. Kadner ze Szczecina miał mówić o polityce i o tym, co teraz robić. Potem miała być rozmowa, a na koniec zapisy nowych członków. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XKGNYFR742YKOLH3YJI7D3B6UJMUHAOA?issuepage=11) Ilu gospodarzy przyszło, nie wiemy.
+
 ### Pismo do parlamentu
 
 W 1911 roku niemiecki parlament wydrukował spis pism od obywateli. Numer 992 to pismo Moßnera z Gwdy Małej. Chodziło mu o zmianę zasad, według których uczestnicy wojen dostawali zapomogi. Pismo przekazał poseł Hahn. Komisja uznała, że nie nadaje się ono do omówienia na posiedzeniu. [90](https://www.digitale-sammlungen.de/de/view/bsb00003346?page=134) Powiatu spis nie podaje, ale drugiej wsi o nazwie Klein Küdde nie znamy.
@@ -220,7 +226,7 @@ Willy Fuhlbrügge z pułku artylerii gwardii był ranny na liście z 9 grudnia
 
 ### Szkoła
 
-Od 1912 roku Gwda Mała miała własny budynek szkoły. [43](https://neustettin.aicoo.de/kuedde/) W 1925 roku mieszkały tu 562 osoby w 93 domach. [46](https://web.archive.org/web/20200122020508/http://gemeinde.klein-kuedde.kreis-neustettin.de/) Trzy lata później do gminy dołączono wielki las, który dotąd był osobną jednostką. [44](http://www.territorial.de/pommern/neustett/kuedde.htm)
+Od 1912 roku Gwda Mała miała własny budynek szkoły. [43](https://neustettin.aicoo.de/kuedde/) Głównym nauczycielem był wtedy Friedrich Sabinski. W maju 1912 roku wpisano go do zarządu kasy oszczędności i pożyczek w Gwdzie Wielkiej. Zajął miejsce tamtejszego pastora, Gottwalda Rühlego. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TNRLDZC2XBTGDBQNO4SOWY73Y54TJAA7?issuepage=26) W 1925 roku mieszkały tu 562 osoby w 93 domach. [46](https://web.archive.org/web/20200122020508/http://gemeinde.klein-kuedde.kreis-neustettin.de/) Trzy lata później do gminy dołączono wielki las, który dotąd był osobną jednostką. [44](http://www.territorial.de/pommern/neustett/kuedde.htm)
 
 Spis zabytków gminy podaje, że szkoła, która stoi do dziś, jest z 1923 roku. Czy to nowy budynek, czy ten z 1912 roku z inną datą, nie wiemy. Dziś jest domem mieszkalnym. [80](https://bip.gminaszczecinek.pl/fileadmin/bip_files/ugszczecinek/z1u847n24.pdf)
 
@@ -384,9 +390,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **X 1908** — Dwaj gospodarze toną na jeziorze Dołgie w pogoni za jeleniem. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7AMGGXBP4DSZJYYAZ66KBYXNLKUVFWYE?issuepage=6)
 
+**4 III 1909** — Zapowiedziane zebranie Związku Rolników w Gwdzie Wielkiej, także dla Gwdy Małej. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XKGNYFR742YKOLH3YJI7D3B6UJMUHAOA?issuepage=11)
+
 **1911** — Komisja parlamentu uznaje, że pismo Moßnera o zapomogach nie nadaje się na posiedzenie. [90](https://www.digitale-sammlungen.de/de/view/bsb00003346?page=134)
 
 **1912** — Własny budynek szkoły. [43](https://neustettin.aicoo.de/kuedde/)
+
+**30 V 1912** — Nauczyciel Sabinski wpisany do zarządu kasy. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TNRLDZC2XBTGDBQNO4SOWY73Y54TJAA7?issuepage=26)
 
 **VIII 1913** — Giesel ze Szczecina kupuje majątek Moßnera. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YZISTV5BH5AEMIGQ2RNIILVJHMQT5R6D?issuepage=7)
 
@@ -906,6 +916,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 111. [Kuratorium Oświaty w Szczecinie, raport z ewaluacji: Publiczne Gimnazjum w Gwdzie Wielkiej, IX 2014](https://bip.kuratorium.szczecin.pl/attachments/download/1432) · PL  
    S. 3: gimnazjum od 1999 roku; lista 25 miejscowości obwodu, wśród nich Gwda Mała. — Sprawdzono ze źródłem · XII 2026
+
+112. [Deutsche Tageszeitung, 27 II 1909, dodatek](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XKGNYFR742YKOLH3YJI7D3B6UJMUHAOA?issuepage=11) · DE  
+   Zapowiedź zebrania Związku Rolników 4 marca w Gwdzie Wielkiej, także dla „Klein-Küdde”. Na początku stoi „im Bezirke Neustettin”. — Odczyt ze skanu · XII 2026
+
+113. [Deutscher Reichsanzeiger, 7 VI 1912](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TNRLDZC2XBTGDBQNO4SOWY73Y54TJAA7?issuepage=26) · DE  
+   S. 26: „Hauptlehrer Friedrich Sabinski in Klein Küdde” w zarządzie kasy w Gwdzie Wielkiej. Wpis sądu w Szczecinku z 30 V 1912. — Odczyt ze skanu · XII 2026
+
+114. [Deutscher Reichsanzeiger, 25 XI 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HZNZXI5AYJX3DIYKAFV4Y33FDPO6QJ4Z?issuepage=13) · DE  
+   S. 13: karczmarz Otto Brümmer z „Klein-Küdde, Kreis Neustettin” w rejestrze handlowym. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
