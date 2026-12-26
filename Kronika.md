@@ -164,6 +164,12 @@ Nazwisko Fuhlbrügge wraca tu wciąż na nowo. W 1841 roku nosił je nauczycie
 
 Ogłoszenie dziewczyny ze wsi w szczecińskiej gazecie, 15 lutego 1893 roku. [74](https://archive.org/details/jbc.bj.uj.edu.pl.0077_NDIGCZAS042923_110230259/page/n3)
 
+### Towarzystwo, którego już nie było
+
+28 maja 1896 roku grad zniszczył żyto w [Gwdzie Wielkiej](https://adamzorib.github.io/gwda-wielka/#grad1896) i w Małej. Większość gospodarzy nie była ubezpieczona. Część płaciła składki, i to z dopłatami. Dopiero po burzy dowiedzieli się, że ich towarzystwo zbankrutowało. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QKXZKTDIIO6IZR7BEZQXQKPUF2A5ROXG?issuepage=4)
+
+„Niejeden musi pozbyć się ostatniego bydła”, napisano w gazecie. Pod prośbą o pomoc z Gwdy Małej podpisali się sołtys i Moßner, który we wsi reprezentował Związek Rolników. Sołtys nazywa się w druku Böhnke. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QKXZKTDIIO6IZR7BEZQXQKPUF2A5ROXG?issuepage=4) To najpewniej pomyłka, bo trzy lata później był nim Röhnke. [75](https://www.digitale-sammlungen.de/de/view/bsb12022882?page=246) Ile pieniędzy przysłano, nie wiemy.
+
 ### Złodziej u ciotki
 
 W maju 1897 roku ktoś ukradł w Gwdzie Małej brązowego konia. Do [Człuchowa](https://adamzorib.github.io/czluchow/) wysłano telegram. Właśnie wtedy nieznajomy przyszedł tam do handlarza i chciał mu sprzedać konia. Handlarza nie było w domu. Jego żona wzięła zwierzę na przechowanie i zamknęła stajnię. Następnego dnia było pewne: to ten koń. [83](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_126_264496/page/n2)
@@ -184,9 +190,19 @@ Wielu ludzi z Pomorza wyjechało do Ameryki. Tamtejsze niemieckie gazety drukow
 
 W czerwcu 1902 roku „Sonntagpost” z Chicago podał, że spłonęła stodoła i obie stajnie Theodora Gohlkego. [38](https://archive.org/details/sim_abendpost-sonntagpost_1902-06-15_24) W listopadzie, że Julius Wrase z Gwdy Małej dostał trzy lata ciężkiego więzienia, bo namawiał kogoś do podpalenia. [37](https://archive.org/details/sim_abendpost-sonntagpost_1902-11-16_46) Czy chodziło o ten sam pożar, gazeta nie mówi. W grudniu 1915 roku czytelnicy w Scranton dowiedzieli się o pożarze domu Bahra. Ogień objął też domy sąsiadów. Zatrzymano mężczyznę, który od pewnego czasu przebywał we wsi. [39](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1915-12-02_1)
 
+Pożar u Bahra był już w październiku. Pisały o nim wtedy dwie berlińskie gazety. Pierwsza podała, że to podpalenie. Spłonęło dwadzieścia budynków i zginęło dużo bydła. Zatrzymano parobka. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V6T3WV6NNLGOPBI2X2BAEBG75HTIU6EJ?issuepage=6) Druga policzyła inaczej: dom i stajnia Bahra, potem cztery domy i kilka stajni. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BDGO7FR7YKPV62MSXD3USBKWBGLZFJTM?issuepage=4) Czy zatrzymany był winny, nie wiemy.
+
+### Jeleń w jeziorze
+
+W październiku 1908 roku na jeziorze Dołgie utonęli dwaj gospodarze. Gonili łodzią rannego jelenia, który uciekał wpław. Zwierzę odwróciło się i wywróciło łódź. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7AMGGXBP4DSZJYYAZ66KBYXNLKUVFWYE?issuepage=6) [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J6VRASWHEZOFL6QZ6KKNCSBABYFYLUOW?issuepage=9)
+
+Skąd wziął się ranny jeleń, gazety piszą różnie. Według jednej postrzelił go dzierżawca polowania Blankenburg z Gwdy Małej, a tamci chcieli zwierzę złapać. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7AMGGXBP4DSZJYYAZ66KBYXNLKUVFWYE?issuepage=6) Według drugiej sami polowali w nocy, bez prawa, i jednego jelenia już zabili. Jeden był z Gwdy Małej, drugi z zagród za wsią. Żaden nie umiał pływać. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J6VRASWHEZOFL6QZ6KKNCSBABYFYLUOW?issuepage=9) Która wersja jest prawdziwa, nie wiemy. Ciała znaleziono po dwóch tygodniach. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A2AYDWAGBTH7WHR4G6426VBC3ZDTI3BT?issuepage=15)
+
 ### Pismo do parlamentu
 
 W 1911 roku niemiecki parlament wydrukował spis pism od obywateli. Numer 992 to pismo Moßnera z Gwdy Małej. Chodziło mu o zmianę zasad, według których uczestnicy wojen dostawali zapomogi. Pismo przekazał poseł Hahn. Komisja uznała, że nie nadaje się ono do omówienia na posiedzeniu. [90](https://www.digitale-sammlungen.de/de/view/bsb00003346?page=134) Powiatu spis nie podaje, ale drugiej wsi o nazwie Klein Küdde nie znamy.
+
+Moßner od dawna chciał sprzedać gospodarstwo. W 1894 roku żądał za nie 50 000 marek. Miało wtedy 645 mórg, piętnaście sztuk bydła, sześć koni i siedem świń. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z3EBCL72VDUNF64UGNITOCLQH525ZZ6C?issuepage=4) Majątek kupił dopiero w 1913 roku Giesel ze Szczecina. Było to już tylko około 382 mórg. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YZISTV5BH5AEMIGQ2RNIILVJHMQT5R6D?issuepage=7) Pewnie chodzi przez cały czas o tego samego Moßnera.
 
 ### Listy strat
 
@@ -203,6 +219,16 @@ Willy Fuhlbrügge z pułku artylerii gwardii był ranny na liście z 9 grudnia
 Od 1912 roku Gwda Mała miała własny budynek szkoły. [43](https://neustettin.aicoo.de/kuedde/) W 1925 roku mieszkały tu 562 osoby w 93 domach. [46](https://web.archive.org/web/20200122020508/http://gemeinde.klein-kuedde.kreis-neustettin.de/) Trzy lata później do gminy dołączono wielki las, który dotąd był osobną jednostką. [44](http://www.territorial.de/pommern/neustett/kuedde.htm)
 
 Spis zabytków gminy podaje, że szkoła, która stoi do dziś, jest z 1923 roku. Czy to nowy budynek, czy ten z 1912 roku z inną datą, nie wiemy. Dziś jest domem mieszkalnym. [80](https://bip.gminaszczecinek.pl/fileadmin/bip_files/ugszczecinek/z1u847n24.pdf)
+
+### Trzej w mundurach
+
+W styczniu 1920 roku gazeta z Berlina opisała nocny napad. Do domu gospodarza w Gwdzie Małej włamali się trzej mężczyźni w żołnierskich mundurach. Gospodarz wyskoczył z łóżka, a oni do niego strzelili i upadł. Przybiegli synowie, ale napastnicy zdążyli uciec. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7DGDSYGMZRQAWUVXPH6ZEWY6KPNJPLAL?issuepage=6) Czy gospodarz przeżył i kim byli sprawcy, gazeta nie napisała.
+
+### Niebiesko-biała łódź
+
+Latem 1932 roku do redakcji „Vorwärts”, gazety socjaldemokratów w Berlinie, przyszedł list z Gwdy Małej. Napisała go stała czytelniczka, która była tu z wizytą. Jej bratanek albo siostrzeniec popłynął z kolegą do Berlina. Mieli łódź własnej roboty, niebiesko-białą, z taką samą flagą. Czy redakcja mogłaby na nich uważać? [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z32RMKJLXBJSBMFU3L4UHRAQQWU6ANMO?issuepage=6)
+
+Redakcja wysłała na poszukiwania wszystkich swoich wioślarzy. Tych dwóch nie znaleźli. Ustalili tylko, że niebiesko-białych łodzi jest pod Berlinem bardzo dużo. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z32RMKJLXBJSBMFU3L4UHRAQQWU6ANMO?issuepage=6) Czy obaj dopłynęli, nie wiemy.
 
 ### Wieś z mapy
 
@@ -334,6 +360,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **2 XII 1895** — Spis: 590 mieszkańców. [20](https://www.digitale-sammlungen.de/de/view/bsb11865513?page=126)
 
+**28 V 1896** — Grad niszczy żyto w obu Gwdach. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QKXZKTDIIO6IZR7BEZQXQKPUF2A5ROXG?issuepage=4)
+
 **29 V 1897** — Złodziej konia wpada u swojej ciotki. [83](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_126_264496/page/n2)
 
 **14 IV 1901** — Gazeta z Chicago pisze o żonie rybaka, która zamarzła w śnieżycy. [76](https://archive.org/details/sim_abendpost-sonntagpost_1901-04-14_15/page/n13)
@@ -342,15 +370,23 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **22 XI 1906** — Wypadek na stacji w Drzonowie. Ginie w nim Fritz Pantel z Gwdy Małej. [82](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592494/page/n1) [89](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592499/page/n0)
 
+**X 1908** — Dwaj gospodarze toną na jeziorze Dołgie w pogoni za jeleniem. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7AMGGXBP4DSZJYYAZ66KBYXNLKUVFWYE?issuepage=6)
+
 **1911** — Komisja parlamentu uznaje, że pismo Moßnera o zapomogach nie nadaje się na posiedzenie. [90](https://www.digitale-sammlungen.de/de/view/bsb00003346?page=134)
 
 **1912** — Własny budynek szkoły. [43](https://neustettin.aicoo.de/kuedde/)
 
+**VIII 1913** — Giesel ze Szczecina kupuje majątek Moßnera. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YZISTV5BH5AEMIGQ2RNIILVJHMQT5R6D?issuepage=7)
+
 **1914–1919** — Listy strat z wojny. Przy 23 nazwiskach słowo „nie żyje”. [91](https://doi.org/10.5281/zenodo.18330751)
 
-**1915** — Pożar domu Bahra. [39](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1915-12-02_1)
+**1915** — W październiku pali się dom Bahra i domy sąsiadów. [39](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1915-12-02_1) [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V6T3WV6NNLGOPBI2X2BAEBG75HTIU6EJ?issuepage=6)
+
+**I 1920** — Nocny napad na gospodarza. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7DGDSYGMZRQAWUVXPH6ZEWY6KPNJPLAL?issuepage=6)
 
 **30 IX 1928** — Las Küdde trafia do gminy. [44](http://www.territorial.de/pommern/neustett/kuedde.htm)
+
+**VII 1932** — Berlińska redakcja szuka dwóch wioślarzy w niebiesko-białej łodzi. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z32RMKJLXBJSBMFU3L4UHRAQQWU6ANMO?issuepage=6)
 
 **25 II 1945** — Ucieczka mieszkańców obu wsi. [43](https://neustettin.aicoo.de/kuedde/)
 
@@ -811,6 +847,36 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 96. [Sanepid w Szczecinku, Ocena obszarowa jakości wody do spożycia za 2024 rok](https://www.gov.pl/attachment/df1a68f7-6d27-47c6-986c-741670fbd1dd) · PL  
    Osiem wsi gminy, wśród nich Gwda Mała, ma wodę z miejskiego wodociągu Bugno w Szczecinku. — Sprawdzono ze źródłem · XII 2026
+
+97. [Deutsche Tageszeitung, 9 X 1894](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z3EBCL72VDUNF64UGNITOCLQH525ZZ6C?issuepage=4) · DE  
+   S. 4: ogłoszenie Moßnera o sprzedaży gospodarstwa — Odczyt ze skanu · XII 2026
+
+98. [Deutsche Tageszeitung, 15 VI 1896](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QKXZKTDIIO6IZR7BEZQXQKPUF2A5ROXG?issuepage=4) · DE  
+   S. 4: prośba o pomoc po gradobiciu w obu Gwdach — Odczyt ze skanu · XII 2026
+
+99. [Dresdner Journal, 14 X 1908](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7AMGGXBP4DSZJYYAZ66KBYXNLKUVFWYE?issuepage=6) · DE  
+   S. 6: wypadek na jeziorze Dołgie, wiadomość z Chojnic — Odczyt ze skanu · XII 2026
+
+100. [Deutsche Tageszeitung, 16 X 1908](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J6VRASWHEZOFL6QZ6KKNCSBABYFYLUOW?issuepage=9) · DE  
+   S. 9: inna wersja: nocne polowanie bez prawa — Odczyt ze skanu · XII 2026
+
+101. [Deutsche Tageszeitung, 1 XI 1908](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A2AYDWAGBTH7WHR4G6426VBC3ZDTI3BT?issuepage=15) · DE  
+   S. 15: odnalezienie ciał — Odczyt ze skanu · XII 2026
+
+102. [Deutsche Tageszeitung, 18 VIII 1913](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YZISTV5BH5AEMIGQ2RNIILVJHMQT5R6D?issuepage=7) · DE  
+   S. 7: Giesel ze Szczecina kupuje majątek Moßnera — Odczyt ze skanu · XII 2026
+
+103. [Berliner Tageblatt, 20 X 1915](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V6T3WV6NNLGOPBI2X2BAEBG75HTIU6EJ?issuepage=6) · DE  
+   S. 6: podpalenie i dwadzieścia spalonych budynków — Odczyt ze skanu · XII 2026
+
+104. [Der Tag, 22 X 1915](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BDGO7FR7YKPV62MSXD3USBKWBGLZFJTM?issuepage=4) · DE  
+   S. 4: pożar u Bahra i u sąsiadów — Odczyt ze skanu · XII 2026
+
+105. [Deutsche Tageszeitung, 26 I 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7DGDSYGMZRQAWUVXPH6ZEWY6KPNJPLAL?issuepage=6) · DE  
+   S. 6: nocny napad na gospodarza — Tekst rozpoznany maszynowo · XII 2026
+
+106. [Vorwärts, 9 VII 1932](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z32RMKJLXBJSBMFU3L4UHRAQQWU6ANMO?issuepage=6) · DE  
+   S. 6: „Zlecenie dla nas”: redakcja szuka dwóch wioślarzy — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
