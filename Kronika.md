@@ -92,6 +92,12 @@ W 1855 roku August Koglin z Gwdy Małej chciał postawić na swojej ziemi pie
 
 1 stycznia 1866 roku otwarto nową szosę ze Szczecinka przez Gwdę Małą w stronę Czarnego, aż do granicy rejencji, czyli okręgu większego od powiatu. Za przejazd płaciło się przy rogatce w Szczecinku. [14](https://www.digitale-sammlungen.de/de/view/bsb10001671?page=503) Kilka miesięcy później wybuchła wojna z Austrią. Na liście strat jest muszkieter Johann Wilhelm Spors z Gwdy Małej. Zaginął. [15](https://www.digitale-sammlungen.de/de/view/bsb10486496?page=125)
 
+### Zegarek majstra
+
+Stolarz Johann Brüchert urodził się w Gwdzie Małej 25 marca 1832 roku. [69](https://www.digitale-sammlungen.de/de/view/bsb10486504?page=173) W 1856 roku policja w Kołobrzegu ukarała stolarza o tym nazwisku, też stąd, za awanturę i porzucenie pracy. To najpewniej on. Kazano mu wracać do domu. Nie dotarł. [68](https://www.digitale-sammlungen.de/de/view/bsb10687610?page=88)
+
+30 marca 1868 roku Brüchert wyszedł po cichu od majstra w Altforst na Łużycach. Zostawił swój paszport. Razem z nim zniknął srebrny zegarek ze złotym brzegiem, na łańcuszku splecionym z włosów. [69](https://www.digitale-sammlungen.de/de/view/bsb10486504?page=173) Niecałe trzy tygodnie później zatrzymano go w Wittenberdze. [70](https://www.digitale-sammlungen.de/de/view/bsb10000679?page=965) Jak skończyła się sprawa, nie wiemy.
+
 ### Dwieście talarów na kolej
 
 Zanim we wsi stanął dworzec, planowano kolej z Węgorzyna do Chojnic. Zbierano podpisy ludzi, którzy obiecywali kupić jej akcje. Na liście chętnych jest gospodarz R. Kundenreich z Gwdy Małej. Zapisał się na 200 talarów. Listę poświadczono w Berlinie 14 kwietnia 1870 roku. [85](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=52)
@@ -99,12 +105,6 @@ Zanim we wsi stanął dworzec, planowano kolej z Węgorzyna do Chojnic. Zbieran
 W 1873 roku specjalna komisja badała, jak w Prusach przyznawano pozwolenia na budowę kolei. Zajęła się też tą linią. Jej raport z całą listą trafił do Izby Deputowanych, czyli do jednej z dwóch izb pruskiego parlamentu. [85](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=52) Czy Kundenreich wpłacił pieniądze i co się z nimi stało, nie wiemy.
 
 ## 1871–1918 · Wieś, o której pisano w Chicago
-
-### Zegarek majstra
-
-Stolarz Johann Brüchert urodził się w Gwdzie Małej 25 marca 1832 roku. [69](https://www.digitale-sammlungen.de/de/view/bsb10486504?page=173) W 1856 roku policja w Kołobrzegu ukarała stolarza o tym nazwisku, też stąd, za awanturę i porzucenie pracy. To najpewniej on. Kazano mu wracać do domu. Nie dotarł. [68](https://www.digitale-sammlungen.de/de/view/bsb10687610?page=88)
-
-30 marca 1868 roku Brüchert wyszedł po cichu od majstra w Altforst na Łużycach. Zostawił swój paszport. Razem z nim zniknął srebrny zegarek ze złotym brzegiem, na łańcuszku splecionym z włosów. [69](https://www.digitale-sammlungen.de/de/view/bsb10486504?page=173) Niecałe trzy tygodnie później zatrzymano go w Wittenberdze. [70](https://www.digitale-sammlungen.de/de/view/bsb10000679?page=965) Jak skończyła się sprawa, nie wiemy.
 
 ### Cztery kule
 
@@ -256,7 +256,7 @@ W 1948 roku w Gwdzie Małej mieszkało 258 osób, mniej niż połowa dawnej 
 
 W styczniu 1957 roku gazeta wymieniła Gwdę Małą wśród czterech miejscowości, w których powstały pierwsze kółka rolnicze w powiecie. [32](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71423) W tym samym miesiącu pisała o planie dużej fabryki płyt pilśniowych w Gwdzie Wielkiej. Budowa miała się zacząć w 1959 roku i kosztować 85 milionów złotych. Pracę miało dostać ponad 350 osób. [110](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71433) W kwietniu podała, że zatwierdzono plan rozwoju przemysłu i że fabryka powstanie w Gwdzie Małej. [33](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71669) Śladu po niej nie znaleźliśmy. Były za to mniejsze zakłady. Jeden mielił odpady skór na mączkę bogatą w azot. W 1967 roku sprawdzano, czy da się nią karmić zwierzęta. [26](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66374) Drugi przerabiał kredę na paszę. W 1971 roku szukał laboranta i obiecywał mu pokój. Rok później ogłosił remont za 200 tysięcy złotych. [29](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71404) [30](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71986) Tutejsze zakłady pomagały też szkole w Gwdzie Wielkiej. [34](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3418)
 
-Gospodarze pracowali w tym czasie na własnych polach. W 1967 roku wyróżniono ich zespół w konkursie na uprawę łąk. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66702) W sierpniu 1973 roku przy końcu żniw pomógł im kombajn z bazy maszynowej za rzeką. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73053)
+Gospodarze pracowali w tym czasie na własnych polach. Latem 1967 roku ich zespół miał jeden z najlepszych wyników w powiecie w konkursie na uprawę łąk. Z pierwszego pokosu zebrano od 60 do 80 kwintali siana z hektara. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66702) W sierpniu 1973 roku przy końcu żniw pomógł im kombajn z bazy maszynowej za rzeką. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73053)
 
 W sierpniu 1972 roku elektrycy mieli remontować linię, która biegła przez Gwdę Małą. Zakład uprzedził, że może zabraknąć prądu, a na polach mogą być szkody. Obiecał za nie zapłacić. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71957) W następne lato przyszło nowe ostrzeżenie. Zakład ostrzegał, żeby nie paść krów przy malowanych słupach, bo środek do konserwacji był trujący. [93](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72792)
 
@@ -734,7 +734,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Zdjęcie seba020, CC BY-SA 3.0. — Sprawdzono ze źródłem · XII 2026
 
 54. [„Głos Koszaliński”, 1967](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66702) · PL  
-   Wyniki konkursu uprawy łąk, wśród wyróżnionych zespół z Gwdy Małej. — Tekst rozpoznany maszynowo · XII 2026
+   Pierwszy etap konkursu uprawy łąk. Zespół z Gwdy Małej wśród najlepszych w powiecie szczecineckim. — Tekst rozpoznany maszynowo · XII 2026
 
 55. [Gwda Mała, Wikipedia (wersja polska)](https://pl.wikipedia.org/wiki/Gwda_Mała) · PL  
    226 mieszkańców w 2021 roku, za spisem powszechnym. — Sprawdzono ze źródłem · XII 2026
