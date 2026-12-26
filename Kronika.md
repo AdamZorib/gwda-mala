@@ -188,6 +188,14 @@ W czerwcu 1902 roku „Sonntagpost” z Chicago podał, że spłonęła stodo
 
 W 1911 roku niemiecki parlament wydrukował spis pism od obywateli. Numer 992 to pismo Moßnera z Gwdy Małej. Chodziło mu o zmianę zasad, według których uczestnicy wojen dostawali zapomogi. Pismo przekazał poseł Hahn. Komisja uznała, że nie nadaje się ono do omówienia na posiedzeniu. [90](https://www.digitale-sammlungen.de/de/view/bsb00003346?page=134) Powiatu spis nie podaje, ale drugiej wsi o nazwie Klein Küdde nie znamy.
 
+### Listy strat
+
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 103 wpisy z miejscem Klein Küdde w powiecie szczecineckim. Nazwa bywa przekręcona, na przykład Kl. Kidde. To 86 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 23 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [91](https://doi.org/10.5281/zenodo.18330751)
+
+Na listach z 1914 roku: Friedrich Ziemer. Z 1915 roku: Willy Fuhlbrügge, Willy Rothenberg, Ewald Ladewig, Emil Bahr. Z 1916 roku: Alexander Nimz, Robert Hübner, Paul Witte, Max Damrow, Adolf Hübner, Karl Ziemer, Leonhard Resech, Karl Below, Leonhard Gebbei, Wilhelm Rühting. Z 1917 roku: Hermann Fuhlbrügge, Albert Dikow, Emil Otto, Otto Teske. Z 1918 roku: Leonhard Rüthing, Willy Kaun, Erich Below. Z 1919 roku: Franz Enser. Erich Below jest w maju 1918 roku na dwóch listach. Na pierwszej stoi „tot”, na drugiej, trzynaście dni później, „ranny”. To pomyłka albo dwóch ludzi. [91](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu.
+
+Willy Fuhlbrügge z pułku artylerii gwardii był ranny na liście z 9 grudnia 1914 roku. 5 stycznia podano, że nie żyje. Leonhard Rüthing był ranny na listach z lipca 1915 i z września 1917 roku. We wrześniu 1918 roku podano, że nie żyje. [91](https://doi.org/10.5281/zenodo.18330751) To najpewniej wciąż ten sam człowiek. Dziewiętnaście dalszych wpisów ma samo „Klein Küdde”, bez powiatu. Nie liczono ich wyżej. Przy ośmiu stoi słowo „tot”, ale Karl Sabinski jest wśród nich dwa razy. August Bahr z 34. rezerwowego pułku piechoty był w listopadzie 1915 roku ranny, w maju 1916 zaginiony, a we wrześniu w niewoli. W grudniu 1918 roku podano, że nie żyje. Na wszystkich czterech listach jest ten sam pułk. [91](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+
 ## 1918–1945 · Własna szkoła, wspólny los
 
 ### Szkoła
@@ -329,6 +337,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1911** — Komisja parlamentu uznaje, że pismo Moßnera o zapomogach nie nadaje się na posiedzenie. [90](https://www.digitale-sammlungen.de/de/view/bsb00003346?page=134)
 
 **1912** — Własny budynek szkoły. [43](https://neustettin.aicoo.de/kuedde/)
+
+**1914–1919** — Listy strat z wojny. Przy 23 nazwiskach słowo „nie żyje”. [91](https://doi.org/10.5281/zenodo.18330751)
 
 **1915** — Pożar domu Bahra. [39](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1915-12-02_1)
 
@@ -771,6 +781,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 90. [Reichstag, druk nr 934, 1911](https://www.digitale-sammlungen.de/de/view/bsb00003346?page=134) · DE  
    S. 4334, petycja nr 992: Moßner z Klein Küdde w sprawie zapomóg dla uczestników wojen — Odczyt ze skanu · XII 2026
+
+91. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+   Indeks niemieckich list strat: 103 wpisy z miejscem Klein Küdde, Kreis Neustettin, 86 różnych nazwisk z imieniem, 23 ze słowem „tot”. Także z przekręconą nazwą, na przykład Kl. Kidde. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
