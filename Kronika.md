@@ -238,6 +238,12 @@ Spis zabytków gminy podaje, że szkoła, która stoi do dziś, jest z 1923 ro
 
 W styczniu 1920 roku gazeta z Berlina opisała nocny napad. Do domu gospodarza w Gwdzie Małej włamali się trzej mężczyźni w żołnierskich mundurach. Gospodarz wyskoczył z łóżka, a oni do niego strzelili i upadł. Przybiegli synowie, ale napastnicy zdążyli uciec. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7DGDSYGMZRQAWUVXPH6ZEWY6KPNJPLAL?issuepage=6) Czy gospodarz przeżył i kim byli sprawcy, gazeta nie napisała.
 
+### Pomnik bez śladu
+
+Po pierwszej wojnie wieś postawiła poległym pomnik. Stał w środku wsi, na trójkątnym placu między dwiema szosami, przy ścianie szkoły. [115](https://pomniki-poleglych.ispan.edu.pl/gwda-mala/) Znamy go ze starej pocztówki. Był to kopczyk z polnych kamieni, a na nim głaz o trzech bokach. Niemiecki napis mówił: „Naszym synom poległym w wojnie światowej 1914–1918 na pamiątkę”. [116](http://www.denkmalprojekt.org/2021/klein-kuedde_lk-neustettin_wk1_pom.html)
+
+Na dwóch tablicach było 46 nazwisk. Na pocztówce nie da się ich przeczytać. [116](http://www.denkmalprojekt.org/2021/klein-kuedde_lk-neustettin_wk1_pom.html) Na listach strat znaleźliśmy tylko 23 zabitych, przy których podano wieś i powiat. Kiedy pomnik postawiono i kiedy dokładnie zniknął, nie wiemy. Dziś na placu rośnie trawa. [115](https://pomniki-poleglych.ispan.edu.pl/gwda-mala/)
+
 ### Las w granicach gminy
 
 W 1925 roku mieszkały tu 562 osoby w 93 domach. [45](https://web.archive.org/web/20200122020508/http://gemeinde.klein-kuedde.kreis-neustettin.de/) Trzy lata później do gminy dołączono wielki las, który dotąd był osobną jednostką. [43](http://www.territorial.de/pommern/neustett/kuedde.htm)
@@ -308,7 +314,7 @@ Dawni mieszkańcy zostawili po sobie dwa ewangelickie cmentarze z XIX wieku. Je
 
 ### Winnica
 
-W 2014 roku nad Dołgą założono winnicę. Ma 0,35 hektara. Rosną w niej odmiany Regent i Solaris. [44](https://winnicepomorzazachodniego.pl/winnica/winnica-gwda-mala/) Na mapie z 1936 roku wzgórze za Dołgą, na skraju Gwdy Wielkiej, nazywa się Winnica. [47](https://maps.mapywig.org/)
+W 2014 roku nad Dołgą założono winnicę. Ma 0,35 hektara. Rosną w niej odmiany Regent i Solaris. [44](https://winnicepomorzazachodniego.pl/winnica/winnica-gwda-mala/) Zanim powstała, właściciele prawie trzydzieści lat próbowali różnych odmian w ogródku. [44](https://winnicepomorzazachodniego.pl/winnica/winnica-gwda-mala/) Na mapie z 1936 roku wzgórze za Dołgą, na skraju Gwdy Wielkiej, nazywa się Winnica. [47](https://maps.mapywig.org/)
 
 ### Tablica z napisem NIL
 
@@ -909,6 +915,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 114. [„Głos Koszaliński”, nr 99, 8 IV 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71669) · PL  
    S. 8, rubryka wspomnień, wiadomość z 8 IV 1957: zatwierdzony plan rozwoju przemysłu i fabryka płyt pilśniowych w Gwdzie Małej. — Tekst rozpoznany maszynowo · XII 2026
+
+115. [Instytut Sztuki PAN, Pomniki Poległych, Gwda Mała, stan z 6 I 2020](https://pomniki-poleglych.ispan.edu.pl/gwda-mala/) · PL  
+   Miejsce pomnika na placu w rozwidleniu szos. Śladów nie ma. — Strona internetowa · XII 2026
+
+116. [R. Krukenberg, Denkmalprojekt, Klein Küdde, 2021](http://www.denkmalprojekt.org/2021/klein-kuedde_lk-neustettin_wk1_pom.html) · DE  
+   Opis pomnika i napisu według starej pocztówki. 46 nazwisk nie da się odczytać. — Strona internetowa · XII 2026
 
 ## O opracowaniu
 
