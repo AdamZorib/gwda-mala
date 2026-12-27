@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1600 · Piwo za spóźnioną orkę
 
-Gwda Mała leży na wschodnim brzegu Gwdy. Po drugiej stronie mostu jest [Gwda Wielka](https://adamzorib.github.io/gwda-wielka/). Do 1945 roku nazywały się Klein Küdde i Groß Küdde. Miały wspólny kościół, wspólnych urzędników i wspólną złą sławę. [48](https://maps.mapywig.org/) [8](https://www.digitale-sammlungen.de/de/view/bsb10000743?page=270) [35](https://www.digitale-sammlungen.de/de/view/bsb11575566?page=25)
+Gwda Mała leży na wschodnim brzegu Gwdy. Po drugiej stronie mostu jest [Gwda Wielka](https://adamzorib.github.io/gwda-wielka/). Do 1945 roku nazywały się Klein Küdde i Groß Küdde. Miały wspólny kościół, wspólnych urzędników i wspólną złą sławę. [47](https://maps.mapywig.org/) [8](https://www.digitale-sammlungen.de/de/view/bsb10000743?page=270) [34](https://www.digitale-sammlungen.de/de/view/bsb11575566?page=25)
 
 ### Komisja opisuje wieś
 
@@ -28,7 +28,7 @@ Czwarty wiersz spisu. 28 włók i dwa młyny. Wyżej większa sąsiadka. [2](ht
 
 ### Rekruci i kozacy
 
-W 1734 roku obie wsie przydzielono jednemu szwadronowi dragonów. To z nich miał brać żołnierzy. W Gwdzie Małej naliczono 29 domów razem z młynem. [47](https://archive.org/details/rcin.org.pl.WA308_1387_P369-Bd38_BALTISCHE-STUDIEN_I_14169) W kwietniu 1759 roku przez okolicę przeszli kozacy i splądrowali „pomorską wieś Kudde”. [6](https://www.digitale-sammlungen.de/de/view/bsb10404890?page=201) Którą z dwóch, źródło nie mówi.
+W 1734 roku obie wsie przydzielono jednemu szwadronowi dragonów. To z nich miał brać żołnierzy. W Gwdzie Małej naliczono 29 domów razem z młynem. [46](https://archive.org/details/rcin.org.pl.WA308_1387_P369-Bd38_BALTISCHE-STUDIEN_I_14169) W kwietniu 1759 roku przez okolicę przeszli kozacy i splądrowali „pomorską wieś Kudde”. [6](https://www.digitale-sammlungen.de/de/view/bsb10404890?page=201) Którą z dwóch, źródło nie mówi.
 
 ### Wilki i niedźwiedzie
 
@@ -46,7 +46,7 @@ Około 1778 roku król kazał obniżyć jezioro Wielimie. Pogłębiono rzekę, 
 
 ![Dołga](assets/dolga.webp)
 
-Dopływ Gwdy płynący z jeziora Dołgie. Fot. seba020, Wikimedia Commons, CC BY-SA 3.0. [53](https://commons.wikimedia.org/wiki/File:Gwda_Ma%C5%82a,_rzeka_Do%C5%82ga_-_panoramio.jpg)
+Dopływ Gwdy płynący z jeziora Dołgie. Fot. seba020, Wikimedia Commons, CC BY-SA 3.0. [52](https://commons.wikimedia.org/wiki/File:Gwda_Ma%C5%82a,_rzeka_Do%C5%82ga_-_panoramio.jpg)
 
 ### Wieś w 1784 roku
 
@@ -58,27 +58,27 @@ Druga część strony opisuje Klein Küdde: 32 domy na lewym brzegu rzeki. [8](h
 
 ### Francuzi po jednej stronie ulicy
 
-W styczniu 1813 roku tą drogą wracali żołnierze Napoleona. 19 stycznia w [Czarnem](https://adamzorib.github.io/czarne/miasto/) zjawił się francuski generał Haxo. Miał podobno ponad tysiąc ludzi i chciał przenocować. Pruski pułkownik go nie wpuścił, więc ruszył dalej. Pod wieczór dotarł do obu Gwd. [57](https://www.digitale-sammlungen.de/de/view/bsb10013897?page=75)
+W styczniu 1813 roku tą drogą wracali żołnierze Napoleona. 19 stycznia w [Czarnem](https://adamzorib.github.io/czarne/miasto/) zjawił się francuski generał Haxo. Miał podobno ponad tysiąc ludzi i chciał przenocować. Pruski pułkownik go nie wpuścił, więc ruszył dalej. Pod wieczór dotarł do obu Gwd. [56](https://www.digitale-sammlungen.de/de/view/bsb10013897?page=75)
 
-Tu też było zajęte. Stał pruski batalion majora von Borcka. Prusy były jeszcze wtedy sojusznikiem Francji, ale major robił wszystko, żeby pozbyć się „nieproszonych gości”. Haxo się uparł. W końcu Borck oddał mu połowę kwater. W obu wsiach Francuzi spali po jednej stronie, a Prusacy po drugiej. [57](https://www.digitale-sammlungen.de/de/view/bsb10013897?page=75)
+Tu też było zajęte. Stał pruski batalion majora von Borcka. Prusy były jeszcze wtedy sojusznikiem Francji, ale major robił wszystko, żeby pozbyć się „nieproszonych gości”. Haxo się uparł. W końcu Borck oddał mu połowę kwater. W obu wsiach Francuzi spali po jednej stronie, a Prusacy po drugiej. [56](https://www.digitale-sammlungen.de/de/view/bsb10013897?page=75)
 
 ![„Nieproszeni goście”](assets/haxo1813.webp)
 
-Pruska książka z 1843 roku opowiada, jak major von Borck oddał Francuzom jedną stronę obu wsi. [57](https://www.digitale-sammlungen.de/de/view/bsb10013897?page=75)
+Pruska książka z 1843 roku opowiada, jak major von Borck oddał Francuzom jedną stronę obu wsi. [56](https://www.digitale-sammlungen.de/de/view/bsb10013897?page=75)
 
-Major bał się nie bójki, tylko tyfusu. Rano, kiedy Francuzi odeszli, kazał dokładnie wyczyścić i wywietrzyć domy, w których spali. Nie pomogło. Po kilku dniach w batalionie i w obu wsiach wybuchła choroba. Jeszcze 17 lutego następne wojsko musiało ominąć Gwdy. [57](https://www.digitale-sammlungen.de/de/view/bsb10013897?page=75) Ilu ludzi umarło, źródło nie podaje.
+Major bał się nie bójki, tylko tyfusu. Rano, kiedy Francuzi odeszli, kazał dokładnie wyczyścić i wywietrzyć domy, w których spali. Nie pomogło. Po kilku dniach w batalionie i w obu wsiach wybuchła choroba. Jeszcze 17 lutego następne wojsko musiało ominąć Gwdy. [56](https://www.digitale-sammlungen.de/de/view/bsb10013897?page=75) Ilu ludzi umarło, źródło nie podaje.
 
 ### Zbieg z łańcuchem
 
-Carl Marode był parobkiem z Gwdy Małej. Latem 1851 roku oskarżono go o kradzież i wieziono do sądu w Człuchowie. W [Lędyczku](https://adamzorib.github.io/ledyczek/) uciekł. [65](https://www.digitale-sammlungen.de/de/view/bsb10795760?page=925) Rok później siedział w areszcie w Szczecinku. 29 listopada 1852 roku wieczorem uciekł znowu. [66](https://www.digitale-sammlungen.de/de/view/bsb10795761?page=1393)
+Carl Marode był parobkiem z Gwdy Małej. Latem 1851 roku oskarżono go o kradzież i wieziono do sądu w Człuchowie. W [Lędyczku](https://adamzorib.github.io/ledyczek/) uciekł. [64](https://www.digitale-sammlungen.de/de/view/bsb10795760?page=925) Rok później siedział w areszcie w Szczecinku. 29 listopada 1852 roku wieczorem uciekł znowu. [65](https://www.digitale-sammlungen.de/de/view/bsb10795761?page=1393)
 
 ![„Ma łańcuch na ręce i nodze”](assets/list1852.webp)
 
-List gończy sądu w Szczecinku za Carlem Marode, 30 listopada 1852 roku. [66](https://www.digitale-sammlungen.de/de/view/bsb10795761?page=1393)
+List gończy sądu w Szczecinku za Carlem Marode, 30 listopada 1852 roku. [65](https://www.digitale-sammlungen.de/de/view/bsb10795761?page=1393)
 
-Następnego dnia sąd rozesłał jego opis. Miał 24 lata, jasne, krótko obcięte włosy i szaroniebieskie oczy. Brakowało mu palca wskazującego lewej ręki. Miał na sobie szary surdut, czarną kamizelkę, niebieskie pończochy i chustkę w czerwone i białe paski. Na końcu dopisano: „Ma łańcuch na ręce i nodze”. [66](https://www.digitale-sammlungen.de/de/view/bsb10795761?page=1393)
+Następnego dnia sąd rozesłał jego opis. Miał 24 lata, jasne, krótko obcięte włosy i szaroniebieskie oczy. Brakowało mu palca wskazującego lewej ręki. Miał na sobie szary surdut, czarną kamizelkę, niebieskie pończochy i chustkę w czerwone i białe paski. Na końcu dopisano: „Ma łańcuch na ręce i nodze”. [65](https://www.digitale-sammlungen.de/de/view/bsb10795761?page=1393)
 
-Nie wiemy, jak go złapano. 8 kwietnia 1853 roku sąd przysięgłych w Szczecinku skazał go na dziesięć lat ciężkiego więzienia. August Marode, też z Gwdy Małej, dostał pięć lat. Obaj podawali fałszywe nazwisko. [67](https://www.digitale-sammlungen.de/de/view/bsb10795762?page=794) Czy byli braćmi, nie wiemy.
+Nie wiemy, jak go złapano. 8 kwietnia 1853 roku sąd przysięgłych w Szczecinku skazał go na dziesięć lat ciężkiego więzienia. August Marode, też z Gwdy Małej, dostał pięć lat. Obaj podawali fałszywe nazwisko. [66](https://www.digitale-sammlungen.de/de/view/bsb10795762?page=794) Czy byli braćmi, nie wiemy.
 
 ### Ucieczka marynarza
 
@@ -86,7 +86,7 @@ W 1853 roku mieszkał we wsi Carl Gottlieb Groth. Miał 67 lat, pochodził z 
 
 ### Piec do wapna
 
-W 1855 roku August Koglin z Gwdy Małej chciał postawić na swojej ziemi piec do wypalania wapna. Był wapiennikiem. Złożył w urzędzie rysunki i opis. Urząd w Szczecinku ogłosił to 10 lipca. Kto miał coś przeciw, mógł się zgłosić w ciągu czterech tygodni. [84](https://www.digitale-sammlungen.de/de/view/bsb10795764?page=766) Czy piec powstał, nie wiemy.
+W 1855 roku August Koglin z Gwdy Małej chciał postawić na swojej ziemi piec do wypalania wapna. Był wapiennikiem. Złożył w urzędzie rysunki i opis. Urząd w Szczecinku ogłosił to 10 lipca. Kto miał coś przeciw, mógł się zgłosić w ciągu czterech tygodni. [83](https://www.digitale-sammlungen.de/de/view/bsb10795764?page=766) Czy piec powstał, nie wiemy.
 
 ### Szosa
 
@@ -94,15 +94,15 @@ W 1855 roku August Koglin z Gwdy Małej chciał postawić na swojej ziemi pie
 
 ### Zegarek majstra
 
-Stolarz Johann Brüchert urodził się w Gwdzie Małej 25 marca 1832 roku. [69](https://www.digitale-sammlungen.de/de/view/bsb10486504?page=173) W 1856 roku policja w Kołobrzegu ukarała stolarza o tym nazwisku, też stąd, za awanturę i porzucenie pracy. To najpewniej on. Kazano mu wracać do domu. Nie dotarł. [68](https://www.digitale-sammlungen.de/de/view/bsb10687610?page=88)
+Stolarz Johann Brüchert urodził się w Gwdzie Małej 25 marca 1832 roku. [68](https://www.digitale-sammlungen.de/de/view/bsb10486504?page=173) W 1856 roku policja w Kołobrzegu ukarała stolarza o tym nazwisku, też stąd, za awanturę i porzucenie pracy. To najpewniej on. Kazano mu wracać do domu. Nie dotarł. [67](https://www.digitale-sammlungen.de/de/view/bsb10687610?page=88)
 
-30 marca 1868 roku Brüchert wyszedł po cichu od majstra w Altforst na Łużycach. Zostawił swój paszport. Razem z nim zniknął srebrny zegarek ze złotym brzegiem, na łańcuszku splecionym z włosów. [69](https://www.digitale-sammlungen.de/de/view/bsb10486504?page=173) Niecałe trzy tygodnie później zatrzymano go w Wittenberdze. [70](https://www.digitale-sammlungen.de/de/view/bsb10000679?page=965) Jak skończyła się sprawa, nie wiemy.
+30 marca 1868 roku Brüchert wyszedł po cichu od majstra w Altforst na Łużycach. Zostawił swój paszport. Razem z nim zniknął srebrny zegarek ze złotym brzegiem, na łańcuszku splecionym z włosów. [68](https://www.digitale-sammlungen.de/de/view/bsb10486504?page=173) Niecałe trzy tygodnie później zatrzymano go w Wittenberdze. [69](https://www.digitale-sammlungen.de/de/view/bsb10000679?page=965) Jak skończyła się sprawa, nie wiemy.
 
 ### Dwieście talarów na kolej
 
-Zanim we wsi stanął dworzec, planowano kolej z Węgorzyna do Chojnic. Zbierano podpisy ludzi, którzy obiecywali kupić jej akcje. Na liście chętnych jest gospodarz R. Kundenreich z Gwdy Małej. Zapisał się na 200 talarów. Listę poświadczono w Berlinie 14 kwietnia 1870 roku. [85](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=52)
+Zanim we wsi stanął dworzec, planowano kolej z Węgorzyna do Chojnic. Zbierano podpisy ludzi, którzy obiecywali kupić jej akcje. Na liście chętnych jest gospodarz R. Kundenreich z Gwdy Małej. Zapisał się na 200 talarów. Listę poświadczono w Berlinie 14 kwietnia 1870 roku. [84](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=52)
 
-W 1873 roku specjalna komisja badała, jak w Prusach przyznawano pozwolenia na budowę kolei. Zajęła się też tą linią. Jej raport z całą listą trafił do Izby Deputowanych, czyli do jednej z dwóch izb pruskiego parlamentu. [85](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=52) Czy Kundenreich wpłacił pieniądze i co się z nimi stało, nie wiemy.
+W 1873 roku specjalna komisja badała, jak w Prusach przyznawano pozwolenia na budowę kolei. Zajęła się też tą linią. Jej raport z całą listą trafił do Izby Deputowanych, czyli do jednej z dwóch izb pruskiego parlamentu. [84](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=52) Czy Kundenreich wpłacił pieniądze i co się z nimi stało, nie wiemy.
 
 ## 1871–1918 · Wieś, o której pisano w Chicago
 
@@ -110,7 +110,7 @@ W 1873 roku specjalna komisja badała, jak w Prusach przyznawano pozwolenia n
 
 W wojnie z Francją walczył grenadier Brüchert z Gwdy Małej. Zapamiętała go książka o bohaterach tej wojny. Dostał trzy kule i został na swoim miejscu. Zszedł z pola dopiero po czwartej. [16](https://www.digitale-sammlungen.de/de/view/bsb11332944?page=768)
 
-Historia jego pułku podaje imię: Ferdinand. Został ranny 1 lutego 1871 roku pod Pontarlier, blisko granicy ze Szwajcarią. W tym samym pułku rannych było jeszcze dwóch mężczyzn z Gwdy Małej. Ludwig Naffin 18 sierpnia 1870 roku pod Gravelotte, a Hermann Klug 2 grudnia pod Villiers. [71](https://www.digitale-sammlungen.de/de/view/bsb11532936?page=248)
+Historia jego pułku podaje imię: Ferdinand. Został ranny 1 lutego 1871 roku pod Pontarlier, blisko granicy ze Szwajcarią. W tym samym pułku rannych było jeszcze dwóch mężczyzn z Gwdy Małej. Ludwig Naffin 18 sierpnia 1870 roku pod Gravelotte, a Hermann Klug 2 grudnia pod Villiers. [70](https://www.digitale-sammlungen.de/de/view/bsb11532936?page=248)
 
 ### Dworzec Küdde
 
@@ -118,173 +118,173 @@ Historia jego pułku podaje imię: Ferdinand. Został ranny 1 lutego 1871 roku 
 
 ![Wieś z dworcem](assets/mapa1888.webp)
 
-Kl. Küdde po prawej stronie rzeki. Przy linii kolejowej skrót Bhf., czyli dworzec. [40](https://commons.wikimedia.org/wiki/File:(Composite_of)_Sheet_159._Neustettin._Karte_des_Deutschen_Reiches._(IA_dr_composite-of-sheet-159-neustettin-karte-des-deutschen-reiches-5820159c).jpg)
+Kl. Küdde po prawej stronie rzeki. Przy linii kolejowej skrót Bhf., czyli dworzec. [39](https://commons.wikimedia.org/wiki/File:(Composite_of)_Sheet_159._Neustettin._Karte_des_Deutschen_Reiches._(IA_dr_composite-of-sheet-159-neustettin-karte-des-deutschen-reiches-5820159c).jpg)
 
-Budynek, który dziś stoi przy torach, jest młodszy niż sama stacja. Spis zabytków gminy podaje, że zbudowano go około 1910 roku. [80](https://bip.gminaszczecinek.pl/fileadmin/bip_files/ugszczecinek/z1u847n24.pdf)
+Budynek, który dziś stoi przy torach, jest młodszy niż sama stacja. Spis zabytków gminy podaje, że zbudowano go około 1910 roku. [79](https://bip.gminaszczecinek.pl/fileadmin/bip_files/ugszczecinek/z1u847n24.pdf)
 
 ### Odznaka dla nauczyciela
 
-W 1881 roku szukano do wsi nauczyciela. Posada miała być wolna od 1 maja. Dochód wynosił 750 marek, a mieszkanie i opał były za darmo. [86](https://www.digitale-sammlungen.de/de/view/bsb11481047?page=120)
+W 1881 roku szukano do wsi nauczyciela. Posada miała być wolna od 1 maja. Dochód wynosił 750 marek, a mieszkanie i opał były za darmo. [85](https://www.digitale-sammlungen.de/de/view/bsb11481047?page=120)
 
-W listopadzie odznakę od króla dostał Nicolaus, emerytowany nauczyciel i kościelny z Gwdy Małej. Przy jego nazwisku druk dodaje „m. 50”. [87](https://www.digitale-sammlungen.de/de/view/bsb11500171?page=431) To najpewniej odznaka z liczbą 50, za pięćdziesiąt lat pracy. Czy wolna posada była po nim, nie wiemy.
+W listopadzie odznakę od króla dostał Nicolaus, emerytowany nauczyciel i kościelny z Gwdy Małej. Przy jego nazwisku druk dodaje „m. 50”. [86](https://www.digitale-sammlungen.de/de/view/bsb11500171?page=431) To najpewniej odznaka z liczbą 50, za pięćdziesiąt lat pracy. Czy wolna posada była po nim, nie wiemy.
 
 ### Mieszkańcy i wyznania
 
-W 1885 roku Gwda Mała miała 74 domy i 616 mieszkańców, dwa razy więcej niż sześćdziesiąt lat wcześniej. [19](https://www.digitale-sammlungen.de/de/view/bsb11480936?page=123) [10](https://www.digitale-sammlungen.de/de/view/bsb10014033?page=310) W 1871 roku katolików było tu tylko troje. [56](https://www.digitale-sammlungen.de/de/view/bsb11182548?page=108) Część ewangelików trzymała się dawnego, surowszego wyznania. Mieli tu własne miejsce nabożeństw. [21](https://www.digitale-sammlungen.de/de/view/bsb11621441?page=50)
+W 1885 roku Gwda Mała miała 74 domy i 616 mieszkańców, dwa razy więcej niż sześćdziesiąt lat wcześniej. [19](https://www.digitale-sammlungen.de/de/view/bsb11480936?page=123) [10](https://www.digitale-sammlungen.de/de/view/bsb10014033?page=310) W 1871 roku katolików było tu tylko troje. [55](https://www.digitale-sammlungen.de/de/view/bsb11182548?page=108) Część ewangelików trzymała się dawnego, surowszego wyznania. Mieli tu własne miejsce nabożeństw. [21](https://www.digitale-sammlungen.de/de/view/bsb11621441?page=50)
 
 ### Student
 
-Curt Kundenreich urodził się w Gwdzie Małej 5 grudnia 1865 roku. Dziewięć lat później chodził już do szkoły przy gimnazjum w Szczecinku. [72](https://www.digitale-sammlungen.de/de/view/bsb11305308?page=28) [73](https://www.digitale-sammlungen.de/de/view/bsb11617771?page=31) W 1885 roku studiował teologię w Greifswaldzie i mieszkał przy Wilhelmstraße 9. [73](https://www.digitale-sammlungen.de/de/view/bsb11617771?page=31) To pierwszy student ze wsi, o którym wiemy.
+Curt Kundenreich urodził się w Gwdzie Małej 5 grudnia 1865 roku. Dziewięć lat później chodził już do szkoły przy gimnazjum w Szczecinku. [71](https://www.digitale-sammlungen.de/de/view/bsb11305308?page=28) [72](https://www.digitale-sammlungen.de/de/view/bsb11617771?page=31) W 1885 roku studiował teologię w Greifswaldzie i mieszkał przy Wilhelmstraße 9. [72](https://www.digitale-sammlungen.de/de/view/bsb11617771?page=31) To pierwszy student ze wsi, o którym wiemy.
 
 ### Zła sława na dwie wsie
 
-W Szczecinku mówiono o ludziach z obu Gwd jednakowo: „ut de Tschüdd”. Tak brzmiało Küdde w miejscowej gwarze. W 1886 roku badacz okolicy zapisał, że każdą bójkę na jarmarku przypisywano właśnie im. [35](https://www.digitale-sammlungen.de/de/view/bsb11575566?page=25) Czy bardziej zawinili ci z Wielkiej, czy ci z Małej, nikt nie rozdzielał. Dziesięć lat wcześniej, w 1876 roku, wybrano rozjemców, którzy mieli godzić zwaśnionych sąsiadów. W Gwdzie Małej był nim gospodarz Lemke, a zastępował go Bleck. [36](https://www.digitale-sammlungen.de/de/view/bsb11326840?page=203) Więcej o tym w [Kronice Gwdy Wielkiej](https://adamzorib.github.io/gwda-wielka/#slawa).
+W Szczecinku mówiono o ludziach z obu Gwd jednakowo: „ut de Tschüdd”. Tak brzmiało Küdde w miejscowej gwarze. W 1886 roku badacz okolicy zapisał, że każdą bójkę na jarmarku przypisywano właśnie im. [34](https://www.digitale-sammlungen.de/de/view/bsb11575566?page=25) Czy bardziej zawinili ci z Wielkiej, czy ci z Małej, nikt nie rozdzielał. Dziesięć lat wcześniej, w 1876 roku, wybrano rozjemców, którzy mieli godzić zwaśnionych sąsiadów. W Gwdzie Małej był nim gospodarz Lemke, a zastępował go Bleck. [35](https://www.digitale-sammlungen.de/de/view/bsb11326840?page=203) Więcej o tym w [Kronice Gwdy Wielkiej](https://adamzorib.github.io/gwda-wielka/#slawa).
 
 ### Kurze oczy
 
-W 1886 roku czasopismo dla dzieci „Kinder-Gartenlaube” ogłosiło konkurs z zagadką. Rozwiązanie brzmiało „Hühneraugen”. Dosłownie to kurze oczy, ale Niemcy nazywają tak odciski na stopach. Przyszło 3785 dobrych odpowiedzi. Czasopismo wydrukowało listę miejscowości. Są na niej Kraków, Chojnice i Aleksandria w Egipcie. Jest też „Kl. Küdde”, czyli Gwda Mała. Powiatu lista nie podaje, ale drugiej wsi o tej nazwie nie znamy. [88](https://www.digitale-sammlungen.de/de/view/bsb11680958?page=122) Kto wysłał odpowiedź, nie wiemy.
+W 1886 roku czasopismo dla dzieci „Kinder-Gartenlaube” ogłosiło konkurs z zagadką. Rozwiązanie brzmiało „Hühneraugen”. Dosłownie to kurze oczy, ale Niemcy nazywają tak odciski na stopach. Przyszło 3785 dobrych odpowiedzi. Czasopismo wydrukowało listę miejscowości. Są na niej Kraków, Chojnice i Aleksandria w Egipcie. Jest też „Kl. Küdde”, czyli Gwda Mała. Powiatu lista nie podaje, ale drugiej wsi o tej nazwie nie znamy. [87](https://www.digitale-sammlungen.de/de/view/bsb11680958?page=122) Kto wysłał odpowiedź, nie wiemy.
 
 ![„Krakau” i „Kl. Küdde”](assets/u_zagadka1886.webp)
 
-Kawałek listy miejscowości z dobrymi odpowiedziami. Kraków jest w pierwszym wierszu, Gwda Mała w trzecim. [88](https://www.digitale-sammlungen.de/de/view/bsb11680958?page=122)
+Kawałek listy miejscowości z dobrymi odpowiedziami. Kraków jest w pierwszym wierszu, Gwda Mała w trzecim. [87](https://www.digitale-sammlungen.de/de/view/bsb11680958?page=122)
 
 ### Karczmarze ze wsi
 
-Nazwisko Fuhlbrügge powtarza się we wsi. W 1841 roku nosił je nauczyciel. [11](https://www.digitale-sammlungen.de/de/view/bsb10795751?page=212) W grudniu 1892 roku żona karczmarza Fuhlbrüggego upadła i złamała obie nogi. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_295_246055)
+Nazwisko Fuhlbrügge powtarza się we wsi. W 1841 roku nosił je nauczyciel. [11](https://www.digitale-sammlungen.de/de/view/bsb10795751?page=212) W grudniu 1892 roku żona karczmarza Fuhlbrüggego upadła i złamała obie nogi. [41](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_295_246055)
 
-Prawie pół wieku później karczmarzem był tu Otto Brümmer. W listopadzie 1938 roku sąd w Szczecinku wpisał go do rejestru handlowego. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HZNZXI5AYJX3DIYKAFV4Y33FDPO6QJ4Z?issuepage=13) Czy była to ta sama karczma, nie wiemy.
+Prawie pół wieku później karczmarzem był tu Otto Brümmer. W listopadzie 1938 roku sąd w Szczecinku wpisał go do rejestru handlowego. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HZNZXI5AYJX3DIYKAFV4Y33FDPO6QJ4Z?issuepage=13) Czy była to ta sama karczma, nie wiemy.
 
 ### Ogłoszenie młodej szwaczki
 
-15 lutego 1893 roku w szczecińskiej gazecie ukazało się małe ogłoszenie. Dziewczyna ze wsi, 22 lata, z dobrej rodziny, szukała posady w sklepie z bielizną, żeby dalej uczyć się szycia. „Najchętniej w Szczecinie”. Pytać trzeba było w Gwdzie Małej, u pani A. Röhnke. [74](https://archive.org/details/jbc.bj.uj.edu.pl.0077_NDIGCZAS042923_110230259/page/n3) Nazwisko odbiło się w druku słabo. Pani Röhnke była pewnie z rodziny naczelnika gminy, który nazywał się tak samo. [75](https://www.digitale-sammlungen.de/de/view/bsb12022882?page=246) Imienia dziewczyny ogłoszenie nie podaje.
+15 lutego 1893 roku w szczecińskiej gazecie ukazało się małe ogłoszenie. Dziewczyna ze wsi, 22 lata, z dobrej rodziny, szukała posady w sklepie z bielizną, żeby dalej uczyć się szycia. „Najchętniej w Szczecinie”. Pytać trzeba było w Gwdzie Małej, u pani A. Röhnke. [73](https://archive.org/details/jbc.bj.uj.edu.pl.0077_NDIGCZAS042923_110230259/page/n3) Nazwisko odbiło się w druku słabo. Pani Röhnke była pewnie z rodziny naczelnika gminy, który nazywał się tak samo. [74](https://www.digitale-sammlungen.de/de/view/bsb12022882?page=246) Imienia dziewczyny ogłoszenie nie podaje.
 
 ![Szwaczka szuka pracy](assets/szwaczka1893.webp)
 
-Ogłoszenie dziewczyny ze wsi w szczecińskiej gazecie, 15 lutego 1893 roku. [74](https://archive.org/details/jbc.bj.uj.edu.pl.0077_NDIGCZAS042923_110230259/page/n3)
+Ogłoszenie dziewczyny ze wsi w szczecińskiej gazecie, 15 lutego 1893 roku. [73](https://archive.org/details/jbc.bj.uj.edu.pl.0077_NDIGCZAS042923_110230259/page/n3)
 
 ### Towarzystwo, którego już nie było
 
-28 maja 1896 roku grad zniszczył żyto w [Gwdzie Wielkiej](https://adamzorib.github.io/gwda-wielka/#grad1896) i w Małej. Większość gospodarzy nie była ubezpieczona. Część płaciła składki, i to z dopłatami. Dopiero po burzy dowiedzieli się, że ich towarzystwo zbankrutowało. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QKXZKTDIIO6IZR7BEZQXQKPUF2A5ROXG?issuepage=4)
+28 maja 1896 roku grad zniszczył żyto w [Gwdzie Wielkiej](https://adamzorib.github.io/gwda-wielka/#grad1896) i w Małej. Większość gospodarzy nie była ubezpieczona. Część płaciła składki, i to z dopłatami. Dopiero po burzy dowiedzieli się, że ich towarzystwo zbankrutowało. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QKXZKTDIIO6IZR7BEZQXQKPUF2A5ROXG?issuepage=4)
 
-„Niejeden musi pozbyć się ostatniego bydła”, napisano w gazecie. Pod prośbą o pomoc z Gwdy Małej podpisali się sołtys i Moßner, który we wsi reprezentował Związek Rolników. Sołtys nazywa się w druku Böhnke. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QKXZKTDIIO6IZR7BEZQXQKPUF2A5ROXG?issuepage=4) To najpewniej pomyłka, bo trzy lata później był nim Röhnke. [75](https://www.digitale-sammlungen.de/de/view/bsb12022882?page=246) Ile pieniędzy przysłano, nie wiemy.
+„Niejeden musi pozbyć się ostatniego bydła”, napisano w gazecie. Pod prośbą o pomoc z Gwdy Małej podpisali się sołtys i Moßner, który we wsi reprezentował Związek Rolników. Sołtys nazywa się w druku Böhnke. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QKXZKTDIIO6IZR7BEZQXQKPUF2A5ROXG?issuepage=4) To najpewniej pomyłka, bo trzy lata później był nim Röhnke. [74](https://www.digitale-sammlungen.de/de/view/bsb12022882?page=246) Ile pieniędzy przysłano, nie wiemy.
 
 ### Złodziej konia
 
-W maju 1897 roku ktoś ukradł w Gwdzie Małej brązowego konia. Do [Człuchowa](https://adamzorib.github.io/czluchow/) wysłano telegram. Właśnie wtedy nieznajomy przyszedł tam do handlarza i chciał mu sprzedać konia. Handlarza nie było w domu. Jego żona wzięła zwierzę na przechowanie i zamknęła stajnię. Następnego dnia było pewne: to ten koń. [83](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_126_264496/page/n2)
+W maju 1897 roku ktoś ukradł w Gwdzie Małej brązowego konia. Do [Człuchowa](https://adamzorib.github.io/czluchow/) wysłano telegram. Właśnie wtedy nieznajomy przyszedł tam do handlarza i chciał mu sprzedać konia. Handlarza nie było w domu. Jego żona wzięła zwierzę na przechowanie i zamknęła stajnię. Następnego dnia było pewne: to ten koń. [82](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_126_264496/page/n2)
 
-Złodziej coś przeczuł i zniknął. Potem ukradł jeszcze krowę w Lipce i od razu ją sprzedał. 29 maja przyszedł w Człuchowie do swojej ciotki i tam go aresztowano. Był to robotnik Kurzhals, rodem z [Nieżywięcia](https://adamzorib.github.io/niezywiec/). Miał przy sobie około 60 marek. Nawet jego ubranie było kradzione. [83](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_126_264496/page/n2)
+Złodziej coś przeczuł i zniknął. Potem ukradł jeszcze krowę w Lipce i od razu ją sprzedał. 29 maja przyszedł w Człuchowie do swojej ciotki i tam go aresztowano. Był to robotnik Kurzhals, rodem z [Nieżywięcia](https://adamzorib.github.io/niezywiec/). Miał przy sobie około 60 marek. Nawet jego ubranie było kradzione. [82](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_126_264496/page/n2)
 
 ### W śnieżycy
 
-14 kwietnia 1901 roku „Sonntagpost”, niemiecka gazeta z Chicago, napisała o żonie rybaka Alberta Wenzla. Szła ze Szczecinka do Gwdy Małej i w śnieżycy zgubiła drogę. Zmęczona upadła na skraju lasu. Tam ją znaleziono. Zamarzła. [76](https://archive.org/details/sim_abendpost-sonntagpost_1901-04-14_15/page/n13) Jej imienia gazeta nie podała.
+14 kwietnia 1901 roku „Sonntagpost”, niemiecka gazeta z Chicago, napisała o żonie rybaka Alberta Wenzla. Szła ze Szczecinka do Gwdy Małej i w śnieżycy zgubiła drogę. Zmęczona upadła na skraju lasu. Tam ją znaleziono. Zamarzła. [75](https://archive.org/details/sim_abendpost-sonntagpost_1901-04-14_15/page/n13) Jej imienia gazeta nie podała.
 
 ![Kilka wierszy z domu](assets/sniezyca1901.webp)
 
-O żonie rybaka Wenzla napisała gazeta z Chicago, 14 kwietnia 1901 roku. [76](https://archive.org/details/sim_abendpost-sonntagpost_1901-04-14_15/page/n13)
+O żonie rybaka Wenzla napisała gazeta z Chicago, 14 kwietnia 1901 roku. [75](https://archive.org/details/sim_abendpost-sonntagpost_1901-04-14_15/page/n13)
 
 ### Wiadomości ze starego kraju
 
-Wielu ludzi z Pomorza wyjechało do Ameryki. Tamtejsze niemieckie gazety drukowały dla nich krótkie wieści z domu, wieś po wsi. Dlatego o Gwdzie Małej można przeczytać w Chicago i w Scranton w Pensylwanii. [38](https://archive.org/details/sim_abendpost-sonntagpost_1902-06-15_24) [39](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1915-12-02_1)
+Wielu ludzi z Pomorza wyjechało do Ameryki. Tamtejsze niemieckie gazety drukowały dla nich krótkie wieści z domu, wieś po wsi. Dlatego o Gwdzie Małej można przeczytać w Chicago i w Scranton w Pensylwanii. [37](https://archive.org/details/sim_abendpost-sonntagpost_1902-06-15_24) [38](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1915-12-02_1)
 
-W czerwcu 1902 roku „Sonntagpost” z Chicago podał, że spłonęła stodoła i obie stajnie Theodora Gohlkego. [38](https://archive.org/details/sim_abendpost-sonntagpost_1902-06-15_24) W listopadzie, że Julius Wrase z Gwdy Małej dostał trzy lata ciężkiego więzienia, bo namawiał kogoś do podpalenia. [37](https://archive.org/details/sim_abendpost-sonntagpost_1902-11-16_46) Czy chodziło o ten sam pożar, gazeta nie mówi. W grudniu 1915 roku czytelnicy w Scranton dowiedzieli się o pożarze domu Bahra. Ogień objął też domy sąsiadów. Zatrzymano mężczyznę, który od pewnego czasu przebywał we wsi. [39](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1915-12-02_1)
+W czerwcu 1902 roku „Sonntagpost” z Chicago podał, że spłonęła stodoła i obie stajnie Theodora Gohlkego. [37](https://archive.org/details/sim_abendpost-sonntagpost_1902-06-15_24) W listopadzie, że Julius Wrase z Gwdy Małej dostał trzy lata ciężkiego więzienia, bo namawiał kogoś do podpalenia. [36](https://archive.org/details/sim_abendpost-sonntagpost_1902-11-16_46) Czy chodziło o ten sam pożar, gazeta nie mówi. W grudniu 1915 roku czytelnicy w Scranton dowiedzieli się o pożarze domu Bahra. Ogień objął też domy sąsiadów. Zatrzymano mężczyznę, który od pewnego czasu przebywał we wsi. [38](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1915-12-02_1)
 
-Pożar u Bahra był już w październiku. Pisały o nim wtedy dwie berlińskie gazety. Pierwsza podała, że to podpalenie. Spłonęło dwadzieścia budynków i zginęło dużo bydła. Zatrzymano parobka. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V6T3WV6NNLGOPBI2X2BAEBG75HTIU6EJ?issuepage=6) Druga policzyła inaczej: dom i stajnia Bahra, potem cztery domy i kilka stajni. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BDGO7FR7YKPV62MSXD3USBKWBGLZFJTM?issuepage=4) Czy zatrzymany był winny, nie wiemy.
+Pożar u Bahra był już w październiku. Pisały o nim wtedy dwie berlińskie gazety. Pierwsza podała, że to podpalenie. Spłonęło dwadzieścia budynków i zginęło dużo bydła. Zatrzymano parobka. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V6T3WV6NNLGOPBI2X2BAEBG75HTIU6EJ?issuepage=6) Druga policzyła inaczej: dom i stajnia Bahra, potem cztery domy i kilka stajni. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BDGO7FR7YKPV62MSXD3USBKWBGLZFJTM?issuepage=4) Czy zatrzymany był winny, nie wiemy.
 
 ### Wypadek na kolei
 
-W czwartek 22 listopada 1906 roku stał na stacji Küdde przez pół godziny pociąg osobowy do Szczecinka. Tor musiał być wolny dla pociągu ratunkowego. Na stacji w [Drzonowie](https://adamzorib.github.io/drzonowo/#zderzenie1906) pociąg towarowy wjechał wtedy w pociąg z robotnikami. [82](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592494/page/n1)
+W czwartek 22 listopada 1906 roku stał na stacji Küdde przez pół godziny pociąg osobowy do Szczecinka. Tor musiał być wolny dla pociągu ratunkowego. Na stacji w [Drzonowie](https://adamzorib.github.io/drzonowo/#zderzenie1906) pociąg towarowy wjechał wtedy w pociąg z robotnikami. [81](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592494/page/n1)
 
-Pierwsza wiadomość mówiła o dwóch zabitych robotnikach. [82](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592494/page/n1) Dwa dni później ta sama gazeta opisała wypadek w Drzonowie jeszcze raz, ale inaczej. To najpewniej ten sam wypadek. Według tej wiadomości zginął jeden człowiek, robotnik Fritz Pantel z Gwdy Małej. Dwaj inni, mniej więcej siedemnastoletni, byli ciężko ranni w głowę. Pociąg z robotnikami cofano. Zwrotnica była źle ustawiona, więc wjechał na boczny tor. Uderzył tam w dwa wagony z beczkami spirytusu i podkładami. [89](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592499/page/n0) Ilu ludzi naprawdę zginęło, nie wiemy.
+Pierwsza wiadomość mówiła o dwóch zabitych robotnikach. [81](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592494/page/n1) Dwa dni później ta sama gazeta opisała wypadek w Drzonowie jeszcze raz, ale inaczej. To najpewniej ten sam wypadek. Według tej wiadomości zginął jeden człowiek, robotnik Fritz Pantel z Gwdy Małej. Dwaj inni, mniej więcej siedemnastoletni, byli ciężko ranni w głowę. Pociąg z robotnikami cofano. Zwrotnica była źle ustawiona, więc wjechał na boczny tor. Uderzył tam w dwa wagony z beczkami spirytusu i podkładami. [88](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592499/page/n0) Ilu ludzi naprawdę zginęło, nie wiemy.
 
 ### Jeleń w jeziorze
 
-W październiku 1908 roku na jeziorze Dołgie utonęli dwaj gospodarze. Gonili łodzią rannego jelenia, który uciekał wpław. Zwierzę odwróciło się i wywróciło łódź. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7AMGGXBP4DSZJYYAZ66KBYXNLKUVFWYE?issuepage=6) [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J6VRASWHEZOFL6QZ6KKNCSBABYFYLUOW?issuepage=9)
+W październiku 1908 roku na jeziorze Dołgie utonęli dwaj gospodarze. Gonili łodzią rannego jelenia, który uciekał wpław. Zwierzę odwróciło się i wywróciło łódź. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7AMGGXBP4DSZJYYAZ66KBYXNLKUVFWYE?issuepage=6) [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J6VRASWHEZOFL6QZ6KKNCSBABYFYLUOW?issuepage=9)
 
-Skąd wziął się ranny jeleń, gazety piszą różnie. Według jednej postrzelił go dzierżawca polowania Blankenburg z Gwdy Małej, a tamci chcieli zwierzę złapać. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7AMGGXBP4DSZJYYAZ66KBYXNLKUVFWYE?issuepage=6) Według drugiej sami polowali w nocy, bez prawa, i jednego jelenia już zabili. Jeden był z Gwdy Małej, drugi z zagród za wsią. Żaden nie umiał pływać. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J6VRASWHEZOFL6QZ6KKNCSBABYFYLUOW?issuepage=9) Która wersja jest prawdziwa, nie wiemy. Ciała znaleziono po dwóch tygodniach. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A2AYDWAGBTH7WHR4G6426VBC3ZDTI3BT?issuepage=15)
+Skąd wziął się ranny jeleń, gazety piszą różnie. Według jednej postrzelił go dzierżawca polowania Blankenburg z Gwdy Małej, a tamci chcieli zwierzę złapać. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7AMGGXBP4DSZJYYAZ66KBYXNLKUVFWYE?issuepage=6) Według drugiej sami polowali w nocy, bez prawa, i jednego jelenia już zabili. Jeden był z Gwdy Małej, drugi z zagród za wsią. Żaden nie umiał pływać. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J6VRASWHEZOFL6QZ6KKNCSBABYFYLUOW?issuepage=9) Która wersja jest prawdziwa, nie wiemy. Ciała znaleziono po dwóch tygodniach. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A2AYDWAGBTH7WHR4G6426VBC3ZDTI3BT?issuepage=15)
 
 ### Zebranie Związku Rolników
 
-W czwartek 4 marca 1909 roku o siódmej wieczorem miało się zacząć zebranie Związku Rolników, w lokalu Krügera w [Gwdzie Wielkiej](https://adamzorib.github.io/gwda-wielka/). Zaproszono też ludzi z Gwdy Małej. Kadner ze Szczecina miał mówić o polityce i o tym, co teraz robić. Potem miała być rozmowa, a na koniec zapisy nowych członków. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XKGNYFR742YKOLH3YJI7D3B6UJMUHAOA?issuepage=11) Ilu gospodarzy przyszło, nie wiemy.
+W czwartek 4 marca 1909 roku o siódmej wieczorem miało się zacząć zebranie Związku Rolników, w lokalu Krügera w [Gwdzie Wielkiej](https://adamzorib.github.io/gwda-wielka/). Zaproszono też ludzi z Gwdy Małej. Kadner ze Szczecina miał mówić o polityce i o tym, co teraz robić. Potem miała być rozmowa, a na koniec zapisy nowych członków. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XKGNYFR742YKOLH3YJI7D3B6UJMUHAOA?issuepage=11) Ilu gospodarzy przyszło, nie wiemy.
 
 ### Gospodarz Moßner
 
-W 1911 roku niemiecki parlament wydrukował spis pism od obywateli. Numer 992 to pismo Moßnera z Gwdy Małej. Chodziło mu o zmianę zasad, według których uczestnicy wojen dostawali zapomogi. Pismo przekazał poseł Hahn. Komisja uznała, że nie nadaje się ono do omówienia na posiedzeniu. [90](https://www.digitale-sammlungen.de/de/view/bsb00003346?page=134) Powiatu spis nie podaje, ale drugiej wsi o nazwie Klein Küdde nie znamy.
+W 1911 roku niemiecki parlament wydrukował spis pism od obywateli. Numer 992 to pismo Moßnera z Gwdy Małej. Chodziło mu o zmianę zasad, według których uczestnicy wojen dostawali zapomogi. Pismo przekazał poseł Hahn. Komisja uznała, że nie nadaje się ono do omówienia na posiedzeniu. [89](https://www.digitale-sammlungen.de/de/view/bsb00003346?page=134) Powiatu spis nie podaje, ale drugiej wsi o nazwie Klein Küdde nie znamy.
 
-Moßner od dawna chciał sprzedać gospodarstwo. W 1894 roku żądał za nie 50 000 marek. Miało wtedy 645 mórg, piętnaście sztuk bydła, sześć koni i siedem świń. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z3EBCL72VDUNF64UGNITOCLQH525ZZ6C?issuepage=4) Potem ogłaszał sprzedaż jeszcze co najmniej trzy razy. W 1895 roku zachwalał bliskość wielkiego poligonu w Czarnem, „gdzie wszystko można drogo sprzedać”. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DNYKEI4F2GRH6REORMSQD3YLHKQTIBHO?issuepage=4) W 1897 roku pisał, że chce się zająć czymś innym. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OVLS63KGMZT2RYMCBXZUJFDG2IG6K47W?issuepage=4) Cena prawie się nie zmieniała. W 1902 roku było to 51 000 marek. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JLX7SATREY7SRAXZ4EQ5QZQ46GNH2O3U?issuepage=12) Majątek kupił dopiero w 1913 roku Giesel ze Szczecina. Było to już tylko około 382 mórg. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YZISTV5BH5AEMIGQ2RNIILVJHMQT5R6D?issuepage=7) Pewnie chodzi przez cały czas o tego samego Moßnera.
+Moßner od dawna chciał sprzedać gospodarstwo. W 1894 roku żądał za nie 50 000 marek. Miało wtedy 645 mórg, piętnaście sztuk bydła, sześć koni i siedem świń. [96](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z3EBCL72VDUNF64UGNITOCLQH525ZZ6C?issuepage=4) Potem ogłaszał sprzedaż jeszcze co najmniej trzy razy. W 1895 roku zachwalał bliskość wielkiego poligonu w Czarnem, „gdzie wszystko można drogo sprzedać”. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DNYKEI4F2GRH6REORMSQD3YLHKQTIBHO?issuepage=4) W 1897 roku pisał, że chce się zająć czymś innym. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OVLS63KGMZT2RYMCBXZUJFDG2IG6K47W?issuepage=4) Cena prawie się nie zmieniała. W 1902 roku było to 51 000 marek. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JLX7SATREY7SRAXZ4EQ5QZQ46GNH2O3U?issuepage=12) Majątek kupił dopiero w 1913 roku Giesel ze Szczecina. Było to już tylko około 382 mórg. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YZISTV5BH5AEMIGQ2RNIILVJHMQT5R6D?issuepage=7) Pewnie chodzi przez cały czas o tego samego Moßnera.
 
 ![Blisko poligonu](assets/u_mossner1895.webp)
 
-Moßner ogłasza sprzedaż gospodarstwa w Gwdzie Małej, 3 października 1895 roku. Zamiast „Schießplatz”, czyli poligon, wydrukowano „Schiffplatz”, plac dla statków. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DNYKEI4F2GRH6REORMSQD3YLHKQTIBHO?issuepage=4)
+Moßner ogłasza sprzedaż gospodarstwa w Gwdzie Małej, 3 października 1895 roku. Zamiast „Schießplatz”, czyli poligon, wydrukowano „Schiffplatz”, plac dla statków. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DNYKEI4F2GRH6REORMSQD3YLHKQTIBHO?issuepage=4)
 
 ### Listy strat
 
-W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 103 wpisy z miejscem Klein Küdde w powiecie szczecineckim. Nazwa bywa przekręcona, na przykład Kl. Kidde. To 86 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 23 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [91](https://doi.org/10.5281/zenodo.18330751)
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 103 wpisy z miejscem Klein Küdde w powiecie szczecineckim. Nazwa bywa przekręcona, na przykład Kl. Kidde. To 86 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 23 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [90](https://doi.org/10.5281/zenodo.18330751)
 
-Oto te nazwiska. Na listach z 1914 roku: Friedrich Ziemer. Z 1915 roku: Willy Fuhlbrügge, Willy Rothenberg, Ewald Ladewig, Emil Bahr. Z 1916 roku: Alexander Nimz, Robert Hübner, Paul Witte, Max Damrow, Adolf Hübner, Karl Ziemer, Leonhard Resech, Karl Below, Leonhard Gebbei, Wilhelm Rühting. Z 1917 roku: Hermann Fuhlbrügge, Albert Dikow, Emil Otto, Otto Teske. Z 1918 roku: Leonhard Rüthing, Willy Kaun, Erich Below. Z 1919 roku: Franz Enser. Erich Below jest w maju 1918 roku na dwóch listach. Na pierwszej stoi „tot”, na drugiej, trzynaście dni później, „ranny”. To pomyłka albo dwóch ludzi. [91](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu.
+Oto te nazwiska. Na listach z 1914 roku: Friedrich Ziemer. Z 1915 roku: Willy Fuhlbrügge, Willy Rothenberg, Ewald Ladewig, Emil Bahr. Z 1916 roku: Alexander Nimz, Robert Hübner, Paul Witte, Max Damrow, Adolf Hübner, Karl Ziemer, Leonhard Resech, Karl Below, Leonhard Gebbei, Wilhelm Rühting. Z 1917 roku: Hermann Fuhlbrügge, Albert Dikow, Emil Otto, Otto Teske. Z 1918 roku: Leonhard Rüthing, Willy Kaun, Erich Below. Z 1919 roku: Franz Enser. Erich Below jest w maju 1918 roku na dwóch listach. Na pierwszej stoi „tot”, na drugiej, trzynaście dni później, „ranny”. To pomyłka albo dwóch ludzi. [90](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu.
 
-Willy Fuhlbrügge z pułku artylerii gwardii był ranny na liście z 9 grudnia 1914 roku. 5 stycznia 1915 roku podano, że nie żyje. Leonhard Rüthing był ranny na listach z lipca 1915 i z września 1917 roku. We wrześniu 1918 roku podano, że nie żyje. [91](https://doi.org/10.5281/zenodo.18330751) To najpewniej wciąż ten sam człowiek.
+Willy Fuhlbrügge z pułku artylerii gwardii był ranny na liście z 9 grudnia 1914 roku. 5 stycznia 1915 roku podano, że nie żyje. Leonhard Rüthing był ranny na listach z lipca 1915 i z września 1917 roku. We wrześniu 1918 roku podano, że nie żyje. [90](https://doi.org/10.5281/zenodo.18330751) To najpewniej wciąż ten sam człowiek.
 
-Dziewiętnaście dalszych wpisów ma samo „Klein Küdde”, bez powiatu. Nie liczono ich wyżej. Przy ośmiu stoi słowo „tot”, ale Karl Sabinski jest wśród nich dwa razy. August Bahr z 34. rezerwowego pułku piechoty był w listopadzie 1915 roku ranny, w maju 1916 zaginiony, a we wrześniu w niewoli. W grudniu 1918 roku podano, że nie żyje. Na wszystkich czterech listach jest ten sam pułk. [91](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+Dziewiętnaście dalszych wpisów ma samo „Klein Küdde”, bez powiatu. Nie liczono ich wyżej. Przy ośmiu stoi słowo „tot”, ale Karl Sabinski jest wśród nich dwa razy. August Bahr z 34. rezerwowego pułku piechoty był w listopadzie 1915 roku ranny, w maju 1916 zaginiony, a we wrześniu w niewoli. W grudniu 1918 roku podano, że nie żyje. Na wszystkich czterech listach jest ten sam pułk. [90](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
 ## 1918–1945 · Własna szkoła, wspólny los
 
 ### Szkoła
 
-Od 1912 roku Gwda Mała miała własny budynek szkoły. [43](https://neustettin.aicoo.de/kuedde/) Głównym nauczycielem był wtedy Friedrich Sabinski. W maju 1912 roku wpisano go do zarządu kasy oszczędności i pożyczek w Gwdzie Wielkiej. Zajął miejsce tamtejszego pastora, Gottwalda Rühlego. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TNRLDZC2XBTGDBQNO4SOWY73Y54TJAA7?issuepage=26)
+Od 1912 roku Gwda Mała miała własny budynek szkoły. [42](https://neustettin.aicoo.de/kuedde/) Głównym nauczycielem był wtedy Friedrich Sabinski. W maju 1912 roku wpisano go do zarządu kasy oszczędności i pożyczek w Gwdzie Wielkiej. Zajął miejsce tamtejszego pastora, Gottwalda Rühlego. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TNRLDZC2XBTGDBQNO4SOWY73Y54TJAA7?issuepage=26)
 
-Spis zabytków gminy podaje, że szkoła, która stoi do dziś, jest z 1923 roku. Czy to nowy budynek, czy ten z 1912 roku z inną datą, nie wiemy. Dziś jest domem mieszkalnym. [80](https://bip.gminaszczecinek.pl/fileadmin/bip_files/ugszczecinek/z1u847n24.pdf)
+Spis zabytków gminy podaje, że szkoła, która stoi do dziś, jest z 1923 roku. Czy to nowy budynek, czy ten z 1912 roku z inną datą, nie wiemy. Dziś jest domem mieszkalnym. [79](https://bip.gminaszczecinek.pl/fileadmin/bip_files/ugszczecinek/z1u847n24.pdf)
 
 ### Nocny napad
 
-W styczniu 1920 roku gazeta z Berlina opisała nocny napad. Do domu gospodarza w Gwdzie Małej włamali się trzej mężczyźni w żołnierskich mundurach. Gospodarz wyskoczył z łóżka, a oni do niego strzelili i upadł. Przybiegli synowie, ale napastnicy zdążyli uciec. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7DGDSYGMZRQAWUVXPH6ZEWY6KPNJPLAL?issuepage=6) Czy gospodarz przeżył i kim byli sprawcy, gazeta nie napisała.
+W styczniu 1920 roku gazeta z Berlina opisała nocny napad. Do domu gospodarza w Gwdzie Małej włamali się trzej mężczyźni w żołnierskich mundurach. Gospodarz wyskoczył z łóżka, a oni do niego strzelili i upadł. Przybiegli synowie, ale napastnicy zdążyli uciec. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7DGDSYGMZRQAWUVXPH6ZEWY6KPNJPLAL?issuepage=6) Czy gospodarz przeżył i kim byli sprawcy, gazeta nie napisała.
 
 ### Las w granicach gminy
 
-W 1925 roku mieszkały tu 562 osoby w 93 domach. [46](https://web.archive.org/web/20200122020508/http://gemeinde.klein-kuedde.kreis-neustettin.de/) Trzy lata później do gminy dołączono wielki las, który dotąd był osobną jednostką. [44](http://www.territorial.de/pommern/neustett/kuedde.htm)
+W 1925 roku mieszkały tu 562 osoby w 93 domach. [45](https://web.archive.org/web/20200122020508/http://gemeinde.klein-kuedde.kreis-neustettin.de/) Trzy lata później do gminy dołączono wielki las, który dotąd był osobną jednostką. [43](http://www.territorial.de/pommern/neustett/kuedde.htm)
 
 ### Niebiesko-biała łódź
 
-Latem 1932 roku do redakcji „Vorwärts”, gazety socjaldemokratów w Berlinie, przyszedł list z Gwdy Małej. Napisała go stała czytelniczka, która była tu z wizytą. Jej bratanek albo siostrzeniec popłynął z kolegą do Berlina. Mieli łódź własnej roboty, niebiesko-białą, z taką samą flagą. Czy redakcja mogłaby na nich uważać? [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z32RMKJLXBJSBMFU3L4UHRAQQWU6ANMO?issuepage=6)
+Latem 1932 roku do redakcji „Vorwärts”, gazety socjaldemokratów w Berlinie, przyszedł list z Gwdy Małej. Napisała go stała czytelniczka, która była tu z wizytą. Jej bratanek albo siostrzeniec popłynął z kolegą do Berlina. Mieli łódź własnej roboty, niebiesko-białą, z taką samą flagą. Czy redakcja mogłaby na nich uważać? [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z32RMKJLXBJSBMFU3L4UHRAQQWU6ANMO?issuepage=6)
 
-Redakcja wysłała na poszukiwania wszystkich swoich wioślarzy. Tych dwóch nie znaleźli. Ustalili tylko, że niebiesko-białych łodzi jest pod Berlinem bardzo dużo. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z32RMKJLXBJSBMFU3L4UHRAQQWU6ANMO?issuepage=6) Czy obaj dopłynęli, nie wiemy.
+Redakcja wysłała na poszukiwania wszystkich swoich wioślarzy. Tych dwóch nie znaleźli. Ustalili tylko, że niebiesko-białych łodzi jest pod Berlinem bardzo dużo. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z32RMKJLXBJSBMFU3L4UHRAQQWU6ANMO?issuepage=6) Czy obaj dopłynęli, nie wiemy.
 
 ### Wieś z mapy
 
-Mapa z 1936 roku pokazuje długą ulicę, która za mostem rozdziela się na dwie. Jedna prowadzi do [Białego Boru](https://adamzorib.github.io/bialy-bor/), druga do Czarnego. Przy tej drugiej, na końcu wsi, stoi dworzec. [48](https://maps.mapywig.org/) Na północ od domów mapa zaznacza łąki, a po drugiej stronie rzeki, między wodą a torami, pola o nazwie Fürstinland, ziemia księżnej.
+Mapa z 1936 roku pokazuje długą ulicę, która za mostem rozdziela się na dwie. Jedna prowadzi do [Białego Boru](https://adamzorib.github.io/bialy-bor/), druga do Czarnego. Przy tej drugiej, na końcu wsi, stoi dworzec. [47](https://maps.mapywig.org/) Na północ od domów mapa zaznacza łąki, a po drugiej stronie rzeki, między wodą a torami, pola o nazwie Fürstinland, ziemia księżnej.
 
 ### Ucieczka i front
 
-25 lutego 1945 roku burmistrz ogłosił ucieczkę. Mieszkańcy obu wsi wyjechali wspólnie, osiemdziesięcioma wozami. [43](https://neustettin.aicoo.de/kuedde/) Następnego dnia dowódca frontu kazał radzieckiej kawalerii ruszyć z okolic Lędyczka i Okonka. Do rana miała dojść do Gwdy Małej i Szczecinka. [77](https://archive.org/details/prelude-to-berlin) Kilka dni później wieś była w rękach Armii Czerwonej. [43](https://neustettin.aicoo.de/kuedde/) [23](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3327) Większość uciekinierów wróciła w marcu i zastała w swoich domach Rosjan. Do września pośredniczył między nimi a radzieckim komendantem ostatni sołtys, Albert Brüchert. [43](https://neustettin.aicoo.de/kuedde/) Nosił to samo nazwisko co grenadier z wojny z Francją.
+25 lutego 1945 roku burmistrz ogłosił ucieczkę. Mieszkańcy obu wsi wyjechali wspólnie, osiemdziesięcioma wozami. [42](https://neustettin.aicoo.de/kuedde/) Następnego dnia dowódca frontu kazał radzieckiej kawalerii ruszyć z okolic Lędyczka i Okonka. Do rana miała dojść do Gwdy Małej i Szczecinka. [76](https://archive.org/details/prelude-to-berlin) Kilka dni później wieś była w rękach Armii Czerwonej. [42](https://neustettin.aicoo.de/kuedde/) [23](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3327) Większość uciekinierów wróciła w marcu i zastała w swoich domach Rosjan. Do września pośredniczył między nimi a radzieckim komendantem ostatni sołtys, Albert Brüchert. [42](https://neustettin.aicoo.de/kuedde/) Nosił to samo nazwisko co grenadier z wojny z Francją.
 
-Nie o wszystkich wiadomo, co się z nimi stało. Rolnika Heinricha Pahla, urodzonego w 1902 roku, wzięto do Volkssturmu, czyli pospolitego ruszenia. Na niemieckiej liście zaginionych ostatnia wiadomość o nim brzmi: Gwda Mała, kwiecień 1945. [78](https://archive.org/details/vs-pom_20260905)
+Nie o wszystkich wiadomo, co się z nimi stało. Rolnika Heinricha Pahla, urodzonego w 1902 roku, wzięto do Volkssturmu, czyli pospolitego ruszenia. Na niemieckiej liście zaginionych ostatnia wiadomość o nim brzmi: Gwda Mała, kwiecień 1945. [77](https://archive.org/details/vs-pom_20260905)
 
 ## Od 1945 · Kreda, mączka i winorośl
 
 ### Nowi mieszkańcy
 
-W 1948 roku w Gwdzie Małej mieszkało 258 osób, mniej niż połowa dawnej liczby. [43](https://neustettin.aicoo.de/kuedde/) Wśród nowych gospodarzy byli Ukraińcy, przesiedleni przymusowo w 1947 roku. [24](https://polona.pl/preview/d7b03980-c3f0-4b55-855e-8209dd6a295f) Urzędnicy uznali, że wszystko, co stąd pochodzi, będzie się nazywać „małogwdziańskie”. [41](https://archive.org/details/jbc.bj.uj.edu.pl.0009_NDIGCZAS038538_106406090) Od jesieni 1954 roku wieś należała do gromady, czyli małej gminy, Gwda Wielka. [25](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754)
+W 1948 roku w Gwdzie Małej mieszkało 258 osób, mniej niż połowa dawnej liczby. [42](https://neustettin.aicoo.de/kuedde/) Wśród nowych gospodarzy byli Ukraińcy, przesiedleni przymusowo w 1947 roku. [24](https://polona.pl/preview/d7b03980-c3f0-4b55-855e-8209dd6a295f) Urzędnicy uznali, że wszystko, co stąd pochodzi, będzie się nazywać „małogwdziańskie”. [40](https://archive.org/details/jbc.bj.uj.edu.pl.0009_NDIGCZAS038538_106406090) Od jesieni 1954 roku wieś należała do gromady, czyli małej gminy, Gwda Wielka. [25](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754)
 
 ### Kółko i fabryka, której nie było
 
-W styczniu 1957 roku gazeta wymieniła Gwdę Małą wśród czterech miejscowości, w których powstały pierwsze kółka rolnicze w powiecie. [32](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71423) W tym samym miesiącu pisała o planie dużej fabryki płyt pilśniowych w Gwdzie Wielkiej. Budowa miała się zacząć w 1959 roku i kosztować 85 milionów złotych. Pracę miało dostać ponad 350 osób. [110](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71433) W kwietniu podała, że zatwierdzono plan rozwoju przemysłu i że fabryka powstanie w Gwdzie Małej. [33](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71669) Śladu po niej nie znaleźliśmy.
+W styczniu 1957 roku gazeta wymieniła Gwdę Małą wśród czterech miejscowości, w których powstały pierwsze kółka rolnicze w powiecie. [32](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71423) W tym samym miesiącu pisała o planie dużej fabryki płyt pilśniowych w Gwdzie Wielkiej. Budowa miała się zacząć w 1959 roku i kosztować 85 milionów złotych. Pracę miało dostać ponad 350 osób. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71433) W kwietniu tego samego roku podała, że Komisja Ziem Zachodnich zatwierdziła plan rozwoju przemysłu w województwie. Fabryka miała powstać w Gwdzie Małej. [114](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71669) Śladu po niej nie znaleźliśmy.
 
-Latem 1967 roku zespół tutejszych gospodarzy miał jeden z najlepszych wyników w powiecie w konkursie na uprawę łąk. Z pierwszego pokosu zebrano od 60 do 80 kwintali siana z hektara. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66702) W sierpniu 1973 roku przy końcu żniw pomógł im kombajn z bazy maszynowej za rzeką. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73053)
+Latem 1967 roku zespół tutejszych gospodarzy miał jeden z najlepszych wyników w powiecie w konkursie na uprawę łąk. Z pierwszego pokosu zebrano od 60 do 80 kwintali siana z hektara. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66702) W sierpniu 1973 roku przy końcu żniw pomógł im kombajn z bazy maszynowej za rzeką. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73053)
 
 ### Mączka ze skór i kreda na paszę
 
-We wsi były mniejsze zakłady. Jeden mielił odpady skór na mączkę bogatą w azot. W 1967 roku sprawdzano, czy da się nią karmić zwierzęta. [26](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66374) Drugi przerabiał kredę na paszę. W 1971 roku szukał laboranta i obiecywał mu pokój. Rok później ogłosił remont za 200 tysięcy złotych. [29](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71404) [30](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71986) Tutejsze zakłady pomagały też szkole w Gwdzie Wielkiej. [34](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3418)
+We wsi były mniejsze zakłady. Jeden mielił odpady skór na mączkę bogatą w azot. W 1967 roku sprawdzano, czy da się nią karmić zwierzęta. [26](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66374) Drugi przerabiał kredę na paszę. W 1971 roku szukał laboranta i obiecywał mu pokój. Rok później ogłosił remont za 200 tysięcy złotych. [29](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71404) [30](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71986) Tutejsze zakłady pomagały też szkole w Gwdzie Wielkiej. [33](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3418)
 
 ### Remont linii elektrycznej
 
-W sierpniu 1972 roku elektrycy mieli remontować linię, która biegła przez Gwdę Małą. Zakład uprzedził, że może zabraknąć prądu, a na polach mogą być szkody. Obiecał za nie zapłacić. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71957) W następne lato przyszło nowe ostrzeżenie. Zakład ostrzegał, żeby nie paść krów przy malowanych słupach, bo środek do konserwacji był trujący. [93](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72792)
+W sierpniu 1972 roku elektrycy mieli remontować linię, która biegła przez Gwdę Małą. Zakład uprzedził, że może zabraknąć prądu, a na polach mogą być szkody. Obiecał za nie zapłacić. [91](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71957) W następne lato przyszło nowe ostrzeżenie. Zakład ostrzegał, żeby nie paść krów przy malowanych słupach, bo środek do konserwacji był trujący. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72792)
 
 ### Nauczycielka
 
-W listopadzie 1965 roku gazeta przedstawiła Aurelię Ossowską z Gwdy Małej. Kierowała związkiem nauczycieli w powiecie szczecineckim. Mieszkała poza miastem, ale „nie liczy się nigdy z godzinami urzędowania”, napisała gazeta. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66043)
+W listopadzie 1965 roku gazeta przedstawiła Aurelię Ossowską z Gwdy Małej. Kierowała związkiem nauczycieli w powiecie szczecineckim. Mieszkała poza miastem, ale „nie liczy się nigdy z godzinami urzędowania”, napisała gazeta. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66043)
 
 ### Najmłodszy z dziewięciorga
 
-W czerwcu 1968 roku dziennikarz przyszedł do liceum w Szczecinku w czasie matur. Rozmawiał między innymi z Eugeniuszem z Gwdy Małej. Chłopak wybrał szkołę rolniczą w Szczecinie i miał gotowy plan. „Kiedy skończę, to wrócę. Poprowadzę wzorowe gospodarstwo. W mojej wsi nikt takiego nie widział”. Ojciec miał osiem hektarów i liczył na następcę. Rodzeństwo obiecało, że będzie brata „ubierać, obuwać, zaopatrywać w podręczniki”. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68869)
+W czerwcu 1968 roku dziennikarz przyszedł do liceum w Szczecinku w czasie matur. Rozmawiał między innymi z Eugeniuszem z Gwdy Małej. Chłopak wybrał szkołę rolniczą w Szczecinie i miał gotowy plan. „Kiedy skończę, to wrócę. Poprowadzę wzorowe gospodarstwo. W mojej wsi nikt takiego nie widział”. Ojciec miał osiem hektarów i liczył na następcę. Rodzeństwo obiecało, że będzie brata „ubierać, obuwać, zaopatrywać w podręczniki”. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68869)
 
 Pod koniec lata inny tekst opisywał jego ojca. Eugeniusz właśnie dostał się na studia. Do domu przysłał kartkę: „Na ponad 600 kandydatów, tylko 180 miejsc”. Wcześniej wstawał o świcie, żeby zdążyć na autobus do liceum w Szczecinku. Jako jedyny z dziewięciorga rodzeństwa chciał zostać inżynierem. W domu uczył się „dniem i nocą”, ale i tak wyrzucał gnój i ścielił bydłu słomę. [27](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68686)
 
@@ -294,45 +294,45 @@ Pod koniec lata inny tekst opisywał jego ojca. Eugeniusz właśnie dostał się
 
 W sierpniu 1969 roku parowozy na linii do [Drzonowa](https://adamzorib.github.io/drzonowo/) podpaliły lasy. 1 sierpnia było 18 pożarów, następnego dnia 23. [28](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69985) Kolej woziła też letników. Ci, którzy jechali do Gwdy Wielkiej, wysiadali w Gwdzie Małej i szli dalej dwa kilometry. [31](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71966)
 
-Jesienią 1971 roku wymieniano tory i pociągi się spóźniały. Kolej znalazła prosty sposób. Od 20 grudnia poranny pociąg do Słupska odjeżdżał dwadzieścia minut wcześniej. Kto jechał z Gwdy Małej do pracy albo do szkoły, musiał być na peronie o 4.27. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71202) [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71470)
+Jesienią 1971 roku wymieniano tory i pociągi się spóźniały. Kolej znalazła prosty sposób. Od 20 grudnia poranny pociąg do Słupska odjeżdżał dwadzieścia minut wcześniej. Kto jechał z Gwdy Małej do pracy albo do szkoły, musiał być na peronie o 4.27. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71202) [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71470)
 
-Pociągi zatrzymują się tu nadal. Jadą do Szczecinka, Miastka i Słupska. Dawna stacja jest już tylko przystankiem. [95](https://pl.wikipedia.org/wiki/Gwda_Ma%C5%82a_(przystanek_kolejowy)) W 2017 roku wsiadało i wysiadało na nim najwyżej dziewięć osób na dobę. [94](https://utk.gov.pl/pl/aktualnosci/14537,Najwieksze-i-najmniejsze-stacje-w-Polsce.html)
+Pociągi zatrzymują się tu nadal. Jadą do Szczecinka, Miastka i Słupska. Dawna stacja jest już tylko przystankiem. [94](https://pl.wikipedia.org/wiki/Gwda_Ma%C5%82a_(przystanek_kolejowy)) W 2017 roku wsiadało i wysiadało na nim najwyżej dziewięć osób na dobę. [93](https://utk.gov.pl/pl/aktualnosci/14537,Najwieksze-i-najmniejsze-stacje-w-Polsce.html)
 
 ### Gimnazjum za rzeką
 
-W 1999 roku w Gwdzie Wielkiej powstało [gimnazjum](https://adamzorib.github.io/gwda-wielka/#gimnazjum1999). Raport z 2014 roku wymienia 25 miejscowości, które należały do obwodu tej szkoły. Jedną z nich była Gwda Mała. [111](https://bip.kuratorium.szczecin.pl/attachments/download/1432)
+W 1999 roku w Gwdzie Wielkiej powstało [gimnazjum](https://adamzorib.github.io/gwda-wielka/#gimnazjum1999). Raport z 2014 roku wymienia 25 miejscowości, które należały do obwodu tej szkoły. Jedną z nich była Gwda Mała. [110](https://bip.kuratorium.szczecin.pl/attachments/download/1432)
 
 ### Dwa cmentarze w polu
 
-Dawni mieszkańcy zostawili po sobie dwa ewangelickie cmentarze z XIX wieku. Jeden jest na północ od wsi, przy polnej drodze. Drugi leży na północny wschód, w szczerym polu. [80](https://bip.gminaszczecinek.pl/fileadmin/bip_files/ugszczecinek/z1u847n24.pdf) W 2014 roku sfotografowano je do gminnego spisu zabytków. Na jednym zdjęciu widać tylko zarośla, na drugim kawałek nagrobka pod drzewem. [81](https://bip.gminaszczecinek.pl/fileadmin/bip_files/ugszczecinek/GEZ-BIP-2020_02.pdf)
+Dawni mieszkańcy zostawili po sobie dwa ewangelickie cmentarze z XIX wieku. Jeden jest na północ od wsi, przy polnej drodze. Drugi leży na północny wschód, w szczerym polu. [79](https://bip.gminaszczecinek.pl/fileadmin/bip_files/ugszczecinek/z1u847n24.pdf) W 2014 roku sfotografowano je do gminnego spisu zabytków. Na jednym zdjęciu widać tylko zarośla, na drugim kawałek nagrobka pod drzewem. [80](https://bip.gminaszczecinek.pl/fileadmin/bip_files/ugszczecinek/GEZ-BIP-2020_02.pdf)
 
 ### Winnica
 
-W 2014 roku nad Dołgą założono winnicę. Ma 0,35 hektara. Rosną w niej odmiany Regent i Solaris. [45](https://winnicepomorzazachodniego.pl/winnica/winnica-gwda-mala/) Na mapie z 1936 roku wzgórze za Dołgą, na skraju Gwdy Wielkiej, nazywa się Winnica. [48](https://maps.mapywig.org/)
+W 2014 roku nad Dołgą założono winnicę. Ma 0,35 hektara. Rosną w niej odmiany Regent i Solaris. [44](https://winnicepomorzazachodniego.pl/winnica/winnica-gwda-mala/) Na mapie z 1936 roku wzgórze za Dołgą, na skraju Gwdy Wielkiej, nazywa się Winnica. [47](https://maps.mapywig.org/)
 
 ### Tablica z napisem NIL
 
-Zdjęcie z 2015 roku pokazuje niebieską tablicę przy moście. Na tablicy z nazwą rzeki ktoś zamalował Gwdę i napisał: NIL. [50](https://commons.wikimedia.org/wiki/File:MOs810,_WG_2015_54_Okonecczyzna_(Nil_czy_Gwda).JPG) Autora napisu nie znamy.
+Zdjęcie z 2015 roku pokazuje niebieską tablicę przy moście. Na tablicy z nazwą rzeki ktoś zamalował Gwdę i napisał: NIL. [49](https://commons.wikimedia.org/wiki/File:MOs810,_WG_2015_54_Okonecczyzna_(Nil_czy_Gwda).JPG) Autora napisu nie znamy.
 
 ![Nil czy Gwda?](assets/nil.webp)
 
-Tablica przy moście. Ktoś zamalował nazwę rzeki i napisał własną. Fot. MOs810, Wikimedia Commons, CC BY-SA 4.0. [50](https://commons.wikimedia.org/wiki/File:MOs810,_WG_2015_54_Okonecczyzna_(Nil_czy_Gwda).JPG)
+Tablica przy moście. Ktoś zamalował nazwę rzeki i napisał własną. Fot. MOs810, Wikimedia Commons, CC BY-SA 4.0. [49](https://commons.wikimedia.org/wiki/File:MOs810,_WG_2015_54_Okonecczyzna_(Nil_czy_Gwda).JPG)
 
 ![Droga przez wieś](assets/srodek.webp)
 
-Po lewej poręcz mostu na Gwdzie. Fot. MOs810, Wikimedia Commons, CC BY-SA 4.0. [51](https://commons.wikimedia.org/wiki/File:MOs810,_WG_2015_54_Okonecczyzna_(Gwda_Mala,_center).JPG)
+Po lewej poręcz mostu na Gwdzie. Fot. MOs810, Wikimedia Commons, CC BY-SA 4.0. [50](https://commons.wikimedia.org/wiki/File:MOs810,_WG_2015_54_Okonecczyzna_(Gwda_Mala,_center).JPG)
 
 ![Stary ciągnik](assets/ciagnik.webp)
 
-Zielony traktor na podwórku w Gwdzie Małej. Fot. MOs810, Wikimedia Commons, CC BY-SA 4.0. [52](https://commons.wikimedia.org/wiki/File:MOs810,_WG_2015_54_Okonecczyzna_(Gwda_Mala_tractor).JPG)
+Zielony traktor na podwórku w Gwdzie Małej. Fot. MOs810, Wikimedia Commons, CC BY-SA 4.0. [51](https://commons.wikimedia.org/wiki/File:MOs810,_WG_2015_54_Okonecczyzna_(Gwda_Mala_tractor).JPG)
 
 ![Gwda w Gwdzie Małej](assets/rzeka.webp)
 
-Pomost i łódki poniżej wsi. Fot. MOs810, Wikimedia Commons, CC BY-SA 4.0. [49](https://commons.wikimedia.org/wiki/File:MOs810,_WG_2015_54_Okonecczyzna_(Gwda_River_in_Gwda_Mala)_(98).JPG)
+Pomost i łódki poniżej wsi. Fot. MOs810, Wikimedia Commons, CC BY-SA 4.0. [48](https://commons.wikimedia.org/wiki/File:MOs810,_WG_2015_54_Okonecczyzna_(Gwda_River_in_Gwda_Mala)_(98).JPG)
 
 ### Woda z miasta
 
-Wieś leży nad Gwdą i Dołgą, ale woda w kranach płynie ze Szczecinka. W 2024 roku Gwda Mała była jedną z ośmiu wsi gminy podłączonych do miejskiego wodociągu. [96](https://www.gov.pl/attachment/df1a68f7-6d27-47c6-986c-741670fbd1dd) Od kiedy, nie ustaliliśmy.
+Wieś leży nad Gwdą i Dołgą, ale woda w kranach płynie ze Szczecinka. W 2024 roku Gwda Mała była jedną z ośmiu wsi gminy podłączonych do miejskiego wodociągu. [95](https://www.gov.pl/attachment/df1a68f7-6d27-47c6-986c-741670fbd1dd) Od kiedy, nie ustaliliśmy.
 
 ## Kalendarium
 
@@ -342,7 +342,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1628** — 28 włók ziemi. [2](https://www.digitale-sammlungen.de/de/view/bsb10013369?page=302)
 
-**1734** — 29 domów w okręgu 4. szwadronu dragonów. [47](https://archive.org/details/rcin.org.pl.WA308_1387_P369-Bd38_BALTISCHE-STUDIEN_I_14169)
+**1734** — 29 domów w okręgu 4. szwadronu dragonów. [46](https://archive.org/details/rcin.org.pl.WA308_1387_P369-Bd38_BALTISCHE-STUDIEN_I_14169)
 
 **1739–1745** — Szkody od wilków i niedźwiedzi. [5](https://www.digitale-sammlungen.de/de/view/bsb10308803?page=111)
 
@@ -352,73 +352,75 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1784** — 32 domy. [8](https://www.digitale-sammlungen.de/de/view/bsb10000743?page=270)
 
-**19 I 1813** — Generał Haxo nocuje w obu Gwdach. [57](https://www.digitale-sammlungen.de/de/view/bsb10013897?page=75)
+**19 I 1813** — Generał Haxo nocuje w obu Gwdach. [56](https://www.digitale-sammlungen.de/de/view/bsb10013897?page=75)
 
 **1827** — 302 mieszkańców. [10](https://www.digitale-sammlungen.de/de/view/bsb10014033?page=310)
 
 **1844** — Johann Paher chce postawić młyn. [12](https://www.digitale-sammlungen.de/de/view/bsb10795754?page=429)
 
-**29 XI 1852** — Carl Marode ucieka z aresztu z łańcuchem na ręce i nodze. [66](https://www.digitale-sammlungen.de/de/view/bsb10795761?page=1393)
+**29 XI 1852** — Carl Marode ucieka z aresztu z łańcuchem na ręce i nodze. [65](https://www.digitale-sammlungen.de/de/view/bsb10795761?page=1393)
 
 **30 IV 1853** — Ucieka stary marynarz Groth. [13](https://www.digitale-sammlungen.de/de/view/bsb10795762?page=503)
 
 **1 I 1866** — Otwarcie szosy. [14](https://www.digitale-sammlungen.de/de/view/bsb10001671?page=503)
 
-**30 III 1868** — Znika stolarz Brüchert, a majster nie może znaleźć zegarka. [69](https://www.digitale-sammlungen.de/de/view/bsb10486504?page=173)
+**30 III 1868** — Znika stolarz Brüchert, a majster nie może znaleźć zegarka. [68](https://www.digitale-sammlungen.de/de/view/bsb10486504?page=173)
 
-**1 II 1871** — Ferdinand Brüchert ranny pod Pontarlier. [71](https://www.digitale-sammlungen.de/de/view/bsb11532936?page=248)
+**1 II 1871** — Ferdinand Brüchert ranny pod Pontarlier. [70](https://www.digitale-sammlungen.de/de/view/bsb11532936?page=248)
 
-**1876** — Lemke zostaje rozjemcą. [36](https://www.digitale-sammlungen.de/de/view/bsb11326840?page=203)
+**1876** — Lemke zostaje rozjemcą. [35](https://www.digitale-sammlungen.de/de/view/bsb11326840?page=203)
 
 **1 X 1878** — Pierwszy pociąg. [18](https://www.digitale-sammlungen.de/de/view/bsb11363799?page=372)
 
-**11 XI 1881** — Odznaka dla emerytowanego nauczyciela Nicolausa. [87](https://www.digitale-sammlungen.de/de/view/bsb11500171?page=431)
+**11 XI 1881** — Odznaka dla emerytowanego nauczyciela Nicolausa. [86](https://www.digitale-sammlungen.de/de/view/bsb11500171?page=431)
 
 **1 XII 1885** — Spis: 616 mieszkańców. [19](https://www.digitale-sammlungen.de/de/view/bsb11480936?page=123)
 
 **2 XII 1895** — Spis: 590 mieszkańców. [20](https://www.digitale-sammlungen.de/de/view/bsb11865513?page=126)
 
-**28 V 1896** — Grad niszczy żyto w obu Gwdach. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QKXZKTDIIO6IZR7BEZQXQKPUF2A5ROXG?issuepage=4)
+**28 V 1896** — Grad niszczy żyto w obu Gwdach. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QKXZKTDIIO6IZR7BEZQXQKPUF2A5ROXG?issuepage=4)
 
-**29 V 1897** — Złodziej konia wpada u swojej ciotki. [83](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_126_264496/page/n2)
+**29 V 1897** — Złodziej konia wpada u swojej ciotki. [82](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_126_264496/page/n2)
 
-**14 IV 1901** — Gazeta z Chicago pisze o żonie rybaka, która zamarzła w śnieżycy. [76](https://archive.org/details/sim_abendpost-sonntagpost_1901-04-14_15/page/n13)
+**14 IV 1901** — Gazeta z Chicago pisze o żonie rybaka, która zamarzła w śnieżycy. [75](https://archive.org/details/sim_abendpost-sonntagpost_1901-04-14_15/page/n13)
 
-**1902** — Pożar u Gohlkego i wyrok na Wrasego. [38](https://archive.org/details/sim_abendpost-sonntagpost_1902-06-15_24) [37](https://archive.org/details/sim_abendpost-sonntagpost_1902-11-16_46)
+**1902** — Pożar u Gohlkego i wyrok na Wrasego. [37](https://archive.org/details/sim_abendpost-sonntagpost_1902-06-15_24) [36](https://archive.org/details/sim_abendpost-sonntagpost_1902-11-16_46)
 
-**22 XI 1906** — Wypadek na stacji w Drzonowie. Ginie w nim Fritz Pantel z Gwdy Małej. [82](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592494/page/n1) [89](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592499/page/n0)
+**22 XI 1906** — Wypadek na stacji w Drzonowie. Ginie w nim Fritz Pantel z Gwdy Małej. [81](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592494/page/n1) [88](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592499/page/n0)
 
-**X 1908** — Dwaj gospodarze toną na jeziorze Dołgie w pogoni za jeleniem. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7AMGGXBP4DSZJYYAZ66KBYXNLKUVFWYE?issuepage=6)
+**X 1908** — Dwaj gospodarze toną na jeziorze Dołgie w pogoni za jeleniem. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7AMGGXBP4DSZJYYAZ66KBYXNLKUVFWYE?issuepage=6)
 
-**1912** — Własny budynek szkoły. [43](https://neustettin.aicoo.de/kuedde/)
+**1912** — Własny budynek szkoły. [42](https://neustettin.aicoo.de/kuedde/)
 
-**VIII 1913** — Giesel ze Szczecina kupuje majątek Moßnera. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YZISTV5BH5AEMIGQ2RNIILVJHMQT5R6D?issuepage=7)
+**VIII 1913** — Giesel ze Szczecina kupuje majątek Moßnera. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YZISTV5BH5AEMIGQ2RNIILVJHMQT5R6D?issuepage=7)
 
-**1914–1919** — Listy strat z wojny. Przy 23 nazwiskach słowo „nie żyje”. [91](https://doi.org/10.5281/zenodo.18330751)
+**1914–1919** — Listy strat z wojny. Przy 23 nazwiskach słowo „nie żyje”. [90](https://doi.org/10.5281/zenodo.18330751)
 
-**1915** — W październiku pali się dom Bahra i domy sąsiadów. [39](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1915-12-02_1) [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V6T3WV6NNLGOPBI2X2BAEBG75HTIU6EJ?issuepage=6)
+**1915** — W październiku pali się dom Bahra i domy sąsiadów. [38](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1915-12-02_1) [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V6T3WV6NNLGOPBI2X2BAEBG75HTIU6EJ?issuepage=6)
 
-**I 1920** — Nocny napad na gospodarza. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7DGDSYGMZRQAWUVXPH6ZEWY6KPNJPLAL?issuepage=6)
+**I 1920** — Nocny napad na gospodarza. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7DGDSYGMZRQAWUVXPH6ZEWY6KPNJPLAL?issuepage=6)
 
-**30 IX 1928** — Las Küdde trafia do gminy. [44](http://www.territorial.de/pommern/neustett/kuedde.htm)
+**30 IX 1928** — Las Küdde trafia do gminy. [43](http://www.territorial.de/pommern/neustett/kuedde.htm)
 
-**25 II 1945** — Ucieczka mieszkańców obu wsi. [43](https://neustettin.aicoo.de/kuedde/)
+**25 II 1945** — Ucieczka mieszkańców obu wsi. [42](https://neustettin.aicoo.de/kuedde/)
 
-**1947** — Urząd ustala przymiotnik „małogwdziański”. [41](https://archive.org/details/jbc.bj.uj.edu.pl.0009_NDIGCZAS038538_106406090)
+**1947** — Urząd ustala przymiotnik „małogwdziański”. [40](https://archive.org/details/jbc.bj.uj.edu.pl.0009_NDIGCZAS038538_106406090)
 
 **jesień 1954** — Wieś trafia do gromady Gwda Wielka. [25](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754)
 
 **I 1957** — Jedno z pierwszych kółek rolniczych w powiecie. [32](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71423)
 
-**XI 1965** — Gazeta przedstawia nauczycielkę Aurelię Ossowską. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66043)
+**8 IV 1957** — Gazeta: fabryka płyt pilśniowych ma powstać w Gwdzie Małej. [114](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71669)
+
+**XI 1965** — Gazeta przedstawia nauczycielkę Aurelię Ossowską. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66043)
 
 **VIII 1968** — Eugeniusz zostaje studentem. [27](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68686)
 
 **1 VIII 1969** — Iskry z parowozów: 18 pożarów lasu jednego dnia, następnego 23. [28](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69985)
 
-**20 XII 1971** — Poranny pociąg odjeżdża o 4.27. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71470)
+**20 XII 1971** — Poranny pociąg odjeżdża o 4.27. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71470)
 
-**2014** — Powstaje winnica. [45](https://winnicepomorzazachodniego.pl/winnica/winnica-gwda-mala/)
+**2014** — Powstaje winnica. [44](https://winnicepomorzazachodniego.pl/winnica/winnica-gwda-mala/)
 
 ## Liczby, nazwy, osoby
 
@@ -429,16 +431,16 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | Rok | Osoby | Co policzono |
 |---|---|---|
 | 1827 | 302 | Bez podania liczby domów. [10](https://www.digitale-sammlungen.de/de/view/bsb10014033?page=310) |
-| 1867 | 589 | Spis powszechny. [56](https://www.digitale-sammlungen.de/de/view/bsb11182548?page=108) |
-| 1871 | 567 | 60 domów. 564 ewangelików, 3 katolików. [56](https://www.digitale-sammlungen.de/de/view/bsb11182548?page=108) |
+| 1867 | 589 | Spis powszechny. [55](https://www.digitale-sammlungen.de/de/view/bsb11182548?page=108) |
+| 1871 | 567 | 60 domów. 564 ewangelików, 3 katolików. [55](https://www.digitale-sammlungen.de/de/view/bsb11182548?page=108) |
 | 1885 | 616 | 74 domy i 114 gospodarstw domowych. [19](https://www.digitale-sammlungen.de/de/view/bsb11480936?page=123) |
 | 1895 | 590 | 69 domów i budynek dworca. [20](https://www.digitale-sammlungen.de/de/view/bsb11865513?page=126) |
-| 1925 | 562 | 93 domy. [46](https://web.archive.org/web/20200122020508/http://gemeinde.klein-kuedde.kreis-neustettin.de/) |
-| 1933 | 549 | Spis powszechny. Cała gmina. [62](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/neustettin.html) |
-| 1939 | 590 | Spis powszechny. Cała gmina. [62](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/neustettin.html) |
-| 1948 | 258 | Według strony dawnych mieszkańców. [43](https://neustettin.aicoo.de/kuedde/) |
-| 2002 | 205 | Spis powszechny. 73 gospodarstwa domowe, w 31 z nich po dwie osoby. [63](https://www.polskawliczbach.pl/wies_Gwda_Mala) |
-| 2021 | 226 | Spis powszechny, za Wikipedią. [55](https://pl.wikipedia.org/wiki/Gwda_Mała) |
+| 1925 | 562 | 93 domy. [45](https://web.archive.org/web/20200122020508/http://gemeinde.klein-kuedde.kreis-neustettin.de/) |
+| 1933 | 549 | Spis powszechny. Cała gmina. [61](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/neustettin.html) |
+| 1939 | 590 | Spis powszechny. Cała gmina. [61](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/neustettin.html) |
+| 1948 | 258 | Według strony dawnych mieszkańców. [42](https://neustettin.aicoo.de/kuedde/) |
+| 2002 | 205 | Spis powszechny. 73 gospodarstwa domowe, w 31 z nich po dwie osoby. [62](https://www.polskawliczbach.pl/wies_Gwda_Mala) |
+| 2021 | 226 | Spis powszechny, za Wikipedią. [54](https://pl.wikipedia.org/wiki/Gwda_Mała) |
 
 ### Imiona i nazwiska
 
@@ -480,9 +482,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 W niemieckich wykazach szukaj zestawu *Klein Küdde, Kreis Neustettin*, czasem *Kl. Küdde*. Wieś należała do parafii w Gwdzie Wielkiej. Księgi kościelne zaczynały się w 1685 i 1695 roku. [7](https://www.digitale-sammlungen.de/de/view/bsb11575572?page=246) Urząd stanu cywilnego od 1874 roku był wspólny. [17](https://www.digitale-sammlungen.de/de/view/bsb11176761?page=68)
 
-Jeśli przodkowie wyjechali do Ameryki, zajrzyj do tamtejszych gazet niemieckich, na przykład „Sonntagpost” z Chicago. Drukowały wiadomości z poszczególnych wsi pomorskich. [38](https://archive.org/details/sim_abendpost-sonntagpost_1902-06-15_24)
+Jeśli przodkowie wyjechali do Ameryki, zajrzyj do tamtejszych gazet niemieckich, na przykład „Sonntagpost” z Chicago. Drukowały wiadomości z poszczególnych wsi pomorskich. [37](https://archive.org/details/sim_abendpost-sonntagpost_1902-06-15_24)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [64](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [63](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -494,7 +496,7 @@ Dotknij punktu na mapie, aby poznać jego związek z Gwdą Małą. Możesz prze
 
 ### Gwda Mała (Klein Küdde)
 
-Wieś na wschodnim brzegu rzeki, przy rozwidleniu dróg. Na jej ziemi stanął w 1878 roku dworzec Küdde. [48](https://maps.mapywig.org/) [18](https://www.digitale-sammlungen.de/de/view/bsb11363799?page=372) [20](https://www.digitale-sammlungen.de/de/view/bsb11865513?page=126)
+Wieś na wschodnim brzegu rzeki, przy rozwidleniu dróg. Na jej ziemi stanął w 1878 roku dworzec Küdde. [47](https://maps.mapywig.org/) [18](https://www.digitale-sammlungen.de/de/view/bsb11363799?page=372) [20](https://www.digitale-sammlungen.de/de/view/bsb11865513?page=126)
 
 ### Gwda Wielka (Groß Küdde)
 
@@ -506,15 +508,15 @@ Obniżono je w osiemnastym wieku. Młyn na rzece trzeba było rozebrać. [9](ht
 
 ### Dołgie (Dolgen)
 
-Z jeziora Dołgie płynie Dołga. Nad nią stanął nowy młyn, a w 2014 roku winnica. [9](https://www.digitale-sammlungen.de/de/view/bsb10000743?page=278) [45](https://winnicepomorzazachodniego.pl/winnica/winnica-gwda-mala/)
+Z jeziora Dołgie płynie Dołga. Nad nią stanął nowy młyn, a w 2014 roku winnica. [9](https://www.digitale-sammlungen.de/de/view/bsb10000743?page=278) [44](https://winnicepomorzazachodniego.pl/winnica/winnica-gwda-mala/)
 
 ### Dyminek (Demmin)
 
-Wieś przy tej samej linii kolejowej, w stronę Drzonowa. [48](https://maps.mapywig.org/)
+Wieś przy tej samej linii kolejowej, w stronę Drzonowa. [47](https://maps.mapywig.org/)
 
 ### Las państwowy (Staatsforst)
 
-W 1928 roku duży obszar leśny włączono do gminy Klein Küdde. [44](http://www.territorial.de/pommern/neustett/kuedde.htm)
+W 1928 roku duży obszar leśny włączono do gminy Klein Küdde. [43](http://www.territorial.de/pommern/neustett/kuedde.htm)
 
 **Kroniki okolicy** [Gwda Wielka](https://adamzorib.github.io/gwda-wielka/) · [Drzonowo](https://adamzorib.github.io/drzonowo/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Brzezie](https://adamzorib.github.io/brzezie/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/) · [Sokole](https://adamzorib.github.io/sokole/) · [Kijno](https://adamzorib.github.io/kijno/) · [Breńsk](https://adamzorib.github.io/brensk/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Sierpowo](https://adamzorib.github.io/sierpowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
@@ -524,31 +526,31 @@ Mapa pokazuje wieś w 1936 roku. Zaczynamy na moście, idziemy główną ulic�
 
 ### Most (Küddowbrücke)
 
-Łączy obie Gwdy. To przy nim ktoś przemianował rzekę na Nil. [48](https://maps.mapywig.org/) [50](https://commons.wikimedia.org/wiki/File:MOs810,_WG_2015_54_Okonecczyzna_(Nil_czy_Gwda).JPG)
+Łączy obie Gwdy. To przy nim ktoś przemianował rzekę na Nil. [47](https://maps.mapywig.org/) [49](https://commons.wikimedia.org/wiki/File:MOs810,_WG_2015_54_Okonecczyzna_(Nil_czy_Gwda).JPG)
 
 ### Cmentarz przy ulicy (Friedhof)
 
-Mały cmentarz między domami, zaraz za mostem. [48](https://maps.mapywig.org/)
+Mały cmentarz między domami, zaraz za mostem. [47](https://maps.mapywig.org/)
 
 ### Achterwiese (Achterwiese)
 
-Nazwa znaczy po dolnoniemiecku tyle, co łąka za wsią. [48](https://maps.mapywig.org/)
+Nazwa znaczy po dolnoniemiecku tyle, co łąka za wsią. [47](https://maps.mapywig.org/)
 
 ### Rozwidlenie (Straßengabel)
 
-W lewo do Białego Boru, w prawo do dworca i Czarnego. Drugą drogę otwarto jako szosę w 1866 roku. [48](https://maps.mapywig.org/) [14](https://www.digitale-sammlungen.de/de/view/bsb10001671?page=503)
+W lewo do Białego Boru, w prawo do dworca i Czarnego. Drugą drogę otwarto jako szosę w 1866 roku. [47](https://maps.mapywig.org/) [14](https://www.digitale-sammlungen.de/de/view/bsb10001671?page=503)
 
 ### Dworzec (Bahnhof Küdde)
 
-Wspólna stacja obu wsi od 1878 roku. [18](https://www.digitale-sammlungen.de/de/view/bsb11363799?page=372) [48](https://maps.mapywig.org/)
+Wspólna stacja obu wsi od 1878 roku. [18](https://www.digitale-sammlungen.de/de/view/bsb11363799?page=372) [47](https://maps.mapywig.org/)
 
 ### Ziemia księżnej (Fürstinland)
 
-Pola po drugiej stronie rzeki, przy torach. Nazwa przypomina, że należały kiedyś do książęcych dóbr. Do której księżnej, nie wiemy. [48](https://maps.mapywig.org/)
+Pola po drugiej stronie rzeki, przy torach. Nazwa przypomina, że należały kiedyś do książęcych dóbr. Do której księżnej, nie wiemy. [47](https://maps.mapywig.org/)
 
 ### Most kolejowy (Eisenbahnbrücke)
 
-Miał 29,3 metra, trzy razy więcej niż drogowy. [22](https://www.digitale-sammlungen.de/de/view/bsb11786348?page=273) [48](https://maps.mapywig.org/)
+Miał 29,3 metra, trzy razy więcej niż drogowy. [22](https://www.digitale-sammlungen.de/de/view/bsb11786348?page=273) [47](https://maps.mapywig.org/)
 
 ## Klein Küdde im Kreis Neustettin
 
@@ -556,9 +558,9 @@ Gwda Mała, bis 1945 Klein Küdde, liegt am Ostufer der Küddow, gegenüber von 
 
 1866 wurde die Chaussee von Neustettin Richtung Hammerstein eröffnet, am 1. Oktober 1878 die Bahn. Der Bahnhof Küdde stand auf der Gemarkung von Klein Küdde. [14](https://www.digitale-sammlungen.de/de/view/bsb10001671?page=503) [18](https://www.digitale-sammlungen.de/de/view/bsb11363799?page=372) [20](https://www.digitale-sammlungen.de/de/view/bsb11865513?page=126)
 
-Über Brände in Klein Küdde berichteten 1902 die Chicagoer „Sonntagpost“ und 1915 das „Scranton Wochenblatt“. [38](https://archive.org/details/sim_abendpost-sonntagpost_1902-06-15_24) [37](https://archive.org/details/sim_abendpost-sonntagpost_1902-11-16_46) [39](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1915-12-02_1)
+Über Brände in Klein Küdde berichteten 1902 die Chicagoer „Sonntagpost“ und 1915 das „Scranton Wochenblatt“. [37](https://archive.org/details/sim_abendpost-sonntagpost_1902-06-15_24) [36](https://archive.org/details/sim_abendpost-sonntagpost_1902-11-16_46) [38](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1915-12-02_1)
 
-Einwohner: 616 im Jahr 1885, 590 im Jahr 1895, 562 im Jahr 1925. [19](https://www.digitale-sammlungen.de/de/view/bsb11480936?page=123) [20](https://www.digitale-sammlungen.de/de/view/bsb11865513?page=126) [46](https://web.archive.org/web/20200122020508/http://gemeinde.klein-kuedde.kreis-neustettin.de/)
+Einwohner: 616 im Jahr 1885, 590 im Jahr 1895, 562 im Jahr 1925. [19](https://www.digitale-sammlungen.de/de/view/bsb11480936?page=123) [20](https://www.digitale-sammlungen.de/de/view/bsb11865513?page=126) [45](https://web.archive.org/web/20200122020508/http://gemeinde.klein-kuedde.kreis-neustettin.de/)
 
 Zur Familienforschung: Kirche und Standesamt in Groß Küdde, Kirchenbücher ab 1685 und 1695. [7](https://www.digitale-sammlungen.de/de/view/bsb11575572?page=246) [17](https://www.digitale-sammlungen.de/de/view/bsb11176761?page=68)
 
@@ -662,251 +664,251 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 32. [„Głos Koszaliński”, nr 15, 15 I 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71423) · PL  
    rubryka wspomnieniowa: pierwsze w powiecie kółka rolnicze, m.in. w Gwdzie Małej — Tekst rozpoznany maszynowo · XII 2026
 
-33. [„Głos Koszaliński”, nr 99, 8 IV 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71669) · PL  
-   rubryka wspomnieniowa: planowana fabryka płyt pilśniowych w Gwdzie Małej — Tekst rozpoznany maszynowo · XII 2026
-
-34. [„Głos Pomorza”, nr 133, VI 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3418) · PL  
+33. [„Głos Pomorza”, nr 133, VI 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3418) · PL  
    szkoła w Gwdzie Wielkiej o najtrudniejszych warunkach w gminie, ponad 170 uczniów, pomoc z Gwdy Małej — Tekst rozpoznany maszynowo · XII 2026
 
-35. [Zechlin, Der Neustettiner Kreis, Baltische Studien, 1886](https://www.digitale-sammlungen.de/de/view/bsb11575566?page=25) · DE  
+34. [Zechlin, Der Neustettiner Kreis, Baltische Studien, 1886](https://www.digitale-sammlungen.de/de/view/bsb11575566?page=25) · DE  
    s. 19: opis obu wsi, zła sława „ut de Tschüdd”, anegdota o prokuratorze, wapienniki, sielawy w jeziorze Dolgen — Tekst rozpoznany maszynowo · XII 2026
 
-36. [Amts-Blatt der Königlichen Preußischen Regierung zu Köslin, 1876](https://www.digitale-sammlungen.de/de/view/bsb11326840?page=203) · DE  
+35. [Amts-Blatt der Königlichen Preußischen Regierung zu Köslin, 1876](https://www.digitale-sammlungen.de/de/view/bsb11326840?page=203) · DE  
    s. 203 skanu: gospodarz Lemke i ławnik Bleck z Klein Küdde w wykazie urzędowym — Tekst rozpoznany maszynowo · XII 2026
 
-37. [Sonntagpost (Chicago), 16 XI 1902](https://archive.org/details/sim_abendpost-sonntagpost_1902-11-16_46) · DE  
+36. [Sonntagpost (Chicago), 16 XI 1902](https://archive.org/details/sim_abendpost-sonntagpost_1902-11-16_46) · DE  
    Julius Wrase z Klein Küdde skazany na trzy lata ciężkiego więzienia — Tekst rozpoznany maszynowo · XII 2026
 
-38. [Sonntagpost (Chicago), 15 VI 1902](https://archive.org/details/sim_abendpost-sonntagpost_1902-06-15_24) · DE  
+37. [Sonntagpost (Chicago), 15 VI 1902](https://archive.org/details/sim_abendpost-sonntagpost_1902-06-15_24) · DE  
    pożar u półchłopa Theodora Gohlkego w Klein Küdde — Tekst rozpoznany maszynowo · XII 2026
 
-39. [Scranton Wochenblatt, 2 XII 1915](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1915-12-02_1) · DE  
+38. [Scranton Wochenblatt, 2 XII 1915](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1915-12-02_1) · DE  
    pożar domu Bahra w Klein Küdde, zatrzymano obcego mężczyznę — Tekst rozpoznany maszynowo · XII 2026
 
-40. [Karte des Deutschen Reiches 1:100 000, ark. 159 Neustettin](https://commons.wikimedia.org/wiki/File:(Composite_of)_Sheet_159._Neustettin._Karte_des_Deutschen_Reiches._(IA_dr_composite-of-sheet-159-neustettin-karte-des-deutschen-reiches-5820159c).jpg) · MAPA  
+39. [Karte des Deutschen Reiches 1:100 000, ark. 159 Neustettin](https://commons.wikimedia.org/wiki/File:(Composite_of)_Sheet_159._Neustettin._Karte_des_Deutschen_Reiches._(IA_dr_composite-of-sheet-159-neustettin-karte-des-deutschen-reiches-5820159c).jpg) · MAPA  
    obie wsie, przekop Gwdy, młyn na Dolgenfließ, dworzec, Eichfelde i Lindenhöhe (stan po 1888) — Odczyt ze skanu · XII 2026
 
-41. [Szczeciński Dziennik Wojewódzki, nr 9, 31 VII 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0009_NDIGCZAS038538_106406090) · PL  
+40. [Szczeciński Dziennik Wojewódzki, nr 9, 31 VII 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0009_NDIGCZAS038538_106406090) · PL  
    urzędowa odmiana nazw: Gwda Mała, przymiotnik „małogwdziański” — Tekst rozpoznany maszynowo · XII 2026
 
-42. [Der Gesellige, nr 295, 16 XII 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_295_246055) · DE  
+41. [Der Gesellige, nr 295, 16 XII 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_295_246055) · DE  
    żona karczmarza Fuhlbrüggego w Klein Küdde złamała obie nogi — Tekst rozpoznany maszynowo · XII 2026
 
-43. [Groß und Klein Küdde, strona dawnych mieszkańców (red. K. Wendlandt; teksty m.in. K. Kruszewskiego)](https://neustettin.aicoo.de/kuedde/) · DE  
+42. [Groß und Klein Küdde, strona dawnych mieszkańców (red. K. Wendlandt; teksty m.in. K. Kruszewskiego)](https://neustettin.aicoo.de/kuedde/) · DE  
    kronika wsi, szkoła, kościół, turnerzy, ucieczka 1945, wysiedlenia 1946–1947, dzieje po 1945, zjazdy w Scharbeutz — Opracowanie wtórne · odczyt XII 2026
 
-44. [R. Jehke, Amtsbezirk Küdde (territorial.de), stan 2011](http://www.territorial.de/pommern/neustett/kuedde.htm) · DE  
+43. [R. Jehke, Amtsbezirk Küdde (territorial.de), stan 2011](http://www.territorial.de/pommern/neustett/kuedde.htm) · DE  
    skład okręgu, naczelnicy, włączenie Küdde, Forst do Klein Küdde w 1928 r. — Opracowanie wtórne · odczyt XII 2026
 
-45. [Winnica Gwda Mała, Stowarzyszenie Winnice Pomorza Zachodniego](https://winnicepomorzazachodniego.pl/winnica/winnica-gwda-mala/) · PL  
+44. [Winnica Gwda Mała, Stowarzyszenie Winnice Pomorza Zachodniego](https://winnicepomorzazachodniego.pl/winnica/winnica-gwda-mala/) · PL  
    założona w 2014 r., 0,35 ha — Sprawdzono ze źródłem · XII 2026
 
-46. [Die Gemeinde Klein Küdde im ehemaligen Kreis Neustettin (Informationssystem Pommern)](https://web.archive.org/web/20200122020508/http://gemeinde.klein-kuedde.kreis-neustettin.de/) · DE  
+45. [Die Gemeinde Klein Küdde im ehemaligen Kreis Neustettin (Informationssystem Pommern)](https://web.archive.org/web/20200122020508/http://gemeinde.klein-kuedde.kreis-neustettin.de/) · DE  
    dane spisu z 1925 r., 25,2 km², Forsthaus Küdde i Waldarbeitergehöft Küdde — Opracowanie wtórne · odczyt XII 2026
 
-47. [B. Schulze, Die Kantone Pommerns 1733–1786, Baltische Studien N.F. 38, 1936](https://archive.org/details/rcin.org.pl.WA308_1387_P369-Bd38_BALTISCHE-STUDIEN_I_14169) · DE  
+46. [B. Schulze, Die Kantone Pommerns 1733–1786, Baltische Studien N.F. 38, 1936](https://archive.org/details/rcin.org.pl.WA308_1387_P369-Bd38_BALTISCHE-STUDIEN_I_14169) · DE  
    s. 286: Gr. Küdde 56 dymów, Kl. Küdde z młynem 29, okręg D 1,4 (stan 1734) — Odczyt ze skanu · XII 2026
 
-48. [Mapa 1:25 000, arkusz 2266 Neustettin, 1936](https://maps.mapywig.org/) · MAPA  
+47. [Mapa 1:25 000, arkusz 2266 Neustettin, 1936](https://maps.mapywig.org/) · MAPA  
    Obie wsie, przekop Gwdy, jezioro Wielimie, kościół, cmentarze, dworzec. — Odczyt ze skanu · XII 2026
 
-49. [Wikimedia Commons: Rzeka Gwda w Gwdzie Małej](https://commons.wikimedia.org/wiki/File:MOs810,_WG_2015_54_Okonecczyzna_(Gwda_River_in_Gwda_Mala)_(98).JPG) · PL  
+48. [Wikimedia Commons: Rzeka Gwda w Gwdzie Małej](https://commons.wikimedia.org/wiki/File:MOs810,_WG_2015_54_Okonecczyzna_(Gwda_River_in_Gwda_Mala)_(98).JPG) · PL  
    Zdjęcie MOs810, CC BY-SA 4.0. Rzeka z łódkami i pomostem. — Sprawdzono ze źródłem · XII 2026
 
-50. [Wikimedia Commons: Nil czy Gwda](https://commons.wikimedia.org/wiki/File:MOs810,_WG_2015_54_Okonecczyzna_(Nil_czy_Gwda).JPG) · PL  
+49. [Wikimedia Commons: Nil czy Gwda](https://commons.wikimedia.org/wiki/File:MOs810,_WG_2015_54_Okonecczyzna_(Nil_czy_Gwda).JPG) · PL  
    Zdjęcie MOs810, CC BY-SA 4.0. Most i tablica z nazwą rzeki, na której ktoś napisał NIL. — Sprawdzono ze źródłem · XII 2026
 
-51. [Wikimedia Commons: Centralna część Gwdy Małej](https://commons.wikimedia.org/wiki/File:MOs810,_WG_2015_54_Okonecczyzna_(Gwda_Mala,_center).JPG) · PL  
+50. [Wikimedia Commons: Centralna część Gwdy Małej](https://commons.wikimedia.org/wiki/File:MOs810,_WG_2015_54_Okonecczyzna_(Gwda_Mala,_center).JPG) · PL  
    Zdjęcie MOs810, CC BY-SA 4.0. — Sprawdzono ze źródłem · XII 2026
 
-52. [Wikimedia Commons: Traktor w Gwdzie Małej](https://commons.wikimedia.org/wiki/File:MOs810,_WG_2015_54_Okonecczyzna_(Gwda_Mala_tractor).JPG) · PL  
+51. [Wikimedia Commons: Traktor w Gwdzie Małej](https://commons.wikimedia.org/wiki/File:MOs810,_WG_2015_54_Okonecczyzna_(Gwda_Mala_tractor).JPG) · PL  
    Zdjęcie MOs810, CC BY-SA 4.0. — Sprawdzono ze źródłem · XII 2026
 
-53. [Wikimedia Commons: Gwda Mała, rzeka Dołga](https://commons.wikimedia.org/wiki/File:Gwda_Ma%C5%82a,_rzeka_Do%C5%82ga_-_panoramio.jpg) · PL  
+52. [Wikimedia Commons: Gwda Mała, rzeka Dołga](https://commons.wikimedia.org/wiki/File:Gwda_Ma%C5%82a,_rzeka_Do%C5%82ga_-_panoramio.jpg) · PL  
    Zdjęcie seba020, CC BY-SA 3.0. — Sprawdzono ze źródłem · XII 2026
 
-54. [„Głos Koszaliński”, 1967](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66702) · PL  
+53. [„Głos Koszaliński”, 1967](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66702) · PL  
    Pierwszy etap konkursu uprawy łąk. Zespół z Gwdy Małej wśród najlepszych w powiecie szczecineckim. — Tekst rozpoznany maszynowo · XII 2026
 
-55. [Gwda Mała, Wikipedia (wersja polska)](https://pl.wikipedia.org/wiki/Gwda_Mała) · PL  
+54. [Gwda Mała, Wikipedia (wersja polska)](https://pl.wikipedia.org/wiki/Gwda_Mała) · PL  
    226 mieszkańców w 2021 roku, za spisem powszechnym. — Sprawdzono ze źródłem · XII 2026
 
-56. [Die Gemeinden und Gutsbezirke der Provinz Pommern, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182548?page=108) · DE  
+55. [Die Gemeinden und Gutsbezirke der Provinz Pommern, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182548?page=108) · DE  
    S. 98–99, nr 61 „Küdde (Klein)”: 567 osób, 60 domów, 393 urodzone na miejscu; w 1867 roku 589 osób. — Odczyt ze skanu · XII 2026
 
-57. [K. von Prittwitz, Beiträge zur Geschichte des Jahres 1813, t. 1, Poczdam 1843](https://www.digitale-sammlungen.de/de/view/bsb10013897?page=75) · DE  
+56. [K. von Prittwitz, Beiträge zur Geschichte des Jahres 1813, t. 1, Poczdam 1843](https://www.digitale-sammlungen.de/de/view/bsb10013897?page=75) · DE  
    S. 59–60: generał Haxo i major v. Borck w Groß i Klein Küdde, 19 i 20 I 1813, tyfus w obu wsiach. S. 146: 17 II 1813 obu wsi nie można zająć na kwatery z powodu choroby. — Odczyt ze skanu · XII 2026
 
-58. [„Głos Słupski”, nr 153, 26 VI 1968](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68869) · PL  
+57. [„Głos Słupski”, nr 153, 26 VI 1968](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68869) · PL  
    Reportaż o maturzystach z Liceum Ogólnokształcącego w Szczecinku, wśród nich Eugeniusz z Gwdy Małej. — Tekst rozpoznany maszynowo · XII 2026
 
-59. [„Głos Słupski”, nr 353, XII 1971](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71470) · PL  
+58. [„Głos Słupski”, nr 353, XII 1971](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71470) · PL  
    Zmiana rozkładu porannego pociągu Szczecinek – Słupsk od 20 XII 1971. — Tekst rozpoznany maszynowo · XII 2026
 
-60. [„Głos Koszaliński”, nr 252, 9 IX 1971](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71202) · PL  
+59. [„Głos Koszaliński”, nr 252, 9 IX 1971](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71202) · PL  
    Ogłoszenie o wymianie torów między Gwdą Małą a Słosinkiem. — Tekst rozpoznany maszynowo · XII 2026
 
-61. [„Głos Koszaliński”, nr 224, 12 VIII 1973](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73053) · PL  
+60. [„Głos Koszaliński”, nr 224, 12 VIII 1973](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73053) · PL  
    Meldunek o żniwach: baza maszynowa z Gwdy Wielkiej pomaga rolnikom w Gwdzie Małej. — Tekst rozpoznany maszynowo · XII 2026
 
-62. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/neustettin.html) · DE  
+61. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/neustettin.html) · DE  
    Mieszkańcy gminy Klein Küdde: 1933: 549, 1939: 590. — Sprawdzono ze źródłem · XII 2026
 
-63. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Gwda_Mala) · PL  
+62. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Gwda_Mala) · PL  
    Mieszkańcy w spisach powszechnych: 205 w 2002 roku i 225 w 2021 roku. W 2002 roku 73 gospodarstwa domowe, w tym 31 dwuosobowych. — Sprawdzono ze źródłem · XII 2026
 
-64. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+63. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
-65. [Oeffentlicher Anzeiger do Amtsblatt der Königlichen Regierung zu Cöslin, 1851, s. 569–570](https://www.digitale-sammlungen.de/de/view/bsb10795760?page=925) · DE  
+64. [Oeffentlicher Anzeiger do Amtsblatt der Königlichen Regierung zu Cöslin, 1851, s. 569–570](https://www.digitale-sammlungen.de/de/view/bsb10795760?page=925) · DE  
    List gończy nr 1842 sądu w Człuchowie z 27 VIII 1851: Carl Marode z Klein Küdde, oskarżony o kradzież, uciekł w czasie transportu w Landeck (Lędyczek). — Odczyt ze skanu · XII 2026
 
-66. [Oeffentlicher Anzeiger do nr 50 Amtsblatt der Königl. Regierung zu Cöslin, 15 XII 1852, s. 891](https://www.digitale-sammlungen.de/de/view/bsb10795761?page=1393) · DE  
+65. [Oeffentlicher Anzeiger do nr 50 Amtsblatt der Königl. Regierung zu Cöslin, 15 XII 1852, s. 891](https://www.digitale-sammlungen.de/de/view/bsb10795761?page=1393) · DE  
    List gończy nr 2821 sądu w Neustettin z 30 XI 1852: parobek Carl Marode z Klein Küdde uciekł z aresztu; rysopis, ubranie, łańcuch na ręce i nodze. — Odczyt ze skanu · XII 2026
 
-67. [Oeffentlicher Anzeiger do Amtsblatt der Königl. Regierung zu Cöslin, 1853, s. 238](https://www.digitale-sammlungen.de/de/view/bsb10795762?page=794) · DE  
+66. [Oeffentlicher Anzeiger do Amtsblatt der Königl. Regierung zu Cöslin, 1853, s. 238](https://www.digitale-sammlungen.de/de/view/bsb10795762?page=794) · DE  
    Wykaz wyroków, sąd przysięgłych w Neustettin 8 IV 1853: Carl Marode 10 lat, August Marode 5 lat ciężkiego więzienia; obaj podawali fałszywe nazwisko. — Odczyt ze skanu · XII 2026
 
-68. [Preußisches Zentral-Polizei-Blatt, 1857, s. 16](https://www.digitale-sammlungen.de/de/view/bsb10687610?page=88) · DE  
+67. [Preußisches Zentral-Polizei-Blatt, 1857, s. 16](https://www.digitale-sammlungen.de/de/view/bsb10687610?page=88) · DE  
    Nr 51, policja w Colberg, 9 I 1857: czeladnik stolarski Johann Brüchert z Klein-Küdde, ukarany, odesłany 5 XII 1856 do domu, nie dotarł. — Odczyt ze skanu · XII 2026
 
-69. [Beilage zum Königlich Preußischen Staats-Anzeiger nr 88, 14 IV 1868, s. 1545](https://www.digitale-sammlungen.de/de/view/bsb10486504?page=173) · DE  
+68. [Beilage zum Königlich Preußischen Staats-Anzeiger nr 88, 14 IV 1868, s. 1545](https://www.digitale-sammlungen.de/de/view/bsb10486504?page=173) · DE  
    List gończy prokuratora z Sorau (Żary) z 7 IV 1868: stolarz Johann Brüchert, ur. 25 III 1832 w Kl. Küdde; srebrny zegarek z łańcuszkiem z włosów. — Odczyt ze skanu · XII 2026
 
-70. [Amtsblatt der Regierung zu Frankfurt a. d. Oder, 1868, Oeffentlicher Anzeiger, s. 353, nr 2491](https://www.digitale-sammlungen.de/de/view/bsb10000679?page=965) · DE  
+69. [Amtsblatt der Regierung zu Frankfurt a. d. Oder, 1868, Oeffentlicher Anzeiger, s. 353, nr 2491](https://www.digitale-sammlungen.de/de/view/bsb10000679?page=965) · DE  
    18 IV 1868: list gończy za Johannem Brüchertem odwołany, bo zatrzymano go w Wittenberdze. — Odczyt ze skanu · XII 2026
 
-71. [Geschichte des Colbergschen Grenadier-Regiments Graf Gneisenau, 1889, lista strat 1870/71, s. 219, 226 i 232](https://www.digitale-sammlungen.de/de/view/bsb11532936?page=248) · DE  
+70. [Geschichte des Colbergschen Grenadier-Regiments Graf Gneisenau, 1889, lista strat 1870/71, s. 219, 226 i 232](https://www.digitale-sammlungen.de/de/view/bsb11532936?page=248) · DE  
    Ranni z Klein-Küdde: Ludwig Naffin (Gravelotte, 18 VIII 1870), Hermann Klug (Villiers, 2 XII 1870), Ferdinand Brüchert, 1. kompania (Pontarlier–La Cluse, 1 II 1871). S. 219, 226 i 232. — Odczyt ze skanu · XII 2026
 
-72. [Programm des Königlichen Fürstlich-Hedwigschen Gymnasiums zu Neustettin, 1875, s. 28](https://www.digitale-sammlungen.de/de/view/bsb11305308?page=28) · DE  
+71. [Programm des Königlichen Fürstlich-Hedwigschen Gymnasiums zu Neustettin, 1875, s. 28](https://www.digitale-sammlungen.de/de/view/bsb11305308?page=28) · DE  
    Klasa przygotowawcza A: Curt Kundenreich, ur. 5 XII 1865, ojciec rentier w Neustettin. — Odczyt ze skanu · XII 2026
 
-73. [Amtliches Verzeichniss des Personals und der Studirenden der Königlichen Universität zu Greifswald, 1885, s. 31](https://www.digitale-sammlungen.de/de/view/bsb11617771?page=31) · DE  
+72. [Amtliches Verzeichniss des Personals und der Studirenden der Königlichen Universität zu Greifswald, 1885, s. 31](https://www.digitale-sammlungen.de/de/view/bsb11617771?page=31) · DE  
    Curt Kundenreich, miejsce urodzenia Kl. Küdde, teologia, zapisany jesienią 1884, Wilhelmstraße 9. — Odczyt ze skanu · XII 2026
 
-74. [Stettiner Zeitung nr 77, 15 II 1893, wydanie poranne, s. 4](https://archive.org/details/jbc.bj.uj.edu.pl.0077_NDIGCZAS042923_110230259/page/n3) · DE  
+73. [Stettiner Zeitung nr 77, 15 II 1893, wydanie poranne, s. 4](https://archive.org/details/jbc.bj.uj.edu.pl.0077_NDIGCZAS042923_110230259/page/n3) · DE  
    Ogłoszenie: 22-letnia dziewczyna ze wsi szuka posady szwaczki bielizny; pytać u pani A. Röhnke (nazwisko słabo odbite), Klein-Küdde bei Neustettin. — Odczyt ze skanu · XII 2026
 
-75. [Königlich Preussische Ordensliste, uzupełnienie, 1899, s. 240](https://www.digitale-sammlungen.de/de/view/bsb12022882?page=246) · DE  
+74. [Königlich Preussische Ordensliste, uzupełnienie, 1899, s. 240](https://www.digitale-sammlungen.de/de/view/bsb12022882?page=246) · DE  
    I 1899: odznaczony Röhnke, naczelnik gminy w Klein Küdde. — Odczyt ze skanu · XII 2026
 
-76. [„Sonntagpost”, Chicago, 14 IV 1901, s. 14, dział „Europäische Rundschau”](https://archive.org/details/sim_abendpost-sonntagpost_1901-04-14_15/page/n13) · DE  
+75. [„Sonntagpost”, Chicago, 14 IV 1901, s. 14, dział „Europäische Rundschau”](https://archive.org/details/sim_abendpost-sonntagpost_1901-04-14_15/page/n13) · DE  
    Pomorze, Neustettin: żona rybaka Alberta Wenzla zabłądziła w śnieżycy na drodze do Klein-Küdde i zamarzła na skraju lasu. — Odczyt ze skanu · XII 2026
 
-77. [Prelude to Berlin: The Red Army’s Offensive Operations in Poland and Eastern Germany, 1945 (studium radzieckiego Sztabu Generalnego, przekład angielski)](https://archive.org/details/prelude-to-berlin) · EN  
+76. [Prelude to Berlin: The Red Army’s Offensive Operations in Poland and Eastern Germany, 1945 (studium radzieckiego Sztabu Generalnego, przekład angielski)](https://archive.org/details/prelude-to-berlin) · EN  
    Rozkaz z 26 II 1945: 3. Gwardyjski Korpus Kawalerii ma do rana 27 II zająć linię Klein Kudde–Neustettin. — Tekst rozpoznany maszynowo · XII 2026
 
-78. [Niemiecka lista zaginionych, Volkssturm powiatu Neustettin, s. VB 613–615](https://archive.org/details/vs-pom_20260905) · DE  
+77. [Niemiecka lista zaginionych, Volkssturm powiatu Neustettin, s. VB 613–615](https://archive.org/details/vs-pom_20260905) · DE  
    Pahl Heinrich, Landwirt, ur. 5 IV 1902, Klein Küdde, Volkssturm, ostatnia wiadomość: Klein Küdde, IV 1945. — Tekst rozpoznany maszynowo · XII 2026
 
-79. [„Głos Słupski” nr 277, 18–19 XI 1965](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66043) · PL  
+78. [„Głos Słupski” nr 277, 18–19 XI 1965](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66043) · PL  
    Sylwetki związkowców nauczycielskich: Aurelia Ossowska, mieszka w Gwdzie Małej, kieruje oddziałem powiatowym ZNP w Szczecinku. — Tekst rozpoznany maszynowo · XII 2026
 
-80. [Gminny program opieki nad zabytkami gminy Szczecinek na lata 2024–2027](https://bip.gminaszczecinek.pl/fileadmin/bip_files/ugszczecinek/z1u847n24.pdf) · PL  
+79. [Gminny program opieki nad zabytkami gminy Szczecinek na lata 2024–2027](https://bip.gminaszczecinek.pl/fileadmin/bip_files/ugszczecinek/z1u847n24.pdf) · PL  
    Wykaz zabytków gminy z datami powstania i adresami. — Sprawdzono ze źródłem · XII 2026
 
-81. [Gminna ewidencja zabytków gminy Szczecinek, karty adresowe](https://bip.gminaszczecinek.pl/fileadmin/bip_files/ugszczecinek/GEZ-BIP-2020_02.pdf) · PL  
+80. [Gminna ewidencja zabytków gminy Szczecinek, karty adresowe](https://bip.gminaszczecinek.pl/fileadmin/bip_files/ugszczecinek/GEZ-BIP-2020_02.pdf) · PL  
    Po jednej karcie na zabytek: zdjęcie, położenie, data powstania. Większość kart z 2014 roku. — Sprawdzono ze źródłem · XII 2026
 
-82. [Thorner Zeitung, 27 XI 1906](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592494/page/n1) · DE  
+81. [Thorner Zeitung, 27 XI 1906](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592494/page/n1) · DE  
    Wiadomość z Człuchowa z 25 listopada: na stacji Schönau (Drzonowo) pociąg towarowy wjechał w pociąg z robotnikami. Pociąg osobowy do Szczecinka stał pół godziny na stacji Küdde. — Odczyt ze skanu · XII 2026
 
-83. [„Der Gesellige”, Grudziądz, nr 126, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_126_264496/page/n2) · DE  
+82. [„Der Gesellige”, Grudziądz, nr 126, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_126_264496/page/n2) · DE  
    Wiadomość z Człuchowa z 30 maja: koń skradziony w Gwdzie Małej — Odczyt ze skanu · XII 2026
 
-84. [Dziennik urzędowy rejencji w Koszalinie, dodatek „Oeffentlicher Anzeiger”, 1855](https://www.digitale-sammlungen.de/de/view/bsb10795764?page=766) · DE  
+83. [Dziennik urzędowy rejencji w Koszalinie, dodatek „Oeffentlicher Anzeiger”, 1855](https://www.digitale-sammlungen.de/de/view/bsb10795764?page=766) · DE  
    Ogłoszenie nr 1332, Szczecinek, 10 lipca 1855: August Koglin chce postawić piec do wypalania wapna — Odczyt ze skanu · XII 2026
 
-85. [Pruska Izba Deputowanych, druk nr 11, sesja 1873–1874, Berlin](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=52) · DE  
+84. [Pruska Izba Deputowanych, druk nr 11, sesja 1873–1874, Berlin](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=52) · DE  
    S. 42, nr 140: „R. Kundenreich, Besitzer, Kl. Küdde, 200” na liście zapisów na akcje kolei Wangerin–Conitz. Lista poświadczona 14 kwietnia 1870 — Odczyt ze skanu · XII 2026
 
-86. [Dziennik urzędowy rejencji w Koszalinie, 1881](https://www.digitale-sammlungen.de/de/view/bsb11481047?page=120) · DE  
+85. [Dziennik urzędowy rejencji w Koszalinie, 1881](https://www.digitale-sammlungen.de/de/view/bsb11481047?page=120) · DE  
    „Offene Stellen”: posada nauczyciela w Klein Küdde wolna od 1 maja — Odczyt ze skanu · XII 2026
 
-87. [Königlich Preußische Ordensliste 1895, część 2, Berlin](https://www.digitale-sammlungen.de/de/view/bsb11500171?page=431) · DE  
+86. [Königlich Preußische Ordensliste 1895, część 2, Berlin](https://www.digitale-sammlungen.de/de/view/bsb11500171?page=431) · DE  
    S. 421, rok 1881, 11 listopada: Nicolaus, emerytowany nauczyciel i kościelny w Klein Küdde — Odczyt ze skanu · XII 2026
 
-88. [„Kinder-Gartenlaube”, Norymberga, 1886](https://www.digitale-sammlungen.de/de/view/bsb11680958?page=122) · DE  
+87. [„Kinder-Gartenlaube”, Norymberga, 1886](https://www.digitale-sammlungen.de/de/view/bsb11680958?page=122) · DE  
    Lista miejscowości, z których przyszły dobre rozwiązania zagadki; wśród nich „Kl. Küdde” — Odczyt ze skanu · XII 2026
 
-89. [„Thorner Zeitung”, Toruń, nr 279, 29 XI 1906, drugi arkusz](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592499/page/n0) · DE  
+88. [„Thorner Zeitung”, Toruń, nr 279, 29 XI 1906, drugi arkusz](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592499/page/n0) · DE  
    Wiadomość ze Szczecinka z 26 listopada: wypadek na stacji Schönau, ginie Fritz Pantel z Klein Küdde — Odczyt ze skanu · XII 2026
 
-90. [Reichstag, druk nr 934, 1911](https://www.digitale-sammlungen.de/de/view/bsb00003346?page=134) · DE  
+89. [Reichstag, druk nr 934, 1911](https://www.digitale-sammlungen.de/de/view/bsb00003346?page=134) · DE  
    S. 4334, petycja nr 992: Moßner z Klein Küdde w sprawie zapomóg dla uczestników wojen — Odczyt ze skanu · XII 2026
 
-91. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+90. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks niemieckich list strat: 103 wpisy z miejscem Klein Küdde, Kreis Neustettin, 86 różnych nazwisk z imieniem, 23 ze słowem „tot”. Także z przekręconą nazwą, na przykład Kl. Kidde. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
-92. [„Głos”, nr 218, 5 VIII 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71957) · PL  
+91. [„Głos”, nr 218, 5 VIII 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71957) · PL  
    Ogłoszenie Zakładu Energetycznego w Słupsku: remont linii w sierpniu, przerwy w prądzie, zapłata za szkody na polach. Na liście wsi Gwda Mała. — Tekst rozpoznany maszynowo · XII 2026
 
-93. [„Głos”, nr 187, 6 VII 1973](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72792) · PL  
+92. [„Głos”, nr 187, 6 VII 1973](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72792) · PL  
    Ogłoszenie Zakładu Energetycznego w Słupsku: nie wypasać bydła przy malowanych słupach, bo środki są toksyczne. Na liście wsi Gwda Mała. — Tekst rozpoznany maszynowo · XII 2026
 
-94. [Urząd Transportu Kolejowego, Dobowa wymiana pasażerska na stacjach kolejowych w Polsce w 2017 r.](https://utk.gov.pl/pl/aktualnosci/14537,Najwieksze-i-najmniejsze-stacje-w-Polsce.html) · PL  
+93. [Urząd Transportu Kolejowego, Dobowa wymiana pasażerska na stacjach kolejowych w Polsce w 2017 r.](https://utk.gov.pl/pl/aktualnosci/14537,Najwieksze-i-najmniejsze-stacje-w-Polsce.html) · PL  
    Arkusz dołączony do strony: Gwda Mała, od 0 do 9 osób na dobę. — Sprawdzono ze źródłem · XII 2026
 
-95. [Gwda Mała (przystanek kolejowy), Wikipedia (wersja polska)](https://pl.wikipedia.org/wiki/Gwda_Ma%C5%82a_(przystanek_kolejowy)) · PL  
+94. [Gwda Mała (przystanek kolejowy), Wikipedia (wersja polska)](https://pl.wikipedia.org/wiki/Gwda_Ma%C5%82a_(przystanek_kolejowy)) · PL  
    Przystanek, dawniej stacja. Połączenia do Szczecinka, Miastka i Słupska. — Sprawdzono ze źródłem · XII 2026
 
-96. [Sanepid w Szczecinku, Ocena obszarowa jakości wody do spożycia za 2024 rok](https://www.gov.pl/attachment/df1a68f7-6d27-47c6-986c-741670fbd1dd) · PL  
+95. [Sanepid w Szczecinku, Ocena obszarowa jakości wody do spożycia za 2024 rok](https://www.gov.pl/attachment/df1a68f7-6d27-47c6-986c-741670fbd1dd) · PL  
    Osiem wsi gminy, wśród nich Gwda Mała, ma wodę z miejskiego wodociągu Bugno w Szczecinku. — Sprawdzono ze źródłem · XII 2026
 
-97. [Deutsche Tageszeitung, 9 X 1894](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z3EBCL72VDUNF64UGNITOCLQH525ZZ6C?issuepage=4) · DE  
+96. [Deutsche Tageszeitung, 9 X 1894](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z3EBCL72VDUNF64UGNITOCLQH525ZZ6C?issuepage=4) · DE  
    S. 4: ogłoszenie Moßnera o sprzedaży gospodarstwa — Odczyt ze skanu · XII 2026
 
-98. [Deutsche Tageszeitung, 15 VI 1896](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QKXZKTDIIO6IZR7BEZQXQKPUF2A5ROXG?issuepage=4) · DE  
+97. [Deutsche Tageszeitung, 15 VI 1896](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QKXZKTDIIO6IZR7BEZQXQKPUF2A5ROXG?issuepage=4) · DE  
    S. 4: prośba o pomoc po gradobiciu w obu Gwdach — Odczyt ze skanu · XII 2026
 
-99. [Dresdner Journal, 14 X 1908](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7AMGGXBP4DSZJYYAZ66KBYXNLKUVFWYE?issuepage=6) · DE  
+98. [Dresdner Journal, 14 X 1908](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7AMGGXBP4DSZJYYAZ66KBYXNLKUVFWYE?issuepage=6) · DE  
    S. 6: wypadek na jeziorze Dołgie, wiadomość z Chojnic — Odczyt ze skanu · XII 2026
 
-100. [Deutsche Tageszeitung, 16 X 1908](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J6VRASWHEZOFL6QZ6KKNCSBABYFYLUOW?issuepage=9) · DE  
+99. [Deutsche Tageszeitung, 16 X 1908](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J6VRASWHEZOFL6QZ6KKNCSBABYFYLUOW?issuepage=9) · DE  
    S. 9: inna wersja: nocne polowanie bez prawa — Odczyt ze skanu · XII 2026
 
-101. [Deutsche Tageszeitung, 1 XI 1908](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A2AYDWAGBTH7WHR4G6426VBC3ZDTI3BT?issuepage=15) · DE  
+100. [Deutsche Tageszeitung, 1 XI 1908](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A2AYDWAGBTH7WHR4G6426VBC3ZDTI3BT?issuepage=15) · DE  
    S. 15: odnalezienie ciał — Odczyt ze skanu · XII 2026
 
-102. [Deutsche Tageszeitung, 18 VIII 1913](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YZISTV5BH5AEMIGQ2RNIILVJHMQT5R6D?issuepage=7) · DE  
+101. [Deutsche Tageszeitung, 18 VIII 1913](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YZISTV5BH5AEMIGQ2RNIILVJHMQT5R6D?issuepage=7) · DE  
    S. 7: Giesel ze Szczecina kupuje majątek Moßnera — Odczyt ze skanu · XII 2026
 
-103. [Berliner Tageblatt, 20 X 1915](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V6T3WV6NNLGOPBI2X2BAEBG75HTIU6EJ?issuepage=6) · DE  
+102. [Berliner Tageblatt, 20 X 1915](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V6T3WV6NNLGOPBI2X2BAEBG75HTIU6EJ?issuepage=6) · DE  
    S. 6: podpalenie i dwadzieścia spalonych budynków — Odczyt ze skanu · XII 2026
 
-104. [Der Tag, 22 X 1915](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BDGO7FR7YKPV62MSXD3USBKWBGLZFJTM?issuepage=4) · DE  
+103. [Der Tag, 22 X 1915](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BDGO7FR7YKPV62MSXD3USBKWBGLZFJTM?issuepage=4) · DE  
    S. 4: pożar u Bahra i u sąsiadów — Odczyt ze skanu · XII 2026
 
-105. [Deutsche Tageszeitung, 26 I 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7DGDSYGMZRQAWUVXPH6ZEWY6KPNJPLAL?issuepage=6) · DE  
+104. [Deutsche Tageszeitung, 26 I 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7DGDSYGMZRQAWUVXPH6ZEWY6KPNJPLAL?issuepage=6) · DE  
    S. 6: nocny napad na gospodarza — Odczyt ze skanu · XII 2026
 
-106. [Vorwärts, 9 VII 1932](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z32RMKJLXBJSBMFU3L4UHRAQQWU6ANMO?issuepage=6) · DE  
+105. [Vorwärts, 9 VII 1932](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z32RMKJLXBJSBMFU3L4UHRAQQWU6ANMO?issuepage=6) · DE  
    S. 6: „Zlecenie dla nas”: redakcja szuka dwóch wioślarzy — Odczyt ze skanu · XII 2026
 
-107. [Deutsche Tageszeitung, 3 X 1895](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DNYKEI4F2GRH6REORMSQD3YLHKQTIBHO?issuepage=4) · DE  
+106. [Deutsche Tageszeitung, 3 X 1895](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DNYKEI4F2GRH6REORMSQD3YLHKQTIBHO?issuepage=4) · DE  
    S. 4: ogłoszenie podpisane Mossner. — Odczyt ze skanu · XII 2026
 
-108. [Deutsche Tageszeitung, 20 X 1897](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OVLS63KGMZT2RYMCBXZUJFDG2IG6K47W?issuepage=4) · DE  
+107. [Deutsche Tageszeitung, 20 X 1897](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OVLS63KGMZT2RYMCBXZUJFDG2IG6K47W?issuepage=4) · DE  
    S. 4: ogłoszenie podpisane Mossner. — Odczyt ze skanu · XII 2026
 
-109. [Deutsche Tageszeitung, 5 VI 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JLX7SATREY7SRAXZ4EQ5QZQ46GNH2O3U?issuepage=12) · DE  
+108. [Deutsche Tageszeitung, 5 VI 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JLX7SATREY7SRAXZ4EQ5QZQ46GNH2O3U?issuepage=12) · DE  
    S. 12: ogłoszenie podpisane Mosher. — Odczyt ze skanu · XII 2026
 
-110. [Głos Koszaliński / Głos Słupski, nr 22 z 22 I 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71433) · PL  
+109. [Głos Koszaliński / Głos Słupski, nr 22 z 22 I 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71433) · PL  
    S. 8, rubryka wspomnień, wiadomość z 22 I 1957: rozważana fabryka płyt pilśniowych w Gwdzie Wielkiej, budowa od 1959 roku, ponad 350 osób, 85 mln zł. — Tekst rozpoznany maszynowo · XII 2026
 
-111. [Kuratorium Oświaty w Szczecinie, raport z ewaluacji: Publiczne Gimnazjum w Gwdzie Wielkiej, IX 2014](https://bip.kuratorium.szczecin.pl/attachments/download/1432) · PL  
+110. [Kuratorium Oświaty w Szczecinie, raport z ewaluacji: Publiczne Gimnazjum w Gwdzie Wielkiej, IX 2014](https://bip.kuratorium.szczecin.pl/attachments/download/1432) · PL  
    S. 3: gimnazjum od 1999 roku; lista 25 miejscowości obwodu, wśród nich Gwda Mała. — Sprawdzono ze źródłem · XII 2026
 
-112. [Deutsche Tageszeitung, 27 II 1909, dodatek](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XKGNYFR742YKOLH3YJI7D3B6UJMUHAOA?issuepage=11) · DE  
+111. [Deutsche Tageszeitung, 27 II 1909, dodatek](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XKGNYFR742YKOLH3YJI7D3B6UJMUHAOA?issuepage=11) · DE  
    Zapowiedź zebrania Związku Rolników 4 marca w Gwdzie Wielkiej, także dla „Klein-Küdde”. Na początku stoi „im Bezirke Neustettin”. — Odczyt ze skanu · XII 2026
 
-113. [Deutscher Reichsanzeiger, 7 VI 1912](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TNRLDZC2XBTGDBQNO4SOWY73Y54TJAA7?issuepage=26) · DE  
+112. [Deutscher Reichsanzeiger, 7 VI 1912](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TNRLDZC2XBTGDBQNO4SOWY73Y54TJAA7?issuepage=26) · DE  
    S. 26: „Hauptlehrer Friedrich Sabinski in Klein Küdde” w zarządzie kasy w Gwdzie Wielkiej. Wpis sądu w Szczecinku z 30 V 1912. — Odczyt ze skanu · XII 2026
 
-114. [Deutscher Reichsanzeiger, 25 XI 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HZNZXI5AYJX3DIYKAFV4Y33FDPO6QJ4Z?issuepage=13) · DE  
+113. [Deutscher Reichsanzeiger, 25 XI 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HZNZXI5AYJX3DIYKAFV4Y33FDPO6QJ4Z?issuepage=13) · DE  
    S. 13: karczmarz Otto Brümmer z „Klein-Küdde, Kreis Neustettin” w rejestrze handlowym. — Odczyt ze skanu · XII 2026
+
+114. [„Głos Koszaliński”, nr 99, 8 IV 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71669) · PL  
+   S. 8, rubryka wspomnień, wiadomość z 8 IV 1957: zatwierdzony plan rozwoju przemysłu i fabryka płyt pilśniowych w Gwdzie Małej. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
