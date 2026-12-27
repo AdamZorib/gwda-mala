@@ -316,6 +316,8 @@ Dawni mieszkańcy zostawili po sobie dwa ewangelickie cmentarze z XIX wieku. Je
 
 W 2014 roku nad Dołgą założono winnicę. Ma 0,35 hektara. Rosną w niej odmiany Regent i Solaris. [44](https://winnicepomorzazachodniego.pl/winnica/winnica-gwda-mala/) Zanim powstała, właściciele prawie trzydzieści lat próbowali różnych odmian w ogródku. [44](https://winnicepomorzazachodniego.pl/winnica/winnica-gwda-mala/) Na mapie z 1936 roku wzgórze za Dołgą, na skraju Gwdy Wielkiej, nazywa się Winnica. [47](https://maps.mapywig.org/)
 
+We wrześniu 2021 roku gazeta internetowa opisała drugie winobranie w winnicy „Gwda Mała”. Podała inne liczby niż strona winiarzy, z której znamy rok 2014: 286 krzewów na 650 metrach kwadratowych. To ponad pięć razy mniej ziemi. Na winnicę zdecydowano się według gazety około 2016 roku. Skąd te różnice, nie wiemy. W 2020 roku zebrano 254 kilogramy winogron. Wyszło z nich 150 butelek wina. Krzewom szkodzą mróz, pleśń i osy, a także szpaki. Te ptaki potrafią w kilka dni zjeść cały zbiór, więc krzewy osłania się siatkami. [122](https://iszczecinek.pl/pl/630_lifestyle/25092_kolor-smak-i-aromat-winobranie-w-gwdzie-malej.html)
+
 ### Tablica z napisem NIL
 
 Zdjęcie z 2015 roku pokazuje niebieską tablicę przy moście. Na tablicy z nazwą rzeki ktoś zamalował Gwdę i napisał: NIL. [49](https://commons.wikimedia.org/wiki/File:MOs810,_WG_2015_54_Okonecczyzna_(Nil_czy_Gwda).JPG) Autora napisu nie znamy.
@@ -335,6 +337,16 @@ Zielony traktor na podwórku w Gwdzie Małej. Fot. MOs810, Wikimedia Commons, C
 ![Gwda w Gwdzie Małej](assets/rzeka.webp)
 
 Pomost i łódki poniżej wsi. Fot. MOs810, Wikimedia Commons, CC BY-SA 4.0. [48](https://commons.wikimedia.org/wiki/File:MOs810,_WG_2015_54_Okonecczyzna_(Gwda_River_in_Gwda_Mala)_(98).JPG)
+
+### „Jak norki!”
+
+W 2015 roku ktoś chciał założyć w Gwdzie Małej fermę norek, małych drapieżników hodowanych na futra. W sierpniu mieszkańcy protestowali. Bali się smrodu i hałasu, a także o dzikie zwierzęta w pobliskich lasach. [117](https://iszczecinek.pl/pl/11_wiadomosci/8004_nie_dla_fermy_norek_w_gwdzie_malej.html) 28 sierpnia, na spotkaniu, inwestor powiedział, że się wycofuje. [118](https://iszczecinek.pl/pl/11_wiadomosci/8098_nie_bedzie_fermy_norek_w_gwdzie_malej_po_licznych_protestach_mieszkancow_inwestor_wycofal_sie_z_planowanej_budowy.html) Do starostwa przysłał pismo, że wstrzymuje starania. Czekano jeszcze do 20 października na brakujące dokumenty. Starosta powiedział, że nie przyszły. Następnego dnia starostwo odmówiło pozwolenia na budowę. [119](https://iszczecinek.pl/pl/19_puls-regionu/8452_ferma_norek_w_gwdzie_nie_ma_pozwolenia_na_budowe.html)
+
+Cztery lata później ktoś chciał zbudować we wsi zakład przerabiający zużyte opony. We wrześniu 2019 roku mieszkańcy przyszli na spotkanie z wójtem. „Zablokujemy tę fabrykę jak norki!”, mówili. Bali się przykrego zapachu i zanieczyszczenia wody. Wójt powiedział, że rozumie ich obawy. Zdania inwestora gazeta nie podała. Musiał on najpierw przygotować raport o wpływie zakładu na środowisko i miał na to najwyżej trzy lata. [120](https://iszczecinek.pl/pl/19_puls-regionu/682_gmina-szczecinek/18462_kolejni_mieszkancy_z_niepokojem_patrz_w_przyszlo_c_w_gwdzie_malej_ma_powstac_zaklad_utylizacji_opon.html) Co było dalej, nie ustaliliśmy.
+
+### Pajda chleba
+
+24 lipca 2021 roku we wsi był festiwal chleba. Wystąpiło dwanaście zespołów ludowych. Każdy gość dostawał na powitanie pajdę ze smalcem i ogórkiem. Gazeta napisała, że ten chleb od 1954 roku piecze się według tego samego przepisu. [121](https://iszczecinek.pl/pl/19_puls-regionu/682_gmina-szczecinek/24565_folkowo-i-pysznie-gwda-mala-zaprosila-na-festiwal-chleba.html) To najpewniej chleb gwdowski z [Gwdy Wielkiej](https://adamzorib.github.io/gwda-wielka/#chleb). Jest na polskiej liście produktów tradycyjnych.
 
 ### Woda z miasta
 
@@ -427,6 +439,12 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **20 XII 1971** — Poranny pociąg odjeżdża o 4.27. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71470)
 
 **2014** — Powstaje winnica. [44](https://winnicepomorzazachodniego.pl/winnica/winnica-gwda-mala/)
+
+**21 X 2015** — Starostwo nie zgadza się na fermę norek. [119](https://iszczecinek.pl/pl/19_puls-regionu/8452_ferma_norek_w_gwdzie_nie_ma_pozwolenia_na_budowe.html)
+
+**IX 2019** — Mieszkańcy przeciw zakładowi, który miał przerabiać opony. [120](https://iszczecinek.pl/pl/19_puls-regionu/682_gmina-szczecinek/18462_kolejni_mieszkancy_z_niepokojem_patrz_w_przyszlo_c_w_gwdzie_malej_ma_powstac_zaklad_utylizacji_opon.html)
+
+**24 VII 2021** — Festiwal chleba. [121](https://iszczecinek.pl/pl/19_puls-regionu/682_gmina-szczecinek/24565_folkowo-i-pysznie-gwda-mala-zaprosila-na-festiwal-chleba.html)
 
 ## Liczby, nazwy, osoby
 
@@ -578,7 +596,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    s. 30–32, przypisy: wyciąg z protokołu wizytacji kościoła w Küdde z 11 VI 1570 (kościół filialny, dwór po dworze powinności, kręgle podczas kazania) — Odczyt ze skanu · XII 2026
 
 2. [Klempin, Kratz, Matrikeln und Verzeichnisse der Pommerschen Ritterschaft, 1863](https://www.digitale-sammlungen.de/de/view/bsb10013369?page=302) · DE  
-   s. 288, matrykuła łanowa Księstwa Szczecińskiego 1628, nr 300: domena Neustettin, „Grofsen Kuddou” i „Lutken Kuddou” — Odczyt ze skanu · XII 2026
+   s. 288, matrykuła łanowa Księstwa Szczecińskiego 1628, nr 300: domena Neustettin, „Grossen Kuddou” i „Lutken Kuddou” — Odczyt ze skanu · XII 2026
 
 3. [Wilcke, Chronik der Stadt Neu-Stettin, 1862](https://www.digitale-sammlungen.de/de/view/bsb10014449?page=209) · DE  
    s. 201–202: dawna parafia Neustettin i Küdde; s. 68 (obraz 75) o spuszczeniu jeziora; s. 206 (obraz 214) o wożeniu drewna przez chłopów z obu wsi — Tekst rozpoznany maszynowo · XII 2026
@@ -922,6 +940,24 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 116. [R. Krukenberg, Denkmalprojekt, Klein Küdde, 2021](http://www.denkmalprojekt.org/2021/klein-kuedde_lk-neustettin_wk1_pom.html) · DE  
    Opis pomnika i napisu według starej pocztówki. 46 nazwisk nie da się odczytać. — Strona internetowa · XII 2026
 
+117. [iSzczecinek, 15 VIII 2015](https://iszczecinek.pl/pl/11_wiadomosci/8004_nie_dla_fermy_norek_w_gwdzie_malej.html) · PL  
+   Sprzeciw mieszkańców wobec fermy norek i jego powody. — Strona internetowa · XII 2026
+
+118. [iSzczecinek, 29 VIII 2015](https://iszczecinek.pl/pl/11_wiadomosci/8098_nie_bedzie_fermy_norek_w_gwdzie_malej_po_licznych_protestach_mieszkancow_inwestor_wycofal_sie_z_planowanej_budowy.html) · PL  
+   Spotkanie w piątek 28 sierpnia: inwestor się wycofuje. — Strona internetowa · XII 2026
+
+119. [iSzczecinek, 22 X 2015](https://iszczecinek.pl/pl/19_puls-regionu/8452_ferma_norek_w_gwdzie_nie_ma_pozwolenia_na_budowe.html) · PL  
+   Odmowa pozwolenia na budowę, podpisana 21 października. — Strona internetowa · XII 2026
+
+120. [iSzczecinek, 11 IX 2019](https://iszczecinek.pl/pl/19_puls-regionu/682_gmina-szczecinek/18462_kolejni_mieszkancy_z_niepokojem_patrz_w_przyszlo_c_w_gwdzie_malej_ma_powstac_zaklad_utylizacji_opon.html) · PL  
+   Plan zakładu przerabiającego opony i spotkanie mieszkańców z wójtem. — Strona internetowa · XII 2026
+
+121. [iSzczecinek, 25 VII 2021](https://iszczecinek.pl/pl/19_puls-regionu/682_gmina-szczecinek/24565_folkowo-i-pysznie-gwda-mala-zaprosila-na-festiwal-chleba.html) · PL  
+   Festiwal chleba 24 lipca: dwanaście zespołów ludowych i chleb według przepisu z 1954 roku. — Strona internetowa · XII 2026
+
+122. [iSzczecinek, 13 IX 2021](https://iszczecinek.pl/pl/630_lifestyle/25092_kolor-smak-i-aromat-winobranie-w-gwdzie-malej.html) · PL  
+   Drugie winobranie w winnicy „Gwda Mała”: liczba krzewów, zbiory, szpaki. — Strona internetowa · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie omówiono po polsku. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część druków niemieckich czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Wiele starych źródeł pisze po prostu „Küdde” i nie mówi, o którą wieś chodzi. Tu podajemy głównie to, co na pewno dotyczy Gwdy Małej. Resztę opowiada kronika Gwdy Wielkiej. Okładka to fragment zdjęcia, którego autor podpisuje się MOs810, Wikimedia Commons, licencja CC BY-SA 4.0. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie omówiono po polsku. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część druków niemieckich czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Wiele starych źródeł pisze po prostu „Küdde” i nie mówi, o którą wieś chodzi. Tu podajemy głównie to, co na pewno dotyczy Gwdy Małej. Resztę opowiada kronika Gwdy Wielkiej. Okładka to fragment zdjęcia, którego autor podpisuje się MOs810, Wikimedia Commons, licencja CC BY-SA 4.0. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Gwdy Małej, w: Ziemia Czarne, https://adamzorib.github.io/gwda-mala/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
